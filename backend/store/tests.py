@@ -1,0 +1,127 @@
+"""API tests for Kairali Sweets store, Gmail OTP auth, dummy Razorpay checkout, and admin."""
+
+from django.contrib.auth import get_user_model
+from django.core.management import call_command
+from django.urls import reverse
+from rest_framework import status
+from rest_framework.test import APITestCase
+
+from store.models import EmailOTP, Order, Product
+
+User = get_user_model()
+
+
+class StorefrontAndOrderTests(APITestCase):
+    @classmethod
+    def setUpTestData(cls):
+        call_command("seed_kairali")
+
+    def test_storefront_home_payload(self):
+        res = self.client.get(reverse("storefront-home"))
+        self.assertEqual(res.status_code, status.HTTP_200_OK)
+        self.assertGreaterEqual(len(res.data["categories"]), 7)
+        self.assertGreaterEqual(len(res.data["bestsellers"]), 4)
+
+    def test_gmail_otp_registration_and_separated_logins(self):
+        otp_res = self.client.post(
+            reverse("auth-send-otp"),
+            {"email": "lakshmi.nair@gmail.com", "purpose": "REGISTER"},
+            format="json",
+        )
+        self.assertEqual(otp_res.status_code, status.HTTP_200_OK)
+        otp_obj = EmailOTP.objects.get(email="lakshmi.nair@gmail.com", purpose="REGISTER")
+
+        reg_res = self.client.post(
+            reverse("auth-register"),
+            {
+                "email": "lakshmi.nair@gmail.com",
+                "first_name": "Lakshmi",
+                "last_name": "Nair",
+                "password": "securepassword123",
+                "otp_code": otp_obj.otp_code,
+            },
+            format="json",
+        )
+        self.assertEqual(reg_res.status_code, status.HTTP_201_CREATED)
+        self.assertIn("access", reg_res.data)
+        self.assertFalse(reg_res.data["user"]["is_staff"])
+
+        # Admin cannot log in via customer login endpoint
+        admin_on_customer = self.client.post(
+            reverse("auth-customer-login"),
+            {"identifier": "admin", "password": "kairali123"},
+            format="json",
+        )
+        self.assertEqual(admin_on_customer.status_code, status.HTTP_403_FORBIDDEN)
+
+        # Customer cannot log in via admin login endpoint
+        cust_on_admin = self.client.post(
+            reverse("auth-admin-login"),
+            {"username": "lakshmi.nair@gmail.com", "password": "securepassword123"},
+            format="json",
+        )
+        self.assertEqual(cust_on_admin.status_code, status.HTTP_403_FORBIDDEN)
+
+    def test_coupon_validation_and_dummy_razorpay_checkout(self):
+        product = Product.objects.get(slug="24-royal-varieties-kozhikoden-halwa")
+
+        coupon_res = self.client.post(
+            reverse("validate-coupon"),
+            {"code": "KAIRALI10", "subtotal": "999.00"},
+            format="json",
+        )
+        self.assertEqual(coupon_res.status_code, status.HTTP_200_OK)
+        self.assertTrue(coupon_res.data["valid"])
+
+        order_res = self.client.post(
+            reverse("create-order"),
+            {
+                "customer_name": "Karthik Nair",
+                "customer_email": "karthik@example.com",
+                "customer_phone": "9895011223",
+                "shipping_address": "MG Road, Ernakulam",
+                "city": "Kochi",
+                "state": "Kerala",
+                "pincode": "682016",
+                "payment_method": "RAZORPAY_DUMMY",
+                "coupon_code": "KAIRALI10",
+                "items": [
+                    {
+                        "product_id": product.id,
+                        "variant_label": "960g (24 Pcs)",
+                        "quantity": 1,
+                    }
+                ],
+            },
+            format="json",
+        )
+        self.assertEqual(order_res.status_code, status.HTTP_201_CREATED)
+        order_num = order_res.data["order"]["order_number"]
+        self.assertEqual(order_res.data["razorpay"]["mode"], "dummy")
+
+        verify_res = self.client.post(
+            reverse("verify-dummy-payment", kwargs={"order_number": order_num}),
+            {"outcome": "success"},
+            format="json",
+        )
+        self.assertEqual(verify_res.status_code, status.HTTP_200_OK)
+        order = Order.objects.get(order_number=order_num)
+        self.assertEqual(order.payment_status, "PAID")
+        self.assertEqual(order.status, "CONFIRMED")
+
+    def test_admin_stats_requires_staff(self):
+        unauth = self.client.get(reverse("admin-stats"))
+        self.assertEqual(unauth.status_code, status.HTTP_401_UNAUTHORIZED)
+
+        login = self.client.post(
+            reverse("auth-admin-login"),
+            {"username": "admin", "password": "kairali123"},
+            format="json",
+        )
+        self.assertEqual(login.status_code, status.HTTP_200_OK)
+        token = login.data["access"]
+
+        self.client.credentials(HTTP_AUTHORIZATION=f"Bearer {token}")
+        stats = self.client.get(reverse("admin-stats"))
+        self.assertEqual(stats.status_code, status.HTTP_200_OK)
+        self.assertIn("total_revenue", stats.data["kpis"])
