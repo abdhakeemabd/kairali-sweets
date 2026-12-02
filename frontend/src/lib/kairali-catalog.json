@@ -1,0 +1,2582 @@
+{
+  "categories": [
+    {
+      "name": "Assorted Boxes",
+      "slug": "assorted-boxes",
+      "tagline": "Curated 6, 12 & 24-variety Kozhikoden gift boxes",
+      "description": "Authentic multi-flavor Kozhikoden halwa gift boxes & mixed packs \u2014 handcrafted in pure coconut oil with zero preservatives.",
+      "image_url": "/images/kairali/categories/box-halwa.jpeg",
+      "display_order": 1,
+      "seo_title": "Assorted Kozhikoden Halwa Gift Boxes | Kairali Sweets",
+      "seo_description": "Buy 6, 12, and 24-variety Kozhikoden halwa assorted boxes online from Kairali Sweets."
+    },
+    {
+      "name": "Kozhikoden Halwa",
+      "slug": "regional-halwas",
+      "tagline": "Authentic Malabar & Omani recipes from Kozhikode",
+      "description": "Signature Kozhikoden black halwa, Omani black halwa, ghee red halwa, wheat halwa, and traditional regional recipes.",
+      "image_url": "/images/kairali/categories/halwa.png",
+      "display_order": 2,
+      "seo_title": "Authentic Kozhikoden & Omani Halwa | Kairali Sweets",
+      "seo_description": "Shop original Omani Black Halwa, Wheat Halwa, Ghee Red Halwa, and heritage Kozhikoden flavours."
+    },
+    {
+      "name": "Classic Flavours",
+      "slug": "classic-flavours",
+      "tagline": "Timeless Black, Red, Yellow, Green & Dry Coconut classics",
+      "description": "Beloved everyday Kozhikoden halwa favourites crafted in pure coconut oil and traditional recipes.",
+      "image_url": "/images/kairali/categories/classic-flavours.png",
+      "display_order": 3,
+      "seo_title": "Classic Kozhikoden Halwa Flavours | Kairali Sweets",
+      "seo_description": "Order Classic Black, Classic Red, Classic Yellow, Classic Green, and Classic Dry Coconut Halwa online."
+    },
+    {
+      "name": "Dry Fruits Halwa",
+      "slug": "dry-fruit-halwas",
+      "tagline": "Pistachio Kunafa, Raffaello & rich dry fruit halwas",
+      "description": "Gourmet halwas loaded with pistachios, walnuts, almonds, figs, chocolate, and roasted cashews.",
+      "image_url": "/images/kairali/categories/dry-fruits-halwa.png",
+      "display_order": 4,
+      "seo_title": "Dry Fruits & Pistachio Kunafa Halwa | Kairali Sweets",
+      "seo_description": "Explore Pistachio Kunafa Halwa, Raffaello Halwa, Honey Dry Fruit Halwa, and Fig Dry Fruits Halwa."
+    },
+    {
+      "name": "Fruit Halwa",
+      "slug": "fruit-halwas",
+      "tagline": "Mango, Tender Coconut, Kiwi, Passion Fruit & Jackfruit",
+      "description": "Tropical Kerala fruit halwas crafted with real Alphonso mango, tender coconut, guava, strawberry, and pineapple.",
+      "image_url": "/images/kairali/categories/fruit-halwa.png",
+      "display_order": 5,
+      "seo_title": "Natural Fruit Halwas \u2014 Mango, Coconut & Kiwi | Kairali Sweets",
+      "seo_description": "Shop fresh fruit-infused Kozhikoden halwas made with real mango, tender coconut, kiwi, and pineapple."
+    },
+    {
+      "name": "Festive Editions",
+      "slug": "festive-editions",
+      "tagline": "Signature gifting collections for Onam, Eid, Vishu & Diwali",
+      "description": "Luxury assorted halwa boxes and premium gourmet editions curated for weddings, festivals, and corporate gifting.",
+      "image_url": "/images/kairali/products/24-variety-premium-kozhikoden-halwa-box.jpg",
+      "display_order": 6,
+      "seo_title": "Festive Halwa Gift Boxes & Hampers | Kairali Sweets",
+      "seo_description": "Luxury Kairali Sweets assorted halwa gift boxes for Diwali, Onam, Vishu, Eid, and corporate gifting."
+    },
+    {
+      "name": "Snacks Items",
+      "slug": "snacks-items",
+      "tagline": "Crispy Banana Chips, Payyoli Mixture & Kerala savouries",
+      "description": "Crunchy Kerala banana chips, sweet chips, pavakka chips, Payyoli mixture, murukku, and Ooty chocolates.",
+      "image_url": "/images/kairali/categories/snacks.png",
+      "display_order": 7,
+      "seo_title": "Authentic Kerala Banana Chips & Snacks | Kairali Sweets",
+      "seo_description": "Order crispy Kerala Banana Chips, Payyoli Mixture, Chukkappam, and Murukku online from Kairali Sweets."
+    }
+  ],
+  "products": [
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Guava Halwa",
+      "slug": "guava-halwaperakka",
+      "subtitle": "Guava Halwa Enjoy the delicious taste of traditional Guava Halwa, made with the fruity flavour of fresh guava. Soft, chewy, rich and naturally fruity \u2014 a perfect sweet treat for every occasion. Taste the sweetness of Kairali Sweets!\ud83d\ude0b",
+      "description": "Handcrafted Guava Halwa prepared at Kairali Sweets using traditional Kozhikoden slow-cooking methods, pure coconut oil, and carefully selected ingredients with zero artificial preservatives.",
+      "price": "200.00",
+      "compare_at_price": "220.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 200,
+          "compare_at_price": 220
+        },
+        {
+          "label": "1kg",
+          "price": 380,
+          "compare_at_price": 418
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/guava-halwaperakka.png",
+      "gallery_urls": [
+        "/images/kairali/products/guava-halwaperakka.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 140,
+      "seo_title": "Guava Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Guava Halwa Enjoy the delicious taste of traditional Guava Halwa, made with the fruity flavour of fresh guava. Soft, chewy, rich and naturally fruity \u2014 a perfect sweet treat for every occasion. Taste the sweetness of Kairali Sweets!\ud83d\ude0b",
+      "seo_keywords": "guava halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "dry-fruit-halwas",
+      "title": "Pistachio kunafa",
+      "slug": "pistachio-kunafa-2",
+      "subtitle": "Authentic Pistachio kunafa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Handcrafted Pistachio kunafa prepared at Kairali Sweets using traditional Kozhikoden slow-cooking methods, pure coconut oil, and carefully selected ingredients with zero artificial preservatives.",
+      "price": "345.00",
+      "compare_at_price": "450.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 345,
+          "compare_at_price": 450
+        },
+        {
+          "label": "1kg",
+          "price": 656,
+          "compare_at_price": 855
+        }
+      ],
+      "badge": "Bestseller",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/pistachio-kunafa-2.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/pistachio-kunafa-2.jpg",
+        "/images/kairali/products/pistachio-kunafa-2-2.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": true,
+      "is_trending": true,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 138,
+      "seo_title": "Pistachio kunafa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Pistachio kunafa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "pistachio kunafa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "regional-halwas",
+      "title": "ADI HALWA(HARD)",
+      "slug": "adi-halwahard",
+      "subtitle": "Authentic ADI HALWA(HARD) prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Handcrafted ADI HALWA(HARD) prepared at Kairali Sweets using traditional Kozhikoden slow-cooking methods, pure coconut oil, and carefully selected ingredients with zero artificial preservatives.",
+      "price": "220.00",
+      "compare_at_price": "280.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 220,
+          "compare_at_price": 280
+        },
+        {
+          "label": "1kg",
+          "price": 418,
+          "compare_at_price": 532
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/adi-halwahard.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/adi-halwahard.jpg",
+        "/images/kairali/products/adi-halwahard-2.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 136,
+      "seo_title": "ADI HALWA(HARD) | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic ADI HALWA(HARD) prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "adi halwa(hard), kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "dry-fruit-halwas",
+      "title": "Raffaello Halwa",
+      "slug": "raffaello-halwa",
+      "subtitle": "Authentic Raffaello Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience a delightful fusion of classic Kerala sweetness and international dessert inspiration with our Raffaello Halwa . Inspired by the creamy coconut flavor of the famous Raffaello confection by Ferrero , this halwa brings a luxurious twist to traditional Kozhikode Halwa . Crafted with rich coconut essence, smooth halwa texture, and topped with crunchy almonds and delicate coconut flakes, every bite delivers a perfect balance of sweetness and nuttiness. The soft, glossy texture and aromatic flavor make it a truly indulgent treat for sweet lovers. Perfect for gifting, celebrations, or simply enjoying a premium dessert, Raffaello Halwa offers a unique blend of tradition and modern taste that melts in your mouth. \u2728 Highlights: Premium coconut-flavored halwa Inspired by the taste of Raffaello sweets Rich, soft, and chewy texture Topped with crunchy almonds and coconut flakes Perfect for gifting and special occasions",
+      "price": "295.00",
+      "compare_at_price": "350.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 295,
+          "compare_at_price": 350
+        },
+        {
+          "label": "1kg",
+          "price": 560,
+          "compare_at_price": 665
+        }
+      ],
+      "badge": "Bestseller",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/raffaello-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/raffaello-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": true,
+      "is_trending": true,
+      "is_festive": true,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 134,
+      "seo_title": "Raffaello Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Raffaello Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "raffaello halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "assorted-boxes",
+      "title": "6 Varieties of Delicious Calicut Halwa",
+      "slug": "6-varieties-of-delicious-calicut-halwa",
+      "subtitle": "Authentic 6 Varieties of Delicious Calicut Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Indulge in the rich heritage of Kerala with our 6 Varieties of Delicious Calicut Halwa , a carefully curated collection of authentic flavors straight from the heart of Calicut. Made using traditional slow-cooking methods and premium ingredients, each slice offers the perfect balance of sweetness, softness, and signature chewy texture. This delightful assortment brings together six handpicked flavors, combining classic favorites with fruity and nutty delights. Crafted with precision and enriched with quality ghee, every piece glistens with freshness and delivers the unmistakable taste that Calicut halwa is famous for. Why Choose This Collection? \u2714 Authentic Calicut-style preparation \u2714 6 unique and premium flavors in one box \u2714 Rich, glossy texture with perfect chewiness \u2714 Made from high-quality ingredients \u2714 Ideal for gifting, celebrations, and festive occasions \u2714 Hygienically packed to maintain freshness Beautifully packed and ready to share, this halwa collection is perfect for family gatherings, festive celebrations, corporate gifting, or simply satisfying your sweet cravings.",
+      "price": "450.00",
+      "compare_at_price": "720.00",
+      "weight_label": "6 Varieties Box",
+      "variants": [
+        {
+          "label": "6 Varieties Box",
+          "price": 450,
+          "compare_at_price": 720
+        }
+      ],
+      "badge": "Bestseller",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/6-varieties-of-delicious-calicut-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/6-varieties-of-delicious-calicut-halwa.jpg",
+        "/images/kairali/products/6-varieties-of-delicious-calicut-halwa-2.png",
+        "/images/kairali/products/6-varieties-of-delicious-calicut-halwa-3.jpg",
+        "/images/kairali/products/6-varieties-of-delicious-calicut-halwa-4.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": true,
+      "is_trending": false,
+      "is_festive": true,
+      "is_deal": true,
+      "rating": "4.90",
+      "review_count": 132,
+      "seo_title": "6 Varieties of Delicious Calicut Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic 6 Varieties of Delicious Calicut Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "6 varieties of delicious calicut halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "assorted-boxes",
+      "title": "12 Premium Varieties of Authentic Kozhikoden Halwa",
+      "slug": "12-premium-varieties-of-authentic-kozhikoden-halwa",
+      "subtitle": "Authentic 12 Premium Varieties of Authentic Kozhikoden Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the true taste of Kerala with our 12 Premium Varieties of Authentic Kozhikoden Halwa , handcrafted using time-honored recipes from Kozhikode. Made with the finest ingredients, slow-cooked to perfection, and enriched with pure ghee, each slice delivers a rich, glossy texture and irresistible flavor. This exclusive collection brings together a vibrant assortment of traditional and exotic flavors including fruity, nutty, and classic varieties \u2014 offering something special in every bite. From the deep richness of black halwa to refreshing fruit-infused selections, each piece is carefully prepared to ensure authentic taste, perfect sweetness, and signature chewiness that Kozhikode halwa is famous for. Why You\u2019ll Love It: \u2714 Authentic Kozhikoden recipe \u2714 12 unique premium flavors in one elegant box \u2714 Made with high-quality ingredients \u2714 Rich, soft, and perfectly chewy texture \u2714 Ideal for gifting, celebrations &amp; festive occasions \u2714 Hygienically packed for freshness",
+      "price": "820.00",
+      "compare_at_price": "1100.00",
+      "weight_label": "12 Varieties Box",
+      "variants": [
+        {
+          "label": "12 Varieties Box",
+          "price": 820,
+          "compare_at_price": 1100
+        }
+      ],
+      "badge": "Bestseller",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/12-premium-varieties-of-authentic-kozhikoden-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/12-premium-varieties-of-authentic-kozhikoden-halwa.jpg",
+        "/images/kairali/products/12-premium-varieties-of-authentic-kozhikoden-halwa-2.jpg",
+        "/images/kairali/products/12-premium-varieties-of-authentic-kozhikoden-halwa-3.jpg",
+        "/images/kairali/products/12-premium-varieties-of-authentic-kozhikoden-halwa-4.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": true,
+      "is_trending": false,
+      "is_festive": true,
+      "is_deal": true,
+      "rating": "4.90",
+      "review_count": 130,
+      "seo_title": "12 Premium Varieties of Authentic Kozhikoden Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic 12 Premium Varieties of Authentic Kozhikoden Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "12 premium varieties of authentic kozhikoden halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "dry-fruit-halwas",
+      "title": "Chocolate Dry Fruit Halwa",
+      "slug": "chocolate-dry-fruit-halwa",
+      "subtitle": "Authentic Chocolate Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the perfect fusion of traditional sweetness and indulgent chocolate with our Chocolate Dry Fruit Halwa. Crafted with high-quality cocoa and loaded with premium dry fruits, this halwa delivers a rich, smooth texture with a deep chocolate flavor in every bite. Packed with crunchy cashews, almonds, pistachios, figs, and juicy raisins, each slice offers a delightful mix of nutty goodness and chocolaty richness. The glossy finish and soft, chewy consistency make it an irresistible treat for dessert lovers. Perfect for festive celebrations, gifting, or satisfying your chocolate cravings, this unique halwa combines classic tradition with modern taste. \u2728 Why You\u2019ll Love It: Made with premium cocoa for rich chocolate flavor Loaded with high-quality dry fruits Soft, chewy, and melt-in-the-mouth texture Perfect for gifting &amp; special occasions No artificial colors Indulge in the luxurious blend of chocolate and dry fruits \u2014 a sweet treat that everyone will love.",
+      "price": "275.00",
+      "compare_at_price": "340.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 275,
+          "compare_at_price": 340
+        },
+        {
+          "label": "1kg",
+          "price": 522,
+          "compare_at_price": 646
+        }
+      ],
+      "badge": "Trending",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/chocolate-dry-fruit-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/chocolate-dry-fruit-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": true,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 128,
+      "seo_title": "Chocolate Dry Fruit Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Chocolate Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "chocolate dry fruit halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "dry-fruit-halwas",
+      "title": "Honey Dry Fruit Halwa",
+      "slug": "honey-dry-fruit-halwa",
+      "subtitle": "Authentic Honey Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Indulge in the rich taste of our Honey Dry Fruit Halwa, a traditional delicacy crafted with pure honey and a generous mix of premium dry fruits. This soft, glossy halwa is naturally sweetened with honey, giving it a smooth texture and deep, authentic flavor that melts in your mouth. Loaded with crunchy almonds, cashews, pistachios, and raisins, every bite delivers the perfect balance of sweetness and nutty richness. Carefully prepared using high-quality ingredients, this halwa is ideal for festive celebrations, gifting, or enjoying as a wholesome dessert after meals. \u2728 Why You\u2019ll Love It: Made with pure honey for natural sweetness Enriched with premium dry fruits Soft, smooth, and melt-in-the-mouth texture No artificial flavors or colors Perfect for gifting and special occasions Experience the traditional taste of honey-infused sweetness with the richness of handpicked dry fruits in every bite.",
+      "price": "285.00",
+      "compare_at_price": "340.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 285,
+          "compare_at_price": 340
+        },
+        {
+          "label": "1kg",
+          "price": 542,
+          "compare_at_price": 646
+        }
+      ],
+      "badge": "Trending",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/honey-dry-fruit-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/honey-dry-fruit-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": true,
+      "is_festive": true,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 126,
+      "seo_title": "Honey Dry Fruit Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Honey Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "honey dry fruit halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Sweet Chips",
+      "slug": "sweet-chips",
+      "subtitle": "Authentic Sweet Chips prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Enjoy the delicious crunch of Sweet Chips , a classic traditional snack made using carefully selected ingredients and lightly sweetened to perfection. Crispy in texture and rich in taste, these sweet chips offer the perfect balance of sweetness and crunch in every bite. Prepared using traditional methods and high-quality ingredients, Sweet Chips are an ideal snack for all age groups. Whether enjoyed with tea or served during festivals and gatherings, they bring a touch of sweetness to every moment. \u2b50 Product Features: \u2714 Crispy and lightly sweetened \u2714 Traditional homemade taste \u2714 Made with quality ingredients \u2714 No artificial colors or preservatives \u2714 Freshly prepared &amp; hygienically packed \u2714 Perfect snack for all ages \ud83d\udce6 Storage Instructions: Store in an airtight container in a cool, dry place. Keep away from moisture for best freshness. \ud83c\udfaf Best For: \u2022 Tea-time snacks \u2022 Kids\u2019 favorite treat \u2022 Festival &amp; family gatherings \u2022 Everyday munching",
+      "price": "300.00",
+      "compare_at_price": "340.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 300,
+          "compare_at_price": 340
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 555,
+          "compare_at_price": 646
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/sweet-chips.png",
+      "gallery_urls": [
+        "/images/kairali/products/sweet-chips.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 124,
+      "seo_title": "Sweet Chips | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Sweet Chips prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "sweet chips, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Ghattiya",
+      "slug": "gathiya",
+      "subtitle": "Authentic Ghattiya prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Savor the bold and crispy taste of gha ttiya , a traditional Indian snack made from premium gram flour and perfectly blended spices. Known for its crunchy texture and spicy kick, ghattiya is a favorite snack for those who love bold flavors and crispy bites. Prepared using authentic methods and fresh ingredients, this snack delivers a satisfying crunch with every bite. Whether enjoyed with tea or served as a quick snack, Kattiya is sure to keep you coming back for more. \u2b50 Product Features: \u2714 Made with high-quality gram flour \u2714 Crispy &amp; spicy traditional snack \u2714 Authentic homemade taste \u2714 No artificial colors or preservatives \u2714 Freshly prepared &amp; hygienically packed \u2714 Perfect tea-time companion \ud83d\udce6 Storage Instructions: Store in an airtight container. Keep in a cool, dry place away from moisture. \ud83c\udfaf Best For: \u2022 Tea-time snacking \u2022 Spicy snack lovers \u2022 Family gatherings \u2022 Travel munching",
+      "price": "180.00",
+      "compare_at_price": "240.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 180,
+          "compare_at_price": 240
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 333,
+          "compare_at_price": 456
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/gathiya.png",
+      "gallery_urls": [
+        "/images/kairali/products/gathiya.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 122,
+      "seo_title": "Ghattiya | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Ghattiya prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "ghattiya, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Strawberry Bites",
+      "slug": "strawberry-bites",
+      "subtitle": "Authentic Strawberry Bites prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Treat yourself to the delicious taste of Strawberry Bites , made with rich strawberry flavor blended into smooth, melt-in-the-mouth bites. These delightful treats offer a perfect balance of sweetness and fruitiness, making every bite refreshing and irresistible. Crafted with quality ingredients and bursting with strawberry goodness, these bites are ideal for snacking, gifting, or satisfying sweet cravings anytime. Their attractive color and delicious taste make them a favorite among kids and adults alike. \u2b50 Product Features: \u2714 Rich strawberry flavor \u2714 Smooth &amp; crunchy texture \u2714 Made with quality ingredients \u2714 No artificial preservatives \u2714 Perfect for gifting &amp; snacking \u2714 Freshly prepared for best taste \ud83d\udce6 Storage Instructions: Store in a cool, dry place. Keep away from heat and direct sunlight.",
+      "price": "120.00",
+      "compare_at_price": "220.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 120,
+          "compare_at_price": 220
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 222,
+          "compare_at_price": 418
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/strawberry-bites.png",
+      "gallery_urls": [
+        "/images/kairali/products/strawberry-bites.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 120,
+      "seo_title": "Strawberry Bites | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Strawberry Bites prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "strawberry bites, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Chocolate Bites",
+      "slug": "chocolate-bites",
+      "subtitle": "Authentic Chocolate Bites prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Indulge in the rich goodness of Chocolate Bites , a delightful treat made with smooth chocolate blended with crunchy nuts and crispy bits. Every bite melts in your mouth, delivering a perfect balance of sweetness and crunch that chocolate lovers can\u2019t resist. Prepared using high-quality ingredients and crafted with care, these chocolate bites are ideal for snacking, gifting, or satisfying sweet cravings anytime. Whether enjoyed alone or shared with loved ones, they promise a truly indulgent experience. \u2b50 Product Features: \u2714 Made with premium quality chocolate \u2714 Crunchy texture with rich cocoa flavor \u2714 Perfect bite-sized treats \u2714 No artificial preservatives \u2714 Freshly prepared &amp; hygienically packed \u2714 Ideal for kids and adults \ud83d\udce6 Storage Instructions: Store in a cool, dry place. Keep away from heat and direct sunlight.",
+      "price": "120.00",
+      "compare_at_price": "220.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 120,
+          "compare_at_price": 220
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 222,
+          "compare_at_price": 418
+        }
+      ],
+      "badge": "Great Deal",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/chocolate-bites.png",
+      "gallery_urls": [
+        "/images/kairali/products/chocolate-bites.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": true,
+      "rating": "4.90",
+      "review_count": 118,
+      "seo_title": "Chocolate Bites | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Chocolate Bites prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "chocolate bites, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Dal Mixture",
+      "slug": "moong-dal-mixture",
+      "subtitle": "Authentic Dal Mixture prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Enjoy the perfect blend of crunch and spice with our Moong Dal Mixture , a classic Indian snack made using premium quality moong dal, crispy sev, peanuts, and aromatic spices. Carefully roasted and seasoned to perfection, this mixture delivers a delightful burst of flavor in every bite. Prepared using traditional methods, our Moong Dal Mixture is light, crunchy, and full of taste \u2013 making it an ideal snack for tea time, travel, or anytime munching. Freshly made and hygienically packed to ensure long-lasting freshness and quality. \u2b50 Product Features: \u2714 Made with premium quality moong dal \u2714 Crispy, crunchy &amp; perfectly spiced \u2714 Traditional homemade taste \u2714 No artificial colors or preservatives \u2714 Ideal for tea-time snacking \u2714 Freshly prepared &amp; hygienically packed \ud83d\udce6 Storage Instructions: Store in an airtight container in a cool, dry place. Keep away from moisture for best freshness.",
+      "price": "180.00",
+      "compare_at_price": "240.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 180,
+          "compare_at_price": 240
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 333,
+          "compare_at_price": 456
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/moong-dal-mixture.png",
+      "gallery_urls": [
+        "/images/kairali/products/moong-dal-mixture.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 116,
+      "seo_title": "Dal Mixture | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Dal Mixture prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "dal mixture, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Ooty Homemade Chocolate",
+      "slug": "ooty-homemade-chocolate",
+      "subtitle": "Authentic Ooty Homemade Chocolate prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the authentic taste of Ooty Homemade Chocolate , crafted using traditional methods and premium ingredients to deliver a rich, smooth, and melt-in-the-mouth experience. Made in small batches, this chocolate is packed with the perfect balance of creamy cocoa and crunchy nuts, giving you a truly delightful treat in every bite. Prepared fresh in the cool climate of Ooty, this handmade chocolate is free from artificial flavors and preservatives, making it a healthier and tastier alternative to commercial chocolates. Whether you enjoy it as a snack, gift it to loved ones, or serve it after meals, this chocolate promises pure indulgence. \u2b50 Product Features: \u2714 Handmade with premium quality cocoa \u2714 Rich, creamy texture with crunchy nuts \u2714 Authentic Ooty-style homemade chocolate \u2714 No artificial colors or preservatives \u2714 Perfect for gifting &amp; daily treats \u2714 Freshly prepared for best taste \ud83d\udce6 Storage Instructions: Store in a cool, dry place. Avoid direct sunlight and heat. \ud83c\udf81 Best For: \u2022 Chocolate lovers \u2022 Gifting &amp; celebrations \u2022 Kids and adults \u2022 Festival specials",
+      "price": "220.00",
+      "compare_at_price": null,
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 220,
+          "compare_at_price": 260
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 407,
+          "compare_at_price": 494
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/ooty-homemade-chocolate.png",
+      "gallery_urls": [
+        "/images/kairali/products/ooty-homemade-chocolate.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 114,
+      "seo_title": "Ooty Homemade Chocolate | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Ooty Homemade Chocolate prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "ooty homemade chocolate, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "dry-fruit-halwas",
+      "title": "Kunafa Halwa",
+      "slug": "kunafa-halwa",
+      "subtitle": "Authentic Kunafa Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience a delightful fusion of tradition and indulgence with our Kunafa Halwa \u2014 a rich, melt-in-the-mouth sweet inspired by the iconic Middle Eastern dessert and crafted with the authentic taste of Kerala halwa. Every bite delivers a perfect balance of sweetness, texture, and aroma that makes it truly irresistible. Prepared using premium ingredients , slow-cooked to perfection, and enriched with the delicate crunch of roasted vermicelli strands, our Kunafa Halwa offers a unique twist on classic halwa. Its golden colour, soft texture, and rich flavour make it an ideal choice for celebrations, gifting, or everyday indulgence. Freshly made in small batches, this halwa promises quality, taste, and authenticity in every slice. Key Features Authentic Kunafa-style flavour with traditional halwa richness Soft, rich, and melt-in-the-mouth texture Made using premium ingredients Freshly prepared for superior taste Perfect for festivals, gifting, and special occasions Hygienically packed for freshness",
+      "price": "295.00",
+      "compare_at_price": "310.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 295,
+          "compare_at_price": 310
+        },
+        {
+          "label": "1kg",
+          "price": 560,
+          "compare_at_price": 589
+        }
+      ],
+      "badge": "Bestseller",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/kunafa-halwa.jpeg",
+      "gallery_urls": [
+        "/images/kairali/products/kunafa-halwa.jpeg"
+      ],
+      "stock": 75,
+      "is_bestseller": true,
+      "is_trending": true,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 112,
+      "seo_title": "Kunafa Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Kunafa Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "kunafa halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Payyoli Mixture",
+      "slug": "payyoli-mixture",
+      "subtitle": "Authentic Payyoli Mixture prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Savor the legendary taste of Payyoli Mixture , a famous Kerala snack known for its fiery spice, crunchy texture, and bold flavors . Prepared using time-honored Payyoli recipes, this irresistible mixture combines crispy fried ingredients with perfectly balanced spices to deliver a truly addictive snack experience. Each bite offers a satisfying crunch with a spicy kick, making it a favorite for tea-time, festive occasions, and late-night snacking . Carefully prepared and freshly packed, our Payyoli Mixture brings the authentic street-style taste of Kerala straight to your home. \u2b50 Why You\u2019ll Love Our Payyoli Mixture Authentic Payyoli-style traditional recipe Bold, spicy &amp; crunchy texture Freshly fried and perfectly seasoned No artificial colors or preservatives Hygienically prepared &amp; packed \ud83e\udd63 Ingredients Gram flour sev, peanuts, edible vegetable oil, chilli powder, curry leaves, spices, salt. \ud83d\udce6 Storage Instructions Store in an airtight container after opening. Keep in a cool, dry place away from moisture. \ud83d\ude9a Delivery Freshly packed to retain crunch and delivered across India .",
+      "price": "200.00",
+      "compare_at_price": "280.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 200,
+          "compare_at_price": 280
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 370,
+          "compare_at_price": 532
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/payyoli-mixture.png",
+      "gallery_urls": [
+        "/images/kairali/products/payyoli-mixture.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 110,
+      "seo_title": "Payyoli Mixture | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Payyoli Mixture prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "payyoli mixture, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Bitter gourd Chips(pavakka)",
+      "slug": "pavakka-chips",
+      "subtitle": "Authentic Bitter gourd Chips(pavakka) prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Enjoy the unique taste of Pavakka Chips , a traditional Kerala snack made from fresh bitter gourd (pavakka) slices, carefully seasoned and fried to crispy perfection. Known for its distinct flavor and health benefits, pavakka is transformed into a crunchy, addictive snack that balances natural bitterness with savory spices . Thinly sliced and expertly fried in premium edible oil, these pavakka chips are light, crunchy, and packed with authentic Kerala taste. A perfect alternative to regular chips, they are ideal for healthy snacking, tea-time, and traditional meals . \u2b50 Why You\u2019ll Love Our Pavakka Chips Made from fresh bitter gourd (pavakka) Thin, crispy &amp; evenly fried Traditional Kerala-style seasoning No artificial colors or preservatives Freshly prepared &amp; hygienically packed \ud83e\udd63 Ingredients Fresh bitter gourd (pavakka), edible vegetable oil, spices, salt. \ud83d\udce6 Storage Instructions Store in an airtight container after opening. Keep in a cool, dry place. \ud83d\ude9a Delivery Carefully packed to maintain crunch and delivered across India .",
+      "price": "200.00",
+      "compare_at_price": "240.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 200,
+          "compare_at_price": 240
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 370,
+          "compare_at_price": 456
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/pavakka-chips.png",
+      "gallery_urls": [
+        "/images/kairali/products/pavakka-chips.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 108,
+      "seo_title": "Bitter gourd Chips(pavakka) | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Bitter gourd Chips(pavakka) prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "bitter gourd chips(pavakka), kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Chukkappam",
+      "slug": "chukkappam",
+      "subtitle": "Authentic Chukkappam prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the bold and authentic flavors of Kerala-style Chukkappam , a delicious traditional snack made with a unique blend of spices and coconut richness. Prepared using rice flour, coconut milk, eggs, and aromatic spices , this chukkappam delivers a perfect balance of soft texture inside and lightly crispy edges . Infused with garam masala, chilli powder, fennel powder, ginger-garlic paste, and fresh curry leaves , each bite offers a warm, mildly spicy flavor that pairs perfectly with evening tea or coffee. Carefully prepared using traditional methods and fried in quality oil, our chukkappam brings you a true taste of Kerala in every pack. \u2b50 Why You\u2019ll Love Our Chukkappam Authentic Kerala traditional recipe Rich coconut milk flavor with aromatic spices Soft inside with a gently crispy outer layer Made with fresh eggs and quality ingredients No artificial colors or preservatives \ud83e\udd63 Ingredients Rice flour, coconut milk, eggs, edible oil, garam masala, chilli powder, fennel powder, ginger-garlic paste, curry leaves, salt. \ud83d\udce6 Storage Instructions Store in an airtight container in a cool, dry place. Best consumed fresh for maximum taste. \ud83d\ude9a Delivery Freshly prepared, hygienically packed, and delivered across India .",
+      "price": "180.00",
+      "compare_at_price": "240.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 180,
+          "compare_at_price": 240
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 333,
+          "compare_at_price": 456
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/chukkappam.png",
+      "gallery_urls": [
+        "/images/kairali/products/chukkappam.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 106,
+      "seo_title": "Chukkappam | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Chukkappam prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "chukkappam, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Tomato Murukku",
+      "slug": "tomato-murukku",
+      "subtitle": "Authentic Tomato Murukku prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Enjoy the perfect blend of traditional crunch and tangy tomato flavor with our Tomato Murukku . Made using premium rice flour, natural tomato seasoning, and aromatic spices, this crispy snack delivers a mouth-watering taste in every bite. Prepared using authentic South Indian methods, our tomato murukku is fried to golden perfection for unmatched freshness and crunch. Perfect for tea-time snacking, festive sharing, and gifting , this flavorful murukku is loved by all age groups. With a mild spice level and rich tomato taste, it\u2019s a unique twist on the classic murukku you know and love. \u2b50 Why You\u2019ll Love Our Tomato Murukku Made with high-quality rice flour &amp; real tomato flavor Crispy, crunchy &amp; non-sticky texture No artificial colors or preservatives Hygienically prepared &amp; freshly packed \ud83e\udd63 Ingredients Rice flour, tomato seasoning, edible vegetable oil, spices, salt. \ud83d\udce6 Storage Instructions Store in an airtight container after opening. Keep in a cool, dry place away from sunlight. \ud83d\ude9a Delivery Carefully packed to retain freshness and delivered across India .",
+      "price": "180.00",
+      "compare_at_price": "240.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 180,
+          "compare_at_price": 240
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 333,
+          "compare_at_price": 456
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/tomato-murukku.png",
+      "gallery_urls": [
+        "/images/kairali/products/tomato-murukku.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 104,
+      "seo_title": "Tomato Murukku | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Tomato Murukku prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "tomato murukku, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Kallumakkaya Murukku",
+      "slug": "kallumakkaya-murukku",
+      "subtitle": "Authentic Kallumakkaya Murukku prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Discover the bold coastal flavours of Kerala with our Kallumakkaya Murukku , a unique and irresistible snack made using fresh kallumakkaya (mussels) blended with traditional spices. Carefully prepared and shaped into crunchy murukku, this delicacy delivers a perfect balance of crisp texture and rich seafood taste in every bite. Made using time-honoured recipes and hygienic preparation methods, our Kallumakkaya Murukku captures the authentic taste of Kerala\u2019s coastal kitchens. Perfect as a tea-time snack or a special treat for seafood lovers. \u2b50 Key Features Made with fresh, quality kallumakkaya (mussels) Authentic Kerala coastal recipe Crispy murukku with rich seafood flavour Expertly spiced for a balanced taste Hygienically prepared and packed No artificial colours or preservatives \ud83d\udce6 Storage Instructions Store in a cool, dry place. Once opened, keep the pack airtight to maintain crunch and flavour. \ud83d\ude9a Shipping Available for All India delivery with safe and secure packaging.",
+      "price": "180.00",
+      "compare_at_price": "260.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 180,
+          "compare_at_price": 260
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 333,
+          "compare_at_price": 494
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/kallumakkaya-murukku.png",
+      "gallery_urls": [
+        "/images/kairali/products/kallumakkaya-murukku.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 102,
+      "seo_title": "Kallumakkaya Murukku | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Kallumakkaya Murukku prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "kallumakkaya murukku, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Spicy Banana Chips",
+      "slug": "spicy-banana-chips",
+      "subtitle": "Authentic Spicy Banana Chips prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Turn up the heat with our Spicy Banana Chips , crafted from handpicked raw Nendran bananas and sliced fresh for maximum crunch. Fried to golden perfection and seasoned with a bold blend of traditional Kerala spices, these chips offer the perfect balance of crispiness and fiery flavour in every bite. Prepared using authentic methods and quality ingredients, our spicy banana chips are hygienically packed to lock in freshness, crunch, and spice. A must-have snack for spice lovers and a perfect companion for tea-time or festive gatherings. \u2b50 Key Features Made from premium quality raw Nendran bananas Authentic Kerala-style spicy seasoning Extra crispy texture with bold, spicy taste Hygienically prepared and packed No artificial colours or preservatives Ideal for tea-time, travel, and festive snacking \ud83d\udce6 Storage Instructions Store in a cool, dry place. Keep the pack sealed after opening to retain crispiness and flavour. \ud83d\ude9a Shipping Available for All India delivery with safe and secure packaging.",
+      "price": "245.00",
+      "compare_at_price": "280.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 245,
+          "compare_at_price": 280
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 453,
+          "compare_at_price": 532
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/spicy-banana-chips.png",
+      "gallery_urls": [
+        "/images/kairali/products/spicy-banana-chips.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 100,
+      "seo_title": "Spicy Banana Chips | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Spicy Banana Chips prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "spicy banana chips, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Colocasia Chips ( Chembu chips )",
+      "slug": "chembu-chips-taro-chips",
+      "subtitle": "Authentic Colocasia Chips ( Chembu chips ) prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the authentic crunch of Kerala with our Chembu Chips , made from carefully selected fresh chembu (taro root). Thinly sliced and traditionally fried to golden perfection, these chips deliver a rich, earthy flavour with a crisp bite that brings back the taste of homemade village snacks. Prepared using time-honoured methods and high-quality ingredients, our Chembu Chips are hygienically packed to retain freshness, crunch, and aroma. Perfect as a tea-time snack or a traditional treat for every occasion. \u2b50 Key Features Made from fresh, premium quality chembu (taro root) Traditional Kerala-style preparation Crispy texture with natural earthy flavour Hygienically prepared and packed No artificial colours or preservatives Ideal for tea-time, travel, and festive snacking \ud83d\udce6 Storage Instructions Store in a cool, dry place. Keep the pack tightly sealed after opening to maintain crispiness. \ud83d\ude9a Shipping Available for All India delivery with safe and secure packaging.",
+      "price": "200.00",
+      "compare_at_price": "380.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 200,
+          "compare_at_price": 380
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 370,
+          "compare_at_price": 722
+        }
+      ],
+      "badge": "Great Deal",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/chembu-chips-taro-chips.png",
+      "gallery_urls": [
+        "/images/kairali/products/chembu-chips-taro-chips.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": true,
+      "rating": "4.90",
+      "review_count": 98,
+      "seo_title": "Colocasia Chips ( Chembu chips ) | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Colocasia Chips ( Chembu chips ) prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "colocasia chips ( chembu chips ), kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Jackfruit Halwa",
+      "slug": "jackfruit-halwa",
+      "subtitle": "Authentic Jackfruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the tropical richness of Kerala with our Jackfruit Halwa , crafted from handpicked ripe jackfruits and slow-cooked to perfection. Each bite delivers a soft, melt-in-the-mouth texture with the natural sweetness and aroma of jackfruit. Prepared using traditional methods, this halwa offers an irresistible blend of fruity flavour, pure ghee richness, and authentic Kerala craftsmanship. Perfect for gifting, celebrations, or simply enjoying a delicious moment at home. Key Features Made from fresh, ripe jackfruit for an authentic tropical flavour Traditional Kerala-style preparation for rich taste and perfect texture Pure ghee used for enhanced aroma and premium quality No artificial colours or preservatives Soft, chewy, and naturally sweet Ideal for gifting, festivals, and daily treats Packed hygienically to retain freshness",
+      "price": "285.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 285,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 542,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/jackfruit-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/jackfruit-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 96,
+      "seo_title": "Jackfruit Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Jackfruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "jackfruit halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "dry-fruit-halwas",
+      "title": "Pineapple Dry Fruit Halwa",
+      "slug": "pineapple-dry-fruit-halwa",
+      "subtitle": "Authentic Pineapple Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the perfect blend of tropical freshness and traditional sweetness with our Pineapple Dry Fruit Halwa . Made from sun-ripened pineapples, premium ghee, and a rich mix of crunchy dry fruits, this halwa delivers a burst of flavor in every bite. Its soft, glossy texture paired with the natural tanginess of pineapple makes it a refreshing twist on classic halwa. Slow-cooked to perfection using authentic methods, this halwa offers both indulgence and nourishment\u2014making it an ideal choice for festivals, gifting, or simply pampering your sweet cravings. Every piece is loaded with cashews, almonds, raisins, and figs, ensuring a delightful bite full of richness and aroma. Bring home this fruity, nut-filled delight and elevate your sweet moments with a taste that\u2019s truly unforgettable. Key Features Made with Real Pineapple Pulp Rich Dry Fruit Blend Traditional Slow-Cooked Recipe Pure Ghee Goodness Perfect Sweetness Balance Soft, Glossy Texture 100% Preservative &amp; Artificial Color-Free \u2013 Ideal for All Occasions Hygienically Prepared &amp; Freshly Packed .",
+      "price": "275.00",
+      "compare_at_price": "340.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 275,
+          "compare_at_price": 340
+        },
+        {
+          "label": "1kg",
+          "price": 522,
+          "compare_at_price": 646
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/pineapple-dry-fruit-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/pineapple-dry-fruit-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 94,
+      "seo_title": "Pineapple Dry Fruit Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Pineapple Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "pineapple dry fruit halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Mango Halwa",
+      "slug": "mango-halwa",
+      "subtitle": "Authentic Mango Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the irresistible taste of Mango Halwa , crafted from the sweetness of real mango pulp and traditional ingredients. Each soft, melt-in-the-mouth cube carries the rich aroma and vibrant flavor of ripe mangoes, slow-cooked to perfection. Its glossy texture, natural color, and balanced sweetness make it a delightful treat for all ages. Whether you enjoy it as a festive sweet, a gift to loved ones, or a daily indulgence, Mango Halwa brings the authentic taste of homemade Indian mithai straight to your plate. Fresh, flavorful, and prepared with care\u2014this is a dessert that satisfies both the heart and the taste buds. Key Features Made with Real Mango Pulp \u2013 Rich, fruity flavor from naturally ripe mangoes. Soft &amp; Melt-in-the-Mouth Texture \u2013 Smooth, glossy finish with a perfect bite. Authentic Traditional Recipe \u2013 Slow-cooked for hours to achieve the ideal consistency. Premium Quality Ingredients \u2013 Prepared using pure ghee, natural fruit pulp, and fine sugar. No Artificial Colors or Flavors \u2013 100% natural taste and aroma. Freshly Prepared in Small Batches \u2013 Ensures maximum freshness and quality in every piece. Perfect for All Occasions \u2013 Festivals, gifting, celebrations, or everyday sweet cravings.",
+      "price": "230.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 230,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 437,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "Trending",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/mango-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/mango-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": true,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 92,
+      "seo_title": "Mango Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Mango Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "mango halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Honey Dates Halwa",
+      "slug": "dates-halwa",
+      "subtitle": "Authentic Honey Dates Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Enjoy the pure goodness of Dates Halwa , a traditional sweet made from premium-quality dates slow-cooked in pure ghee for a rich, melt-in-mouth experience. Free from refined sugar, this halwa gets its natural sweetness entirely from dates, making it a healthier choice for your everyday cravings. Perfectly balanced in flavor and texture, our Dates Halwa offers a soft, chewy bite with a deep, caramel-like taste that comes from the richness of the dates. Whether you\u2019re celebrating a festival, gifting someone special, or indulging in a nutritious dessert, this halwa is sure to impress. Made using clean, high-quality ingredients, it\u2019s a delicious treat for all ages and a great energy booster anytime of the day. Product Highlights 100% Natural Sweetness \u2013 Made using premium dates with no added refined sugar. Rich &amp; Traditional Taste \u2013 Slow-cooked for a soft, melt-in-mouth texture and deep caramel flavor. Made with Pure Ghee \u2013 Prepared using high-quality ghee for authentic taste and richness. Healthy Energy Booster \u2013 Nutrient-rich, high in fiber, and packed with natural energy. No Preservatives or Artificial Flavors \u2013 Clean, wholesome ingredients you can trust. Perfect for All Ages \u2013 A delicious and healthy sweet enjoyed by kids, adults, and elders.",
+      "price": "275.00",
+      "compare_at_price": "300.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 275,
+          "compare_at_price": 300
+        },
+        {
+          "label": "1kg",
+          "price": 522,
+          "compare_at_price": 570
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/dates-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/dates-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 90,
+      "seo_title": "Honey Dates Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Honey Dates Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "honey dates halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "dry-fruit-halwas",
+      "title": "Mango Badam Dry Fruit Halwa",
+      "slug": "mango-badam-dry-fruit-halwa",
+      "subtitle": "Authentic Mango Badam Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Indulge in the exotic taste of Mango Badam Dry Fruit Halwa , a luxurious traditional sweet made with the finest quality mango pulp and hand-picked almonds. Every bite offers a burst of natural mango flavor complemented by the crunch of roasted nuts, creating a delightful balance of taste and texture. Prepared using pure ghee and slow-cooked for perfection, this halwa features a soft, chewy consistency enriched with cashews, raisins, and other premium dry fruits. Its vibrant color, refreshing aroma, and rich fruity sweetness make it a treat that stands out from ordinary halwas. Product Highlights \u2714 Made with fresh mango pulp for a naturally sweet, fruity flavor \u2714 Loaded with premium almonds &amp; dry fruits \u2714 Soft, chewy, melt-in-mouth texture \u2714 100% pure ingredients \u2014 no artificial colors or preservatives \u2714 Perfect for gifting, celebrations, and everyday indulgence",
+      "price": "275.00",
+      "compare_at_price": "305.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 275,
+          "compare_at_price": 305
+        },
+        {
+          "label": "1kg",
+          "price": 522,
+          "compare_at_price": 580
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/mango-badam-dry-fruit-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/mango-badam-dry-fruit-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 88,
+      "seo_title": "Mango Badam Dry Fruit Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Mango Badam Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "mango badam dry fruit halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "dry-fruit-halwas",
+      "title": "Pista Dry Fruit Halwa",
+      "slug": "pista-dry-fruit-halwa",
+      "subtitle": "Authentic Pista Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Indulge in the luxurious taste of our Pista Dry Fruit Halwa , a vibrant, soft, and mouth-watering sweet crafted with the finest ingredients. Made using premium pistachios, pure ghee, and high-quality dry fruits , this halwa offers a perfect balance of rich flavour, chewy texture, and natural sweetness. Each cube is packed with crunchy pista pieces , blended beautifully into a smooth, melt-in-the-mouth halwa that delivers a truly royal dessert experience. Its striking green colour and glossy finish make it not just delicious\u2014but visually irresistible. Why You\u2019ll Love It Made with premium pistachios &amp; assorted dry fruits Rich, authentic taste with a soft &amp; chewy texture Prepared using pure ghee for unmatched flavour 100% vegetarian, no artificial flavours Perfect for gifting, celebrations, or daily indulgence",
+      "price": "285.00",
+      "compare_at_price": "350.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 285,
+          "compare_at_price": 350
+        },
+        {
+          "label": "1kg",
+          "price": 542,
+          "compare_at_price": 665
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/pista-dry-fruit-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/pista-dry-fruit-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 86,
+      "seo_title": "Pista Dry Fruit Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Pista Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "pista dry fruit halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "dry-fruit-halwas",
+      "title": "Walnut Dry Fruit Halwa",
+      "slug": "walnut-dry-fruit-halwa",
+      "subtitle": "Authentic Walnut Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Indulge in the luxurious taste of Walnut Dry Fruit Halwa , a rich and premium sweet made with handpicked walnuts, cashews, raisins, and pure ghee. Slow-cooked to perfection, this halwa offers a natural sweetness, irresistible texture, and a delightful nutty aroma. Packed with nutrition and energy, it\u2019s perfect for celebrations, gifting, and satisfying your sweet cravings the healthy way. Enjoy the perfect blend of tradition and premium quality in every bit Key Features \u2714 Made with Premium Walnuts \u2013 Rich, crunchy and full of natural flavour \u2714 Loaded with Dry Fruits \u2013 Cashews, raisins &amp; other nuts blended perfectly \u2714 Pure Ghee Preparation \u2013 Authentic aroma and melt-in-mouth goodness \u2714 Freshly Handmade \u2013 No mass production, only small-batch quality \u2714 No Artificial Colours or Flavours \u2714 Perfect for Gifting &amp; Festivals",
+      "price": "285.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 285,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 542,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/walnut-dry-fruit-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/walnut-dry-fruit-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 84,
+      "seo_title": "Walnut Dry Fruit Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Walnut Dry Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "walnut dry fruit halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Pineapple Halwa",
+      "slug": "pineapple-halwa",
+      "subtitle": "Authentic Pineapple Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the refreshing, fruity delight of Classic Pineapple Halwa from Kairali Sweets\u2014where traditional Kerala craftsmanship meets the vibrant flavour of real pineapple. Made using fresh pineapple pulp, pure ghee, premium sugar , and a slow-cooked halwa-making process, this sweet treat delivers a perfect balance of tangy, juicy, and rich flavours. Each bite offers a soft, glossy, melt-in-mouth texture combined with the natural aroma of pineapple, making it a favourite choice for celebrations, gifting, and everyday indulgence. Freshly prepared and hygienically packed, our Classic Pineapple Halwa guarantees authentic taste and long-lasting freshness in every cube. Key Features Made with Real Pineapple Pulp \u2013 Enjoy the natural fruity aroma and refreshing tangy-sweet taste. Bright &amp; Glossy Texture \u2013 Soft, juicy, and perfectly cooked using traditional Kerala halwa techniques. Premium Ingredients \u2013 Crafted with pure ghee, fresh fruits, and high-quality ingredients. Authentic Kerala Recipe \u2013 Slow-cooked by expert halwa makers for rich depth and flavour. Freshly &amp; Safely Packed \u2013 Retains freshness, aroma, and perfect texture during delivery. Perfect for Every Occasion \u2013 Great for gifting, festivals, parties, or personal treats.",
+      "price": "235.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 235,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 446,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/pineapple-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/pineapple-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 82,
+      "seo_title": "Pineapple Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Pineapple Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "pineapple halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "classic-flavours",
+      "title": "Classic Red Halwa",
+      "slug": "classic-red-halwa-2",
+      "subtitle": "Authentic Classic Red Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Enjoy the timeless flavour of Classic Red Halwa , a Kerala-special sweet made using wheat milk, pure ghee, and slow-cooked to perfection. Its vibrant red colour, chewy texture, and rich aroma make it a favourite across generations. Each bite is indulgent, flavour-packed, and crafted using traditional techniques that bring authentic taste to every cube. Perfect for festivals, gifting, or treating yourself to a premium sweet experience. \u2728 Key Features Traditional Kerala Recipe \u2013 Slow-cooked for hours to achieve authentic taste and perfect chewiness. Rich &amp; Flavourful \u2013 A classic sweet with bold colour and deep aroma. Premium Ingredients \u2013 Made with wheat milk, pure ghee, and high-quality ingredients. Vibrant Red Colour \u2013 Attractive, appetizing, and signature to classic halwa. Perfect Chewy Texture \u2013 Soft, glossy, and enjoyable in every bite. Fresh &amp; Hygienically Packed \u2013 Ensures long-lasting taste and quality.",
+      "price": "180.00",
+      "compare_at_price": "200.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 180,
+          "compare_at_price": 200
+        },
+        {
+          "label": "1kg",
+          "price": 342,
+          "compare_at_price": 380
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/classic-red-halwa-2.png",
+      "gallery_urls": [
+        "/images/kairali/products/classic-red-halwa-2.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 80,
+      "seo_title": "Classic Red Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Classic Red Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "classic red halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Tender Coconut Halwa",
+      "slug": "tender-coconut-halwa",
+      "subtitle": "Authentic Tender Coconut Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Indulge in the fresh tropical taste of Tender Coconut Halwa , crafted using real tender coconut pulp, premium ghee, and traditional Kerala-style preparation. Every bite is soft, juicy, and rich with natural coconut flavour\u2014making it one of the most loved halwas from Kairali Sweets . Perfect for gifting, festive celebrations, or simply treating yourself to something special. Key Features Made with Fresh Tender Coconut \u2013 Natural flavour and perfect softness in every cube. Melt-in-Mouth Texture \u2013 Smooth, juicy, and delicious. Premium Quality Ingredients \u2013 Prepared with pure ghee, fresh coconut, and high-quality ingredients. Traditional Kerala Recipe \u2013 Authentic taste crafted by expert halwa makers. Freshly Packed \u2013 Hygienically packed to retain taste, aroma, and freshness. Perfect for All Occasions \u2013 Festivals, gifting, snacks, parties, and celebrations. All-India Delivery Available \u2013 Delivered safely to your doorstep.",
+      "price": "265.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 265,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 504,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "Trending",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/tender-coconut-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/tender-coconut-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": true,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 78,
+      "seo_title": "Tender Coconut Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Tender Coconut Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "tender coconut halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "regional-halwas",
+      "title": "Carrot Halwa",
+      "slug": "carrot-halwa",
+      "subtitle": "Authentic Carrot Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the rich, authentic taste of Kerala with our Premium Carrot Halwa , prepared using a traditional slow-cooking method passed down through generations. Each cube is crafted from fresh carrots, pure ghee, and natural ingredients, giving it a soft, melt-in-the-mouth texture with perfect sweetness. Our halwa is cooked slowly to bring out its deep colour, glossy finish, and signature aroma. With every bite, you\u2019ll enjoy a blend of natural flavours and the richness of Kerala-style sweets. Perfect for gifting, celebrations, or simply treating yourself to a premium dessert. Why You\u2019ll Love It Made with fresh carrots and pure ghee Traditional Kerala slow-cooked recipe Soft, juicy &amp; flavour-packed texture No artificial colours or preservatives Perfect for festive gifting &amp; daily enjoyment",
+      "price": "245.00",
+      "compare_at_price": "299.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 245,
+          "compare_at_price": 299
+        },
+        {
+          "label": "1kg",
+          "price": 466,
+          "compare_at_price": 568
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/carrot-halwa.jpeg",
+      "gallery_urls": [
+        "/images/kairali/products/carrot-halwa.jpeg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 76,
+      "seo_title": "Carrot Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Carrot Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "carrot halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Grape Halwa",
+      "slug": "grape-halwa",
+      "subtitle": "Authentic Grape Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Discover the rich, fruity sweetness of our Grape Halwa , a unique delicacy crafted from fresh, handpicked grapes slow-cooked to perfection. This special halwa blends natural grape pulp, pure ghee, and aromatic cardamom to create a glossy, chewy, and flavour-packed dessert that stands out from traditional halwa varieties. Each bite bursts with the authentic taste of real grapes\u2014 no artificial colours, flavours, or preservatives . Its deep purple colour, smooth texture, and rich aroma make it a perfect treat for sweet lovers who enjoy something new and refreshing. Whether it\u2019s for gifting, celebrations, festivals, or everyday snacking, our Grape Halwa brings a premium, fruity twist to your dessert table. Key Features Made using fresh, juicy grape pulp Rich fruity flavour with natural colour Slow-cooked for glossy texture and enhanced taste No artificial colours or preservatives Soft, chewy, and melt-in-the-mouth Prepared using a traditional recipe Hygienically made and securely packed Ideal for festivals, gifting, and everyday sweets",
+      "price": "255.00",
+      "compare_at_price": "290.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 255,
+          "compare_at_price": 290
+        },
+        {
+          "label": "1kg",
+          "price": 484,
+          "compare_at_price": 551
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/grape-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/grape-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 74,
+      "seo_title": "Grape Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Grape Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "grape halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Banana Halwa",
+      "slug": "banana-halwa",
+      "subtitle": "Authentic Banana Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Indulge in the rich, traditional taste of Kerala Banana Halwa , made from premium Nendran bananas, pure jaggery, and freshly churned ghee. Slow-cooked to perfection, this halwa delivers a glossy texture, deep caramel flavour, and a soft, chewy bite that melts in your mouth. Our Banana Halwa is crafted using time-honoured techniques with no artificial colours, flavours, or preservatives , making it a naturally delicious and wholesome sweet for every occasion. Perfect for festivals, gifting, celebrations, or simply treating yourself to an authentic Kerala delight. \u2728 Key Features Made from 100% Kerala Nendran bananas Sweetened with pure jaggery , no refined sugar Slow-cooked for rich flavour &amp; perfect texture No preservatives, no artificial flavours Soft, chewy, and naturally aromatic Handcrafted using traditional Kerala recipes Ideal for gifting &amp; festive celebrations Hygienically packed for freshness",
+      "price": "285.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 285,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 542,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/banana-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/banana-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 72,
+      "seo_title": "Banana Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Banana Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "banana halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Watermelon Halwa",
+      "slug": "watermelon-halwa",
+      "subtitle": "Authentic Watermelon Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Indulge in the vibrant taste of our Watermelon Halwa , a unique fruit-based sweet crafted with real watermelon pulp, pure ghee, and premium nuts. Each bite delivers a juicy, refreshing flavour that perfectly balances sweetness and richness. Its bright red colour and soft, chewy texture make it a standout dessert for any occasion. Slow-cooked in the traditional style, this premium watermelon halwa preserves the natural aroma and freshness of the fruit while offering the authentic taste of Kerala-style halwa. Whether you&#8217;re gifting, celebrating, or simply treating yourself, this fruity halwa is guaranteed to delight. Key Features Made with 100% real watermelon pulp Rich, glossy texture with a refreshing, fruity flavour Blended with premium nuts for added crunch No artificial flavours or preservatives Hygienically prepared in small batches Perfect for festivals, gifting, and daily dessert cravings",
+      "price": "255.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 255,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 484,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/watermelon-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/watermelon-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 70,
+      "seo_title": "Watermelon Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Watermelon Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "watermelon halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Strawberry Halwa",
+      "slug": "strawberry-halwa",
+      "subtitle": "Authentic Strawberry Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Enjoy the refreshing taste of real strawberries blended with the richness of traditional halwa. Our Strawberry Halwa is made using premium ghee, fresh strawberry pulp, and high-quality ingredients that create a smooth, melt-in-the-mouth texture. Its bright colour, fruity aroma, and authentic sweetness make it a favourite among all age groups. Key Features Made with real strawberry puree Rich, soft and flavourful texture Prepared in small batches for consistent quality 100% fresh ingredients \u2013 no artificial flavours Perfect for gifting, festivals, and everyday dessert cravings Why It\u2019s Special This halwa combines classic Indian sweet-making with the freshness of strawberries, offering a unique taste you won\u2019t find anywhere else. Ideal for customers looking for fruity sweets with a premium finish.",
+      "price": "350.00",
+      "compare_at_price": "450.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 350,
+          "compare_at_price": 450
+        },
+        {
+          "label": "1kg",
+          "price": 665,
+          "compare_at_price": 855
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/strawberry-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/strawberry-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 68,
+      "seo_title": "Strawberry Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Strawberry Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "strawberry halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "classic-flavours",
+      "title": "Classic Black Halwa",
+      "slug": "classic-black-halwa",
+      "subtitle": "Authentic Classic Black Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the bold and authentic taste of our Classic Black Halwa , a premium Kerala-style sweet crafted using high-quality maida , pure ghee, and traditional caramelized techniques. Known for its deep color, rich aroma, and chewy texture, this halwa delivers an unforgettable flavor in every bite. Slow-cooked to perfection, each batch carries the classic taste of tradition\u2014soft, glossy, and perfectly balanced in sweetness. Whether it\u2019s for celebrations, gifting, or everyday enjoyment, this halwa stands out as a truly unique and delicious treat. Key Features \u2714 Made with premium maida \u2714 Deep black caramelized color \u2714 Soft, glossy, and chewy texture \u2714 Slow-cooked with pure ghee for rich flavor \u2714 Freshly made and hygienically packed \u2714 Perfect for festivals, gifting, and daily snacking \u2714 Available with All-India Delivery Why Our Classic Black Halwa Is Special Our Black Halwa is prepared using traditional Kerala slow-cooking methods that bring out the signature deep color and rich, caramel-like taste. The mix of maida, ghee, and carefully developed flavors makes this halwa a favorite among those who love authentic sweets.",
+      "price": "180.00",
+      "compare_at_price": "220.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 180,
+          "compare_at_price": 220
+        },
+        {
+          "label": "1kg",
+          "price": 342,
+          "compare_at_price": 418
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/classic-black-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/classic-black-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 66,
+      "seo_title": "Classic Black Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Classic Black Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "classic black halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "classic-flavours",
+      "title": "Classic Yellow Halwa",
+      "slug": "classic-yellow-halwa",
+      "subtitle": "Authentic Classic Yellow Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Discover the rich and authentic taste of our Classic Yellow Halwa , a traditional Kerala-style sweet made using premium maida , pure ghee, and high-quality natural flavors. Slow-cooked to perfection, this halwa offers a soft, chewy, and glossy texture that melts effortlessly in your mouth. Its bright yellow color, rich aroma, and perfectly balanced sweetness make it a favorite for festivals, celebrations, gifting, and everyday snacking. Every batch is freshly prepared to maintain true traditional taste and top-notch freshness. Key Features \u2714 Prepared using premium maida \u2714 Soft, glossy, and chewy halwa texture \u2714 Naturally vibrant yellow color \u2714 Richly flavored with pure ghee \u2714 Freshly made and hygienically packed \u2714 Perfect for festivals, gifting, and everyday treats \u2714 Available with All-India Delivery Why Our Classic Yellow Halwa Stands Out Crafted using traditional slow-cooking techniques, our halwa carries the real essence of Kerala sweetness. The smoothness of maida combined with ghee and authentic preparation creates a delicious halwa that keeps you craving more.",
+      "price": "200.00",
+      "compare_at_price": "250.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 200,
+          "compare_at_price": 250
+        },
+        {
+          "label": "1kg",
+          "price": 380,
+          "compare_at_price": 475
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/classic-yellow-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/classic-yellow-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 64,
+      "seo_title": "Classic Yellow Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Classic Yellow Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "classic yellow halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "classic-flavours",
+      "title": "Classic Dry Coconut Halwa",
+      "slug": "classic-dry-coconut-halwa",
+      "subtitle": "Authentic Classic Dry Coconut Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the delightful taste of our Classic Dry Coconut Halwa , a traditional sweet made using premium maida , rich dry coconut, pure ghee, and natural flavors. This halwa is slow-cooked to perfection, giving it a soft, chewy, and aromatic texture that makes every bite unforgettable. Infused with the authentic taste of dry coconut, this halwa stands out with its unique flavor, mild sweetness, and traditional charm. Perfect for festivals, gifting, and everyday snacking, it is freshly prepared and packed to maintain premium quality and freshness. Key Features \u2714 Made with high-quality maida \u2714 Enriched with dry coconut for a rich, nutty flavor \u2714 Soft, chewy, and glossy texture \u2714 Prepared using pure ghee and traditional methods \u2714 Freshly made and hygienically packed \u2714 Ideal for festivals, celebrations, gifting, and daily treats \u2714 Delivered across All-India Why Our Dry Coconut Halwa Is Special Our halwa is handcrafted in small batches to preserve authentic flavor and freshness. The blend of maida, dry coconut, and ghee creates a delicious, aromatic sweet that customers love for its traditional taste and perfect texture.",
+      "price": "200.00",
+      "compare_at_price": "260.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 200,
+          "compare_at_price": 260
+        },
+        {
+          "label": "1kg",
+          "price": 380,
+          "compare_at_price": 494
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/classic-dry-coconut-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/classic-dry-coconut-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 62,
+      "seo_title": "Classic Dry Coconut Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Classic Dry Coconut Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "classic dry coconut halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "classic-flavours",
+      "title": "Classic Green Halwa",
+      "slug": "classic-green-halwa",
+      "subtitle": "Authentic Classic Green Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Enjoy the unique and refreshing taste of our Classic Green Halwa , a beautifully colored Kerala-style sweet made using premium maida , pure ghee, and traditional ingredients. This halwa is slow-cooked to achieve a soft, glossy, and chewy texture , giving you a melt-in-mouth experience with every bite. The vibrant green color, rich aroma, and perfect sweetness make this halwa a favorite for festivals, gifting, and daily snacking. Each batch is freshly prepared to maintain authentic taste and top-quality freshness. Key Features \u2714 Made with high-quality maida \u2714 Soft, glossy, and chewy traditional texture \u2714 Naturally vibrant green color \u2714 Rich flavor from pure ghee \u2714 Freshly made and hygienically packed \u2714 Ideal for festivals, gifting, and everyday treats \u2714 Available with All-India Delivery Why Our Classic Green Halwa Stands Out Prepared using traditional slow-cooking methods, our halwa captures the true essence of Kerala-style sweets. The combination of maida, ghee, and our signature preparation technique gives it a taste that\u2019s both refreshing and unforgettable. Bring home this unique and delicious sweet today. Order your Classic Green Halwa (Maida Halwa) now!",
+      "price": "200.00",
+      "compare_at_price": "250.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 200,
+          "compare_at_price": 250
+        },
+        {
+          "label": "1kg",
+          "price": 380,
+          "compare_at_price": 475
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/classic-green-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/classic-green-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 60,
+      "seo_title": "Classic Green Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Classic Green Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "classic green halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "regional-halwas",
+      "title": "Lakshadweep Halwa \u2013 Authentic Island Special Delight",
+      "slug": "lakshadweep-halwa-authentic-island-special-delight",
+      "subtitle": "Authentic Lakshadweep Halwa \u2013 Authentic Island Special Delight prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the rich, traditional taste of Lakshadweep Halwa , a famous island delicacy crafted with pure coconut, ghee, and natural palm jaggery. Prepared using age-old coastal recipes, this halwa delivers a unique tropical flavor that is soft, chewy, and irresistibly aromatic. Each batch is slow-cooked to perfection, giving it a glossy texture and a naturally sweet taste without any artificial colors or preservatives. Wrapped in traditional leaf packaging, it carries the true essence of Lakshadweep\u2019s culinary heritage. \u2714 100% Natural Ingredients \u2714 Traditional Island Recipe \u2714 Rich Coconut &amp; Ghee Flavor \u2714 No Artificial Additives \u2714 Freshly Made and Hygienically Packed Perfect as a special treat, a gift, or an authentic taste of the islands\u2014Lakshadweep Halwa is a must-try for every sweet lover.",
+      "price": "200.00",
+      "compare_at_price": "299.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 200,
+          "compare_at_price": 299
+        },
+        {
+          "label": "1kg",
+          "price": 380,
+          "compare_at_price": 568
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/lakshadweep-halwa-authentic-island-special-delight.png",
+      "gallery_urls": [
+        "/images/kairali/products/lakshadweep-halwa-authentic-island-special-delight.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 58,
+      "seo_title": "Lakshadweep Halwa \u2013 Authentic Island Special Delight | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Lakshadweep Halwa \u2013 Authentic Island Special Delight prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "lakshadweep halwa \u2013 authentic island special delight, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Banana Chips",
+      "slug": "banana-chips",
+      "subtitle": "Authentic Banana Chips prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Enjoy the authentic crunch of Kerala with our Banana Chips , freshly made from premium raw bananas and fried to golden perfection. Each chip is thinly sliced, perfectly crisp, and lightly seasoned to bring you the traditional taste everyone loves. Our banana chips are prepared using high-quality oil and hygienic methods to ensure freshness, flavour, and long-lasting crispness. Perfect as a tea-time snack, travel companion, or anytime crunchy treat, these chips deliver the ideal balance of taste, aroma, and texture. Key Highlights Made from fresh, premium-quality raw bananas Crispy, golden, and full of traditional Kerala flavour Lightly seasoned for a natural and authentic taste Hygienically prepared for maximum freshness Perfect for snacking, gifting, and daily munching",
+      "price": "190.00",
+      "compare_at_price": "350.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 190,
+          "compare_at_price": 350
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 352,
+          "compare_at_price": 665
+        }
+      ],
+      "badge": "Trending",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/banana-chips.png",
+      "gallery_urls": [
+        "/images/kairali/products/banana-chips.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": true,
+      "is_festive": false,
+      "is_deal": true,
+      "rating": "4.90",
+      "review_count": 56,
+      "seo_title": "Banana Chips | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Banana Chips prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "banana chips, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "snacks-items",
+      "title": "Kozhi Ada (Crispy Chicken Pocket)",
+      "slug": "kozhi-ada-crispy-chicken-pocket",
+      "subtitle": "Authentic Kozhi Ada (Crispy Chicken Pocket) prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the authentic taste of Kerala with our **Kozhi Ada**, a traditional Malabar delicacy filled with rich, flavourful chicken. Each ada is handcrafted with a crisp outer layer and a juicy, mildly spiced chicken filling cooked to perfection. With the perfect balance of aroma, texture, and taste, Kozhi Ada is an irresistible snack for any occasion. Prepared using high-quality ingredients and traditional recipes, our Kozhi Ada brings you the same homemade goodness you remember. Ideal for evening tea, party platters, or festive treats \u2014 this is a must-try savoury for all food lovers. &#8212; ### **Key Highlights** * Authentic Malabar Kozhi Ada * Crispy outer layer with juicy chicken filling * Made using fresh, high-quality ingredients * Perfect for snacks, parties &amp; special occasions * Hygienically prepared for premium quality",
+      "price": "230.00",
+      "compare_at_price": "320.00",
+      "weight_label": "250g Pack",
+      "variants": [
+        {
+          "label": "250g Pack",
+          "price": 230,
+          "compare_at_price": 320
+        },
+        {
+          "label": "500g Family Pack",
+          "price": 426,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "",
+      "ingredients": "Nendran Banana / Lentils / Spices, Cold-pressed Coconut Oil, Rock Salt.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "Prepared in a kitchen handling tree nuts & wheat.",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/kozhi-ada-crispy-chicken-pocket.png",
+      "gallery_urls": [
+        "/images/kairali/products/kozhi-ada-crispy-chicken-pocket.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 54,
+      "seo_title": "Kozhi Ada (Crispy Chicken Pocket) | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Kozhi Ada (Crispy Chicken Pocket) prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "kozhi ada (crispy chicken pocket), kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "assorted-boxes",
+      "title": "Kozhikoden Mixed Halwa \u2013 500g Pack",
+      "slug": "kozhikoden-mixed-halwa-500g-pack",
+      "subtitle": "Authentic Kozhikoden Mixed Halwa \u2013 500g Pack prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Taste the authentic sweetness of Kerala with our *Kozhikoden Mixed Halwa (500g)* \u2014 a delicious assortment of premium halwa varieties handcrafted using traditional recipes. Made with pure coconut oil and the finest natural ingredients, each piece delivers the rich, chewy texture and irresistible flavor that Kozhikode is famous for. Enjoy a delightful mix of flavors like *Black Halwa, Mango, Pineapple, Watermelon, and Dry Fruit*, perfectly balanced for every taste. Whether you\u2019re gifting loved ones or treating yourself, this half-kilo box is the perfect choice for a truly authentic halwa experience. #### *Product Highlights* * 500g box of assorted Kozhikoden halwa varieties * Authentic Kerala recipe made with pure coconut oil * Fresh, soft, and rich in flavor * 100% vegetarian and free from preservatives * Ideal for gifting, sharing, or festive occasions Bring home the *real taste of Kozhikode\u2019s sweet tradition* \u2014 a small box filled with big flavors and memories.",
+      "price": "360.00",
+      "compare_at_price": "450.00",
+      "weight_label": "500g Pack",
+      "variants": [
+        {
+          "label": "500g Pack",
+          "price": 360,
+          "compare_at_price": 450
+        }
+      ],
+      "badge": "Bestseller",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/kozhikoden-mixed-halwa-500g-pack.jpeg",
+      "gallery_urls": [
+        "/images/kairali/products/kozhikoden-mixed-halwa-500g-pack.jpeg",
+        "/images/kairali/products/kozhikoden-mixed-halwa-500g-pack-2.jpg",
+        "/images/kairali/products/kozhikoden-mixed-halwa-500g-pack-3.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": true,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 52,
+      "seo_title": "Kozhikoden Mixed Halwa \u2013 500g Pack | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Kozhikoden Mixed Halwa \u2013 500g Pack prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "kozhikoden mixed halwa \u2013 500g pack, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "assorted-boxes",
+      "title": "Kozhikoden Mixed Halwa \u2013 1 Kg Pack",
+      "slug": "kozhikoden-mixed-halwa-1-kg-pack",
+      "subtitle": "Authentic Kozhikoden Mixed Halwa \u2013 1 Kg Pack prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Delight in the authentic taste of *Kozhikode\u2019s legendary halwa, lovingly prepared using time-honored recipes and premium ingredients. Our **Kozhikoden Mixed Halwa (1 kg)* brings together a perfect medley of flavors and colors \u2014 from the classic *Black Halwa* to fruity favorites like *Mango, Pineapple, and Watermelon*, along with nut-rich varieties that melt in your mouth. Every bite captures the *essence of Kerala\u2019s sweet tradition*, crafted with pure coconut oil, fresh ingredients, and the signature texture Kozhikoden halwa is famous for. #### *Product Highlights* * 1 kg box of assorted Kozhikoden halwa varieties * Made with authentic Kerala ingredients and methods * Soft, chewy, and rich in traditional flavors * 100% vegetarian and free from preservatives * Perfect for gifting, festivals, or everyday indulgence Bring home the *true taste of Kozhikode* \u2014 a sweet celebration of flavor, culture, and craftsmanship in every bite.",
+      "price": "570.00",
+      "compare_at_price": "600.00",
+      "weight_label": "1 Kg Pack",
+      "variants": [
+        {
+          "label": "1 Kg Pack",
+          "price": 570,
+          "compare_at_price": 600
+        }
+      ],
+      "badge": "Gift Box",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/kozhikoden-mixed-halwa-1-kg-pack.jpeg",
+      "gallery_urls": [
+        "/images/kairali/products/kozhikoden-mixed-halwa-1-kg-pack.jpeg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": true,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 50,
+      "seo_title": "Kozhikoden Mixed Halwa \u2013 1 Kg Pack | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Kozhikoden Mixed Halwa \u2013 1 Kg Pack prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "kozhikoden mixed halwa \u2013 1 kg pack, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "assorted-boxes",
+      "title": "24 Variety Premium Kozhikoden Halwa Box",
+      "slug": "24-variety-premium-kozhikoden-halwa-box",
+      "subtitle": "Authentic 24 Variety Premium Kozhikoden Halwa Box prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the rich heritage of Kozhikode with our *24 Variety Premium Halwa Box* from Kairali Sweets. Each piece is crafted with the finest ingredients, offering a perfect blend of sweetness, texture, and traditional flavor. From fruity delights like *Mango, Pineapple, and Watermelon* to exotic selections such as *Green Chilli, Fig, and Dry Fruit Black*, this box is a treat for every palate. Beautifully packed in a *luxurious golden gift box*, this assortment makes a perfect gift for festivals, celebrations, or a sweet indulgence for yourself. #### *Highlights:* * 24 assorted premium halwa varieties * Authentic Kozhikoden recipe * 100% natural ingredients \u2013 no preservatives * Ideal for gifting or personal enjoyment * Packed hygienically to retain freshness and flavor Indulge in the *true taste of Kerala\u2019s tradition* \u2013 every bite tells a story of authenticity, craftsmanship, and sweetness.",
+      "price": "1250.00",
+      "compare_at_price": "1450.00",
+      "weight_label": "24 Varieties Box",
+      "variants": [
+        {
+          "label": "24 Varieties Box",
+          "price": 1250,
+          "compare_at_price": 1450
+        }
+      ],
+      "badge": "Bestseller",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/24-variety-premium-kozhikoden-halwa-box.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/24-variety-premium-kozhikoden-halwa-box.jpg",
+        "/images/kairali/products/24-variety-premium-kozhikoden-halwa-box-2.jpeg"
+      ],
+      "stock": 75,
+      "is_bestseller": true,
+      "is_trending": false,
+      "is_festive": true,
+      "is_deal": true,
+      "rating": "4.70",
+      "review_count": 18,
+      "seo_title": "24 Variety Premium Kozhikoden Halwa Box | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic 24 Variety Premium Kozhikoden Halwa Box prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "24 variety premium kozhikoden halwa box, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "dry-fruit-halwas",
+      "title": "Fig Dry Fruits Halwa",
+      "slug": "kozhikoden-fig-halwa",
+      "subtitle": "Authentic Fig Dry Fruits Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the royal taste of **Kozhikoden Fig Halwa (Anjeer Halwa)** \u2014 a delicious fusion of tradition and health. Made using **handpicked figs**, **pure ghee**, **premium nuts**, and **authentic Kozhikoden halwa techniques**, this sweet treat delivers a chewy texture and a burst of natural fruity flavor. &nbsp; Each bite is enriched with **the goodness of figs**, known for their high fiber, iron, and antioxidant content. The **slow-cooked preparation in ghee** brings out a rich aroma and glossy texture that makes it irresistible. &nbsp; Perfect for gifting, celebrations, or simply indulging in a guilt-free dessert, our Fig Halwa blends taste and nutrition in the most authentic way. &nbsp; &#8212; &nbsp; ### **Key Highlights:** &nbsp; * Made with natural figs and dry fruits * 100% pure ghee \u2013 no artificial colors or preservatives * Traditional Kozhikoden recipe * Rich in fiber and antioxidants * Ideal for festivals, gifting, and everyday indulgence",
+      "price": "285.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 285,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 542,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/kozhikoden-fig-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/kozhikoden-fig-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 46,
+      "seo_title": "Fig Dry Fruits Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Fig Dry Fruits Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "fig dry fruits halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "regional-halwas",
+      "title": "Ghee Red Halwa",
+      "slug": "kozhikoden-ghee-red-halwa",
+      "subtitle": "Authentic Ghee Red Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience the timeless tradition of Kerala\u2019s most loved sweet \u2014 *Kozhikoden Ghee Red Halwa*. Prepared using *pure cow ghee, **premium quality flour, and **natural coloring*, this halwa delivers the signature glossy texture and mouth-watering aroma that make Kozhikoden sweets famous. Each bite is loaded with flavor, thanks to slow cooking over a steady flame \u2014 a process that locks in the richness and gives this halwa its perfect chewiness. The vibrant red color adds a festive touch, making it a favorite for special occasions like weddings, festivals, and family gatherings. \u2728 *Highlights:* * Made with 100% pure ghee * Authentic Kozhikoden recipe * Rich flavor and soft, chewy texture * No preservatives or artificial additives * Perfect for gifting and celebrations \ud83c\udf6c *Storage:* Store in an airtight container at room temperature. \u23f3 *Shelf Life:* Up to 20 days.",
+      "price": "285.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 285,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 542,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/kozhikoden-ghee-red-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/kozhikoden-ghee-red-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 44,
+      "seo_title": "Ghee Red Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Ghee Red Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "ghee red halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "regional-halwas",
+      "title": "Green Chilly Halwa",
+      "slug": "green-chilly-halwa",
+      "subtitle": "Authentic Green Chilly Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Experience a daringly delicious creation with our *Green Chilly Halwa, a modern innovation inspired by Kerala\u2019s traditional halwa-making heritage. Carefully prepared from **fresh green chilies, pure **wheat extract, and **aromatic ghee, this halwa offers a one-of-a-kind combination of **sweetness and spice* that awakens your taste buds with every bite. Each glossy green cube is perfectly cooked to achieve a chewy texture and a balanced flavor profile \u2014 spicy, sweet, and incredibly satisfying. Ideal for those who love experimenting with *unique Indian sweets* that break the ordinary. \u2705 *Key Features:* * Made with fresh green chilies for a natural spicy flavor * Traditional Kerala-style preparation * Cooked slowly in pure ghee for authentic taste and texture * No artificial colors, flavors, or preservatives * A perfect treat for adventurous food lovers \u2728 *Storage Instructions:* Store in a cool, dry place. Refrigerate after opening to retain freshness and texture. \ud83c\udf81 *Ideal For:* Festivals, gifting, and anyone who loves a bold and innovative sweet with a spicy twist.",
+      "price": "260.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 260,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 494,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/green-chilly-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/green-chilly-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 42,
+      "seo_title": "Green Chilly Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Green Chilly Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "green chilly halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Kiwi Halwa",
+      "slug": "kiwi-halwa",
+      "subtitle": "Authentic Kiwi Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Discover a new taste experience with our *Kiwi Halwa, a modern take on the beloved **Kozhikoden halwa. Prepared from **fresh kiwi fruit pulp, pure wheat extract, sugar, and rich ghee, this halwa combines **fruity freshness* with the *smooth, chewy texture* of traditional halwa. Each bite delivers a perfect balance of *natural sweetness and mild tang, making it a favorite for those who love **unique, fruit-based desserts*. Whether enjoyed as a festive treat, a gift, or a post-meal delight, this halwa brings a burst of tropical flavor to your table. \u2705 *Key Features:* * Made with real kiwi pulp for authentic flavor * Traditional Kerala-style halwa with a modern twist * Cooked in pure ghee for a rich and smooth texture * No artificial colors, flavors, or preservatives * Perfect for gifting and celebrations \u2728 *Storage Instructions:* Store in a cool, dry place. Refrigerate after opening to retain freshness and texture. \ud83c\udf81 *Ideal For:* Festivals, family gatherings, or anyone who loves fruit-flavored Indian sweets with a premium touch.",
+      "price": "295.00",
+      "compare_at_price": "340.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 295,
+          "compare_at_price": 340
+        },
+        {
+          "label": "1kg",
+          "price": 560,
+          "compare_at_price": 646
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/kiwi-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/kiwi-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 40,
+      "seo_title": "Kiwi Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Kiwi Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "kiwi halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "fruit-halwas",
+      "title": "Exotic Passion Fruit Halwa",
+      "slug": "exotic-passion-fruit-halwa",
+      "subtitle": "Authentic Exotic Passion Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Bring a tropical twist to your dessert table with our *Passion Fruit Halwa, crafted from the perfect blend of **pure passion fruit pulp, sugar, ghee, and wheat extract. This unique halwa combines the richness of traditional **Kozhikoden halwa* with the tangy sweetness of passion fruit, offering a refreshing and mouth-watering experience. Slow-cooked to achieve that signature chewy texture and natural sheen, this halwa not only pleases your palate but also adds a burst of fruity freshness to every bite. \u2705 *Key Features:* * Made with real passion fruit pulp * Traditional Kerala-style preparation * Unique balance of tangy and sweet flavors * Cooked in pure coconut oil for rich taste * No artificial colors or preservatives \u2728 *Storage Instructions:* Keep in a cool, dry place. Refrigerate after opening to maintain freshness and texture. \ud83c\udf81 *Ideal For:* Festivals, gifting, or anyone who loves exploring new and exotic dessert flavors with a traditional touch.",
+      "price": "180.00",
+      "compare_at_price": "200.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 180,
+          "compare_at_price": 200
+        },
+        {
+          "label": "1kg",
+          "price": 342,
+          "compare_at_price": 380
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/exotic-passion-fruit-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/exotic-passion-fruit-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 38,
+      "seo_title": "Exotic Passion Fruit Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Exotic Passion Fruit Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "exotic passion fruit halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "regional-halwas",
+      "title": "Seed Halwa",
+      "slug": "seed-halwa",
+      "subtitle": "Authentic Seed Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Enjoy a guilt-free indulgence with our *Seed Halwa, a unique fusion of traditional halwa goodness and modern nutrition. Prepared using a blend of **flax seeds, sunflower seeds, chia seeds, pumpkin seeds, and sesame seeds, this halwa is rich in **fiber, protein, and healthy fats* \u2014 making it a perfect dessert for those who care about both taste and wellness. Slow-cooked in *pure ghee* and infused with *natural sweeteners and cardamom, each spoonful delivers a rich aroma and satisfying texture. Whether you\u2019re looking for an **energy-boosting snack* or a *healthy festive treat*, Seed Halwa is an excellent choice. \u2705 *Key Features:* * Made with 100% natural, nutrient-rich seeds * Cooked in pure ghee for authentic flavor * Packed with protein, fiber &amp; essential minerals * No artificial colors, flavors, or preservatives * Perfect for health-conscious sweet lovers \u2728 *Storage Instructions:* Store in a cool, dry place. Refrigerate after opening for longer shelf life. \ud83c\udf81 *Ideal For:* Healthy snacking, gifting, festivals, and anyone who loves wholesome Indian sweets with a nutritious twist.",
+      "price": "365.00",
+      "compare_at_price": "400.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 365,
+          "compare_at_price": 400
+        },
+        {
+          "label": "1kg",
+          "price": 694,
+          "compare_at_price": 760
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/seed-halwa.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/seed-halwa.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 36,
+      "seo_title": "Seed Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Seed Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "seed halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "regional-halwas",
+      "title": "Wheat Halwa",
+      "slug": "wheat-halwa",
+      "subtitle": "Authentic Wheat Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "indulge in the classic taste of *Wheat Halwa, also known as **Godhambu Halwa, a timeless South Indian delicacy loved for its silky texture and irresistible sweetness. Prepared from **pure wheat milk, rich ghee, sugar, and cardamom*, this halwa is slowly cooked to perfection, giving it that signature glossy appearance and chewy consistency. Each bite offers a perfect balance of sweetness and richness \u2014 making it a *must-have for festivals, family gatherings, or everyday dessert cravings*. \u2705 *Key Features:* * Made from 100% pure wheat extract * Slow-cooked for authentic texture and taste * Prepared with rich ghee and natural ingredients * No artificial flavors or preservatives * Perfect for festivals, gifts, or celebrations \u2728 *Storage Instructions:* Store in a cool, dry place. Refrigerate after opening to maintain freshness and texture. \ud83c\udf81 *Ideal For:* Gifting, festive occasions, and anyone who loves traditional Indian sweets with a rich, homemade touch.",
+      "price": "285.00",
+      "compare_at_price": "340.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 285,
+          "compare_at_price": 340
+        },
+        {
+          "label": "1kg",
+          "price": 542,
+          "compare_at_price": 646
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/wheat-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/wheat-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 34,
+      "seo_title": "Wheat Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Wheat Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "wheat halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "regional-halwas",
+      "title": "Omani Black Halwa",
+      "slug": "omani-black-halwa",
+      "subtitle": "Authentic Omani Black Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "description": "Indulge in the *rich heritage of Arabian sweets* with our *Authentic Omani Black Halwa. This traditional dessert is prepared using age-old recipes, blending **pure ghee, jaggery, sugar, rose water, saffron, and roasted dry fruits* to create a distinctive black hue and velvety texture. Every bite of this halwa is *soft, aromatic, and deeply flavorful*, reflecting the royal traditions of Oman. Perfect for festive celebrations, gifting, or simply enjoying after a meal. \u2705 *Key Features:* * Made with premium ingredients and pure ghee * Traditional Omani recipe for authentic taste * Rich aroma of saffron and rose water * Perfect for gifting and celebrations * 100% vegetarian and preservative-free \u2728 *Storage Instructions:* Store in a cool, dry place. Keep refrigerated after opening for extended freshness. \ud83c\udf81 *Ideal For:* Festivals, Weddings, Gifting, and Sweet Lovers who enjoy authentic Middle Eastern desserts.",
+      "price": "275.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 275,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 522,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "Bestseller",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/omani-black-halwa.png",
+      "gallery_urls": [
+        "/images/kairali/products/omani-black-halwa.png"
+      ],
+      "stock": 75,
+      "is_bestseller": true,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.98",
+      "review_count": 18,
+      "seo_title": "Omani Black Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "Authentic Omani Black Halwa prepared in small batches at Kairali Sweets, Kozhikode.",
+      "seo_keywords": "omani black halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    },
+    {
+      "category_slug": "dry-fruit-halwas",
+      "title": "Pomegranate Halwa",
+      "slug": "traditional-kozhikode-anar-halwa-premium-pomegranate-sweet-from-kerala",
+      "subtitle": "*Bring home the royal taste of Kerala \u2013 savor the exotic flavor of Kozhikoden Anar Halwa today!*",
+      "description": "*Experience the authentic taste of Kozhikode with our signature *Kozhikoden Anar Halwa.** Made from the goodness of *fresh pomegranate juice, coconut oil, and premium quality ingredients, this halwa offers a **unique fruity twist* to the traditional Kerala halwa. Each bite delivers the *perfect blend of sweetness, tanginess, and rich aroma*, giving you a royal dessert experience unlike any other. Our Anar Halwa is *handcrafted in the traditional Kozhikode style, slow-cooked to perfection for that smooth, glossy texture and melt-in-mouth richness. Packed with natural flavors and made without any artificial preservatives, it\u2019s a **perfect gift, festive treat, or daily indulgence*. \u2705 *Key Features:* * Authentic Kozhikode (Calicut) style preparation * Made with *real pomegranate juice* * *100% pure coconut oil * Rich, soft, and aromatic texture * Ideal for *festivals, celebrations, and gifting* * Packed fresh and delivered safely to your doorstep *Bring home the royal taste of Kerala \u2013 savor the exotic flavor of Kozhikoden Anar Halwa today!*",
+      "price": "280.00",
+      "compare_at_price": "320.00",
+      "weight_label": "500g",
+      "variants": [
+        {
+          "label": "500g",
+          "price": 280,
+          "compare_at_price": 320
+        },
+        {
+          "label": "1kg",
+          "price": 532,
+          "compare_at_price": 608
+        }
+      ],
+      "badge": "",
+      "ingredients": "Cold-pressed Coconut Oil, Pure Cow Ghee / Jaggery, Premium Nuts, Natural Fruit Extracts & Spices.",
+      "shelf_life": "25-30 Days at room temperature in airtight seal",
+      "allergens": "May contain Tree Nuts (Cashew, Pistachio, Almond).",
+      "highlights": [
+        "Authentic Kairali Sweets, Kozhikode recipe",
+        "Zero Palm Oil \u2022 Zero Artificial Preservatives",
+        "Hygienically vacuum-packed for fresh pan-India delivery"
+      ],
+      "image_url": "/images/kairali/products/traditional-kozhikode-anar-halwa-premium-pomegranate-sweet-from-kerala.jpg",
+      "gallery_urls": [
+        "/images/kairali/products/traditional-kozhikode-anar-halwa-premium-pomegranate-sweet-from-kerala.jpg"
+      ],
+      "stock": 75,
+      "is_bestseller": false,
+      "is_trending": false,
+      "is_festive": false,
+      "is_deal": false,
+      "rating": "4.90",
+      "review_count": 30,
+      "seo_title": "Pomegranate Halwa | Buy Online - Kairali Sweets",
+      "seo_description": "*Bring home the royal taste of Kerala \u2013 savor the exotic flavor of Kozhikoden Anar Halwa today!*",
+      "seo_keywords": "pomegranate halwa, kairali sweets, kozhikoden halwa, kerala sweets"
+    }
+  ]
+}

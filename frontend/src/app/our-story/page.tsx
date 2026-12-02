@@ -52,8 +52,8 @@ export default function OurStoryPage() {
           <div className="lg:col-span-6">
             <div className="relative aspect-[4/3] overflow-hidden rounded-xl border border-neutral-200 shadow-sm">
               <Image
-                src="/images/kerala-brass-uruli.jpg"
-                alt="Kairali Sweets Brass Uruli Halwa Craftsmanship"
+                src="/images/kairali/brand/hero_banner.jpeg"
+                alt="Kairali Sweets Kozhikoden Halwa Craftsmanship"
                 fill
                 className="object-cover"
               />

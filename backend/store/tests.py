@@ -63,11 +63,11 @@ class StorefrontAndOrderTests(APITestCase):
         self.assertEqual(cust_on_admin.status_code, status.HTTP_403_FORBIDDEN)
 
     def test_coupon_validation_and_dummy_razorpay_checkout(self):
-        product = Product.objects.get(slug="24-royal-varieties-kozhikoden-halwa")
+        product = Product.objects.get(slug="24-variety-premium-kozhikoden-halwa-box")
 
         coupon_res = self.client.post(
             reverse("validate-coupon"),
-            {"code": "KAIRALI10", "subtotal": "999.00"},
+            {"code": "KAIRALI10", "subtotal": "1250.00"},
             format="json",
         )
         self.assertEqual(coupon_res.status_code, status.HTTP_200_OK)
@@ -88,7 +88,7 @@ class StorefrontAndOrderTests(APITestCase):
                 "items": [
                     {
                         "product_id": product.id,
-                        "variant_label": "960g (24 Pcs)",
+                        "variant_label": "24 Varieties Box",
                         "quantity": 1,
                     }
                 ],

@@ -46,7 +46,7 @@ export function ProductCard({
     <article className="group flex flex-col overflow-hidden rounded-xl border border-neutral-200 bg-white transition-all duration-200 hover:border-[#c8963e]/60 hover:shadow-lg">
       <Link
         href={`/products/${product.slug}`}
-        className="relative aspect-[4/3] overflow-hidden bg-neutral-100"
+        className="relative aspect-square overflow-hidden bg-[#f8f6f2]"
       >
         <Image
           src={product.image_url}
@@ -57,7 +57,7 @@ export function ProductCard({
         />
         {discount > 0 && (
           <span className="absolute left-2.5 top-2.5 rounded bg-[#c8963e] px-2 py-0.5 text-[11px] font-bold text-white shadow-xs">
-            -{discount}%
+            {discount}% OFF
           </span>
         )}
         <button

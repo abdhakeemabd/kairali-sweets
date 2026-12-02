@@ -49,7 +49,7 @@ export const metadata: Metadata = {
       "Handcrafted Kerala sweets & 24-variety Kozhikoden halwa gift boxes. Pure coconut oil, unrefined palm jaggery, zero maida & zero preservatives.",
     images: [
       {
-        url: "/images/hero-halwa-box.jpg",
+        url: "/images/kairali/brand/hero_banner.jpeg",
         width: 1200,
         height: 630,
         alt: "Kairali Sweets Artisanal Kozhikoden Halwa Gift Box",
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     title: "Kairali Sweets | Artisanal Kozhikoden Halwa & Luxury Gifting",
     description:
       "Authentic Kerala halwa slow-cooked in brass urulis with pure coconut oil & palm jaggery.",
-    images: ["/images/hero-halwa-box.jpg"],
+    images: ["/images/kairali/brand/hero_banner.jpeg"],
   },
   alternates: {
     canonical: SITE_URL,
@@ -88,7 +88,7 @@ export default function RootLayout({
     "@type": "Organization",
     name: "Kairali Sweets",
     url: SITE_URL,
-    logo: `${SITE_URL}/images/hero-halwa-box.jpg`,
+    logo: `${SITE_URL}/images/kairali/brand/logo.png`,
     description:
       "Artisanal Kozhikoden Halwa & luxury Kerala mithai handcrafted in pure coconut oil and cow ghee.",
     address: {

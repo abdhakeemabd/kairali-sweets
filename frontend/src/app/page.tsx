@@ -3,7 +3,6 @@ import Link from "next/link";
 import {
   ArrowRight,
   MessageCircle,
-  Play,
   Star,
 } from "lucide-react";
 
@@ -18,61 +17,61 @@ const HALWA_STORIES = [
   {
     title: "24 Varieties Box",
     tag: "Bestseller",
-    image: "/images/assorted-box-24.jpg",
-    href: "/products/24-royal-varieties-kozhikoden-halwa",
+    image: "/images/kairali/products/24-variety-premium-kozhikoden-halwa-box.jpg",
+    href: "/products/24-variety-premium-kozhikoden-halwa-box",
   },
   {
-    title: "Black Jaggery Halwa",
+    title: "Omani Black Halwa",
     tag: "Heritage",
-    image: "/images/kozhikoden-black-halwa.jpg",
-    href: "/products/kozhikoden-black-jaggery-halwa",
+    image: "/images/kairali/products/omani-black-halwa.png",
+    href: "/products/omani-black-halwa",
   },
   {
     title: "Pistachio Kunafa",
     tag: "Viral Hit",
-    image: "/images/pistachio-kunafa-halwa.jpg",
-    href: "/products/pistachio-kunafa-artisanal-halwa",
+    image: "/images/kairali/products/pistachio-kunafa-2.jpg",
+    href: "/products/pistachio-kunafa-2",
+  },
+  {
+    title: "Raffaello Halwa",
+    tag: "Gourmet",
+    image: "/images/kairali/products/raffaello-halwa.jpg",
+    href: "/products/raffaello-halwa",
   },
   {
     title: "Tender Coconut",
     tag: "Fresh Pulp",
-    image: "/images/tender-coconut-halwa.jpg",
-    href: "/products/malabar-tender-coconut-halwa",
+    image: "/images/kairali/products/tender-coconut-halwa.jpg",
+    href: "/products/tender-coconut-halwa",
   },
   {
-    title: "Mango & Jackfruit",
-    tag: "Tropical",
-    image: "/images/mango-jackfruit-halwa.jpg",
-    href: "/products/alphonso-mango-jackfruit-duo",
-  },
-  {
-    title: "Festive Hampers",
+    title: "12 Varieties Box",
     tag: "Gifting",
-    image: "/images/corporate-festive-hamper.jpg",
-    href: "/products/kairali-royal-heritage-gifting-hamper",
+    image: "/images/kairali/products/12-premium-varieties-of-authentic-kozhikoden-halwa.jpg",
+    href: "/products/12-premium-varieties-of-authentic-kozhikoden-halwa",
   },
 ];
 
 const SERVING_IDEAS = [
   {
-    title: "Warm Halwa & Vanilla Scoop",
-    desc: "Warm a slice of Black Jaggery Halwa for 10 seconds and top with cold Madagascar vanilla bean ice cream.",
-    image: "/images/kozhikoden-black-halwa.jpg",
+    title: "Omani Black Halwa & Vanilla Scoop",
+    desc: "Warm a slice of Omani Black Halwa for 10 seconds and top with cold Madagascar vanilla bean ice cream.",
+    image: "/images/kairali/products/omani-black-halwa.png",
   },
   {
     title: "Pistachio Kunafa Espresso Pairing",
     desc: "Serve chilled Pistachio Kunafa squares alongside black Malabar coffee for crisp, nutty contrast.",
-    image: "/images/pistachio-kunafa-halwa.jpg",
+    image: "/images/kairali/products/kunafa-halwa.jpeg",
   },
   {
     title: "Tender Coconut Chilled Parfait",
     desc: "Dice Malabar Tender Coconut Halwa over layered Greek yogurt, toasted coconut ribbons, and saffron.",
-    image: "/images/tender-coconut-halwa.jpg",
+    image: "/images/kairali/products/tender-coconut-halwa.jpg",
   },
   {
-    title: "Festive Grazing Mithai Board",
-    desc: "Arrange 24 jewel-toned Kozhikoden squares with roasted Kollam cashews for effortless hosting.",
-    image: "/images/hero-halwa-box.jpg",
+    title: "Festive 12-Flavor Mithai Board",
+    desc: "Arrange 12 authentic Kozhikoden squares with roasted Kollam cashews for effortless hosting.",
+    image: "/images/kairali/products/6-varieties-of-delicious-calicut-halwa.jpg",
   },
 ];
 
@@ -133,7 +132,7 @@ export default async function HomePage() {
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <Link
-                href="/products/24-royal-varieties-kozhikoden-halwa"
+                href="/products/24-variety-premium-kozhikoden-halwa-box"
                 className="inline-flex items-center gap-2 rounded-md bg-[#c8963e] px-6 py-3 text-sm font-bold text-white hover:bg-[#b58430] transition-colors"
               >
                 Buy Now
@@ -163,22 +162,25 @@ export default async function HomePage() {
           </div>
 
           <div className="lg:col-span-6">
-            <div className="relative mx-auto aspect-[16/11] max-w-xl overflow-hidden rounded-2xl border border-[#c8963e]/30 shadow-2xl">
+            <Link
+              href="/products/24-variety-premium-kozhikoden-halwa-box"
+              className="group relative mx-auto block aspect-[16/11] max-w-xl overflow-hidden rounded-2xl border border-[#c8963e]/30 shadow-2xl"
+            >
               <Image
-                src="/images/assorted-box-24.jpg"
-                alt="24 Royal Varieties of Kozhikoden Halwa Gift Box"
+                src="/images/kairali/products/24-variety-premium-kozhikoden-halwa-box.jpg"
+                alt="24 Variety Premium Kozhikoden Halwa Box"
                 fill
                 priority
-                className="object-cover"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
               <div className="absolute bottom-3.5 left-4 right-4 flex items-center justify-between text-xs text-white/95">
-                <span className="font-semibold">Kairali 24-Piece Collector Box</span>
+                <span className="font-semibold">24 Variety Premium Kozhikoden Halwa Box</span>
                 <span className="rounded bg-[#f5c542] px-2.5 py-1 font-bold text-neutral-950">
-                  ₹999 Only
+                  ₹1,250 Only
                 </span>
               </div>
-            </div>
+            </Link>
           </div>
         </div>
       </section>
@@ -268,7 +270,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 5. "The Halwa Stories" Vertical Reels Strip */}
+      {/* 5. "The Halwa Stories" Curated Flavor Cards */}
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between mb-6">
           <h2 className="text-xl sm:text-2xl font-bold text-neutral-900">
@@ -287,7 +289,7 @@ export default async function HomePage() {
             <Link
               key={story.title}
               href={story.href}
-              className="group relative aspect-[9/14] overflow-hidden rounded-xl bg-neutral-900 shadow-sm"
+              className="group relative aspect-square overflow-hidden rounded-xl border border-neutral-200 bg-[#141414] shadow-sm transition-colors hover:border-[#c8963e]/70"
             >
               <Image
                 src={story.image}
@@ -296,17 +298,14 @@ export default async function HomePage() {
                 sizes="(max-width: 768px) 50vw, 16vw"
                 className="object-cover transition-transform duration-500 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent" />
-              <div className="absolute left-2.5 top-2.5 rounded-full bg-black/55 px-2 py-0.5 text-[10px] font-medium text-white backdrop-blur-xs">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent" />
+              <div className="absolute left-2.5 top-2.5 rounded-full bg-black/65 px-2.5 py-0.5 text-[10px] font-medium text-white backdrop-blur-xs">
                 {story.tag}
-              </div>
-              <div className="absolute right-2.5 top-2.5 flex h-7 w-7 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-xs">
-                <Play className="h-3 w-3 fill-white" />
               </div>
               <div className="absolute inset-x-2.5 bottom-3 space-y-1.5">
                 <p className="text-xs font-bold text-white leading-tight">{story.title}</p>
-                <span className="inline-block rounded bg-[#f5c542] px-2 py-0.5 text-[10px] font-bold text-neutral-950">
-                  Shop Now
+                <span className="inline-flex items-center gap-1 rounded bg-[#c8963e] px-2.5 py-0.5 text-[10px] font-bold text-white group-hover:bg-[#b58430] transition-colors">
+                  Shop Now <ArrowRight className="h-2.5 w-2.5" />
                 </span>
               </div>
             </Link>
@@ -467,8 +466,8 @@ export default async function HomePage() {
           <div className="lg:col-span-6">
             <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-neutral-200 shadow-sm">
               <Image
-                src="/images/kerala-brass-uruli.jpg"
-                alt="Traditional Kerala Brass Uruli Halwa Preparation"
+                src="/images/kairali/brand/hero_banner.jpeg"
+                alt="Kairali Sweets Authentic Kozhikoden Halwa Platter"
                 fill
                 className="object-cover"
               />

@@ -157,7 +157,7 @@ export function ProductDetailClient({ product }: { product: Product }) {
             />
             {discount > 0 && (
               <span className="absolute left-3.5 top-3.5 rounded bg-[#c8963e] px-2.5 py-1 text-xs font-bold text-white shadow-xs">
-                -{discount}% OFF
+                {discount}% OFF
               </span>
             )}
             {product.badge && (

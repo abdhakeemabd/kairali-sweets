@@ -62,7 +62,7 @@ export default function CorporateGiftingPage() {
 
             <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-neutral-200 shadow-sm">
               <Image
-                src="/images/corporate-festive-hamper.jpg"
+                src="/images/kairali/products/12-premium-varieties-of-authentic-kozhikoden-halwa.jpg"
                 alt="Kairali Sweets Corporate Mithai Hamper"
                 fill
                 className="object-cover"

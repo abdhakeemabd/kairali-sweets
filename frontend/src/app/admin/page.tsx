@@ -64,14 +64,14 @@ import type {
 import { formatINR } from "@/lib/utils";
 
 const IMAGE_PRESETS = [
-  "/images/assorted-box-24.jpg",
-  "/images/kozhikoden-black-halwa.jpg",
-  "/images/pistachio-kunafa-halwa.jpg",
-  "/images/tender-coconut-halwa.jpg",
-  "/images/mango-jackfruit-halwa.jpg",
-  "/images/corporate-festive-hamper.jpg",
-  "/images/hero-halwa-box.jpg",
-  "/images/kerala-brass-uruli.jpg",
+  "/images/kairali/products/24-variety-premium-kozhikoden-halwa-box.jpg",
+  "/images/kairali/products/12-premium-varieties-of-authentic-kozhikoden-halwa.jpg",
+  "/images/kairali/products/6-varieties-of-delicious-calicut-halwa.jpg",
+  "/images/kairali/products/omani-black-halwa.png",
+  "/images/kairali/products/kunafa-halwa.jpeg",
+  "/images/kairali/products/pistachio-kunafa-2.jpg",
+  "/images/kairali/products/raffaello-halwa.jpg",
+  "/images/kairali/products/tender-coconut-halwa.jpg",
 ];
 
 export default function AdminPanelPage() {
@@ -830,7 +830,7 @@ export default function AdminPanelPage() {
                   >
                     {IMAGE_PRESETS.map((img) => (
                       <option key={img} value={img}>
-                        {img.replace("/images/", "")}
+                        {img.replace("/images/kairali/products/", "")}
                       </option>
                     ))}
                   </select>

@@ -114,7 +114,10 @@ class ProductListView(generics.ListAPIView):
         sort = self.request.query_params.get("sort")
 
         if category_slug:
-            qs = qs.filter(category__slug=category_slug)
+            if category_slug == "festive-editions":
+                qs = qs.filter(Q(category__slug=category_slug) | Q(is_festive=True))
+            else:
+                qs = qs.filter(category__slug=category_slug)
         if tag == "bestseller":
             qs = qs.filter(is_bestseller=True)
         elif tag == "trending":
