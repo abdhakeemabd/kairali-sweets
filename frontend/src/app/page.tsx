@@ -7,6 +7,7 @@ import {
 } from "lucide-react";
 
 import { CustomerVideoReviews } from "@/components/customer-video-reviews";
+import { HeroBannerSlider } from "@/components/hero-banner-slider";
 import { JsonLd } from "@/components/json-ld";
 import { ProductCard } from "@/components/product-card";
 import { TrackOrderCta } from "@/components/track-order-cta";
@@ -112,108 +113,50 @@ export default async function HomePage() {
     <div className="bg-white text-neutral-900">
       <JsonLd data={faqSchema} />
 
-      {/* 1. KS Logo Obsidian-to-Antique Gold Hero Banner */}
-      <section className="relative overflow-hidden bg-[radial-gradient(ellipse_at_75%_45%,#362814_0%,#1c1812_52%,#141414_100%)] border-b border-[#c8963e]/25 text-white">
-        <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-16">
-          <div className="space-y-5 lg:col-span-6">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.26em] text-[#f5c542]">
-              Authentic Kozhikoden Craft
-            </p>
-            <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-[54px]">
-              24 Varieties{" "}
-              <span className="block font-serif italic font-normal text-[#f5c542]">
-                Kozhikoden Halwa
-              </span>
-            </h1>
-            <p className="max-w-md text-sm sm:text-base text-white/80 leading-relaxed">
-              Slow-cooked in brass urulis with pure cold-pressed coconut oil and unrefined
-              palm jaggery. Zero maida, zero palm oil, zero preservatives.
-            </p>
+      {/* 1. Full-Bleed Editorial Hero Banner Slider */}
+      <HeroBannerSlider />
 
-            <div className="flex flex-wrap items-center gap-3 pt-1">
-              <Link
-                href="/products/24-variety-premium-kozhikoden-halwa-box"
-                className="inline-flex items-center gap-2 rounded-md bg-[#c8963e] px-6 py-3 text-sm font-bold text-white hover:bg-[#b58430] transition-colors"
-              >
-                Buy Now
-              </Link>
-              <Link
-                href="/shop"
-                className="inline-flex items-center gap-2 rounded-md border border-white/40 bg-white/5 px-6 py-3 text-sm font-semibold text-white hover:bg-white/15 transition-colors"
-              >
-                Explore More
-              </Link>
+      {/* 2. Balanced Full-Width "Shop by Category" Grid */}
+      <section className="border-b border-neutral-200 bg-white py-10">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex items-end justify-between gap-4 mb-6">
+            <div>
+              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#c8963e]">
+                Curated Collections
+              </p>
+              <h2 className="mt-0.5 text-xl sm:text-2xl font-bold text-[#141414]">
+                All <span className="font-serif italic text-[#c8963e]">Categories</span>
+              </h2>
             </div>
-
-            <div className="grid grid-cols-3 gap-4 border-t border-[#c8963e]/25 pt-5 max-w-md">
-              <div>
-                <p className="text-lg sm:text-xl font-bold text-white">1L+</p>
-                <p className="text-[11px] text-white/65">Happy Customers</p>
-              </div>
-              <div>
-                <p className="text-lg sm:text-xl font-bold text-white">0%</p>
-                <p className="text-[11px] text-white/65">Preservatives & Maida</p>
-              </div>
-              <div>
-                <p className="text-lg sm:text-xl font-bold text-white">24+</p>
-                <p className="text-[11px] text-white/65">Artisan Flavors</p>
-              </div>
-            </div>
-          </div>
-
-          <div className="lg:col-span-6">
             <Link
-              href="/products/24-variety-premium-kozhikoden-halwa-box"
-              className="group relative mx-auto block aspect-[16/11] max-w-xl overflow-hidden rounded-2xl border border-[#c8963e]/30 shadow-2xl"
+              href="/shop"
+              className="text-xs font-semibold text-[#141414] hover:text-[#c8963e] inline-flex items-center gap-1 shrink-0"
             >
-              <Image
-                src="/images/kairali/products/24-variety-premium-kozhikoden-halwa-box.jpg"
-                alt="24 Variety Premium Kozhikoden Halwa Box"
-                fill
-                priority
-                className="object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
-              <div className="absolute bottom-3.5 left-4 right-4 flex items-center justify-between text-xs text-white/95">
-                <span className="font-semibold">24 Variety Premium Kozhikoden Halwa Box</span>
-                <span className="rounded bg-[#f5c542] px-2.5 py-1 font-bold text-neutral-950">
-                  ₹1,250 Only
-                </span>
-              </div>
+              View All Sweets <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
-        </div>
-      </section>
 
-      {/* 2. Compact "All Categories" Square Strip */}
-      <section className="border-b border-neutral-200 bg-white py-8">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-            <h2 className="text-sm font-bold uppercase tracking-wider text-neutral-800 shrink-0">
-              All Categories
-            </h2>
-            <div className="flex items-start gap-4 overflow-x-auto pb-2 sm:pb-0">
-              {data.categories.map((cat) => (
-                <Link
-                  key={cat.id}
-                  href={`/collections/${cat.slug}`}
-                  className="group flex w-20 sm:w-24 shrink-0 flex-col items-center text-center"
-                >
-                  <div className="relative h-16 w-16 sm:h-20 sm:w-20 overflow-hidden rounded-xl border border-neutral-200 bg-neutral-50 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:border-[#c8963e]">
-                    <Image
-                      src={cat.image_url}
-                      alt={cat.name}
-                      fill
-                      sizes="80px"
-                      className="object-cover"
-                    />
-                  </div>
-                  <span className="mt-2 text-[11px] font-medium text-neutral-700 group-hover:text-[#c8963e] leading-tight">
-                    {cat.name}
-                  </span>
-                </Link>
-              ))}
-            </div>
+          <div className="grid grid-cols-2 gap-3.5 sm:grid-cols-4 lg:grid-cols-7">
+            {data.categories.map((cat) => (
+              <Link
+                key={cat.id}
+                href={`/collections/${cat.slug}`}
+                className="group flex flex-col items-center rounded-2xl border border-neutral-200 bg-[#faf8f4] p-2.5 text-center transition-all duration-200 hover:-translate-y-1 hover:border-[#c8963e] hover:bg-white hover:shadow-md"
+              >
+                <div className="relative aspect-square w-full overflow-hidden rounded-xl bg-white">
+                  <Image
+                    src={cat.image_url}
+                    alt={cat.name}
+                    fill
+                    sizes="(max-width: 640px) 45vw, (max-width: 1024px) 22vw, 14vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <span className="mt-2.5 px-1 text-xs font-semibold text-[#141414] group-hover:text-[#c8963e] leading-snug transition-colors">
+                  {cat.name}
+                </span>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
