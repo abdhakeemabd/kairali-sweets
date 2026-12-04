@@ -32,6 +32,7 @@ urlpatterns = [
     path("my-orders/", views.my_orders, name="my-orders"),
     path("corporate-inquiries/", views.create_corporate_inquiry, name="corporate-inquiry"),
     path("newsletter/", views.subscribe_newsletter, name="newsletter"),
+    path("chat/", views.ai_chat, name="ai-chat"),
     path("auth/send-otp/", views.send_email_otp, name="auth-send-otp"),
     path("auth/register/", views.RegisterView.as_view(), name="auth-register"),
     path("auth/customer-login/", views.customer_login, name="auth-customer-login"),

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { AiChatWidget } from "@/components/ai-chat-widget";
 import { AnnouncementBar } from "@/components/announcement-bar";
 import { CartDrawer } from "@/components/cart-drawer";
 import { Footer } from "@/components/footer";
@@ -124,6 +125,7 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <Footer />
           <CartDrawer />
+          <AiChatWidget />
         </StoreProvider>
       </body>
     </html>

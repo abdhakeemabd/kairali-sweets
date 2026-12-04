@@ -125,3 +125,23 @@ class StorefrontAndOrderTests(APITestCase):
         stats = self.client.get(reverse("admin-stats"))
         self.assertEqual(stats.status_code, status.HTTP_200_OK)
         self.assertIn("total_revenue", stats.data["kpis"])
+
+    def test_ai_chat_concierge_returns_grounded_products_and_coupons(self):
+        prod_res = self.client.post(
+            reverse("ai-chat"),
+            {"message": "Show me pistachio kunafa and gift boxes under 1300"},
+            format="json",
+        )
+        self.assertEqual(prod_res.status_code, status.HTTP_200_OK)
+        self.assertTrue(len(prod_res.data["reply"]) > 10)
+        self.assertGreaterEqual(len(prod_res.data["products"]), 1)
+
+        coupon_res = self.client.post(
+            reverse("ai-chat"),
+            {"message": "What coupon codes do you have?"},
+            format="json",
+        )
+        self.assertEqual(coupon_res.status_code, status.HTTP_200_OK)
+        self.assertIn("KAIRALI10", coupon_res.data["reply"])
+        self.assertEqual(len(coupon_res.data["products"]), 0)
+        self.assertEqual(len(coupon_res.data["suggestions"]), 0)

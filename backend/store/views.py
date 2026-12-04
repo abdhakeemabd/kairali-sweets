@@ -663,3 +663,25 @@ def admin_upload_video(request):
         {"url": full_url, "thumbnail_url": thumbnail_url, "path": saved_path},
         status=status.HTTP_201_CREATED,
     )
+
+
+@api_view(["POST"])
+def ai_chat(request):
+    """Storefront AI shopping concierge backed by live Kairali Sweets catalog."""
+    from .ai_assistant import generate_ai_chat_response
+
+    message = str(request.data.get("message", "")).strip()
+    if not message:
+        return Response(
+            {"detail": "Please enter a question or message."},
+            status=status.HTTP_400_BAD_REQUEST,
+        )
+
+    history = request.data.get("history", [])
+    try:
+        cart_total = float(request.data.get("cart_total") or 0)
+    except (TypeError, ValueError):
+        cart_total = 0.0
+
+    payload = generate_ai_chat_response(message, history=history, cart_total=cart_total)
+    return Response(payload, status=status.HTTP_200_OK)

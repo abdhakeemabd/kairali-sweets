@@ -6,6 +6,8 @@ import {
 } from "./fallback-data";
 import type {
   AdminStats,
+  AiChatHistoryItem,
+  AiChatResponse,
   Category,
   CorporateInquiry,
   Coupon,
@@ -452,4 +454,15 @@ export async function uploadAdminVideo(token: string, file: File) {
     throw new Error(body.detail || "Video upload failed.");
   }
   return res.json() as Promise<{ url: string; thumbnail_url: string; path: string }>;
+}
+
+export async function sendAiChatMessage(
+  message: string,
+  history: AiChatHistoryItem[] = [],
+  cartTotal = 0
+): Promise<AiChatResponse> {
+  return apiFetch<AiChatResponse>("/chat/", {
+    method: "POST",
+    body: JSON.stringify({ message, history, cart_total: cartTotal }),
+  });
 }

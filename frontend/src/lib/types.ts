@@ -199,3 +199,20 @@ export interface AdminStats {
     product_count: number;
   }[];
 }
+
+export interface AiChatCta {
+  label: string;
+  href: string;
+}
+
+export interface AiChatResponse {
+  reply: string;
+  products: Product[];
+  suggestions: string[];
+  cta: AiChatCta | null;
+}
+
+export interface AiChatHistoryItem {
+  role: "user" | "assistant";
+  content: string;
+}
