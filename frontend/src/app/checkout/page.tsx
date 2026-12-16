@@ -1,10 +1,10 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { CheckCircle2, CreditCard, ShieldCheck, Tag, Truck } from "lucide-react";
+import { CheckCircle2, CreditCard, ShieldCheck, Tag } from "lucide-react";
 
 import { DummyRazorpayModal } from "@/components/dummy-razorpay-modal";
 import { Button } from "@/components/ui/button";
@@ -12,9 +12,24 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { useStore } from "@/context/store-context";
-import { createOrder, validateCoupon } from "@/lib/api";
+import {
+  createOrder,
+  getIndiaDistricts,
+  getIndiaStates,
+  type IndiaDistrictOption,
+  type IndiaStateOption,
+  validateCoupon,
+} from "@/lib/api";
 import type { Order } from "@/lib/types";
 import { formatINR } from "@/lib/utils";
+
+const FALLBACK_STATES: IndiaStateOption[] = [
+  { name: "Kerala", iso_code: "KL" },
+  { name: "Karnataka", iso_code: "KA" },
+  { name: "Tamil Nadu", iso_code: "TN" },
+  { name: "Maharashtra", iso_code: "MH" },
+  { name: "Delhi", iso_code: "DL" },
+];
 
 export default function CheckoutPage() {
   const { items, subtotal, freeShippingThreshold, clearCart, token, user, showToast } =
@@ -26,12 +41,58 @@ export default function CheckoutPage() {
     customer_email: user?.email || "",
     customer_phone: "",
     shipping_address: "",
-    city: "Kochi",
+    city: "Kozhikode",
     state: "Kerala",
     pincode: "",
     gift_note: "",
-    payment_method: "RAZORPAY_DUMMY" as "RAZORPAY_DUMMY" | "COD",
+    payment_method: "RAZORPAY_DUMMY" as const,
   });
+
+  const [states, setStates] = useState<IndiaStateOption[]>(FALLBACK_STATES);
+  const [districts, setDistricts] = useState<IndiaDistrictOption[]>([
+    { name: "Kozhikode" },
+    { name: "Ernakulam" },
+    { name: "Thiruvananthapuram" },
+    { name: "Thrissur" },
+  ]);
+  const [loadingDistricts, setLoadingDistricts] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    getIndiaStates()
+      .then((list) => {
+        if (active && list.length > 0) setStates(list);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!form.state) return;
+    let active = true;
+    setLoadingDistricts(true);
+    getIndiaDistricts(form.state)
+      .then((list) => {
+        if (!active) return;
+        setDistricts(list);
+        if (list.length > 0 && !list.some((d) => d.name === form.city)) {
+          const preferred =
+            form.state === "Kerala" && list.some((d) => d.name === "Kozhikode")
+              ? "Kozhikode"
+              : list[0].name;
+          setForm((prev) => ({ ...prev, city: preferred }));
+        }
+      })
+      .catch(() => {})
+      .finally(() => {
+        if (active) setLoadingDistricts(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [form.state]);
 
   const [couponInput, setCouponInput] = useState("");
   const [appliedCoupon, setAppliedCoupon] = useState<{
@@ -90,16 +151,11 @@ export default function CheckoutPage() {
         token || undefined
       );
 
-      if (form.payment_method === "COD") {
-        clearCart();
-        router.push(`/order-success/${res.order.order_number}`);
-      } else {
-        setRazorpaySession({
-          orderNumber: res.order.order_number,
-          razorpayOrderId: res.razorpay.order_id,
-          amountINR: Number(res.order.total_amount),
-        });
-      }
+      setRazorpaySession({
+        orderNumber: res.order.order_number,
+        razorpayOrderId: res.razorpay.order_id,
+        amountINR: Number(res.order.total_amount),
+      });
     } catch (err) {
       setCheckoutError(
         err instanceof Error
@@ -195,32 +251,57 @@ export default function CheckoutPage() {
 
             <div className="grid gap-4 sm:grid-cols-3">
               <div className="space-y-1.5">
-                <Label htmlFor="chk-city">City *</Label>
-                <Input
-                  id="chk-city"
-                  required
-                  value={form.city}
-                  onChange={(e) => setForm({ ...form, city: e.target.value })}
-                />
-              </div>
-              <div className="space-y-1.5">
-                <Label htmlFor="chk-state">State *</Label>
-                <Input
+                <Label htmlFor="chk-state">State (India) *</Label>
+                <select
                   id="chk-state"
                   required
                   value={form.state}
-                  onChange={(e) => setForm({ ...form, state: e.target.value })}
-                />
+                  onChange={(e) => setForm({ ...form, state: e.target.value, city: "" })}
+                  className="flex h-10 w-full rounded-md border border-input bg-white px-3 py-2 text-sm text-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
+                >
+                  <option value="" disabled>
+                    Select State
+                  </option>
+                  {states.map((st) => (
+                    <option key={st.iso_code} value={st.name}>
+                      {st.name}
+                    </option>
+                  ))}
+                </select>
+              </div>
+              <div className="space-y-1.5">
+                <Label htmlFor="chk-city">District / City *</Label>
+                <select
+                  id="chk-city"
+                  required
+                  disabled={!form.state || loadingDistricts}
+                  value={form.city}
+                  onChange={(e) => setForm({ ...form, city: e.target.value })}
+                  className="flex h-10 w-full rounded-md border border-input bg-white px-3 py-2 text-sm text-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 disabled:opacity-60"
+                >
+                  <option value="" disabled>
+                    {loadingDistricts ? "Loading districts..." : "Select District / City"}
+                  </option>
+                  {districts.map((dist) => (
+                    <option key={dist.name} value={dist.name}>
+                      {dist.name}
+                    </option>
+                  ))}
+                </select>
               </div>
               <div className="space-y-1.5">
                 <Label htmlFor="chk-pin">Pincode *</Label>
                 <Input
                   id="chk-pin"
                   required
+                  inputMode="numeric"
+                  pattern="[0-9]{6}"
                   maxLength={6}
                   value={form.pincode}
-                  onChange={(e) => setForm({ ...form, pincode: e.target.value })}
-                  placeholder="682036"
+                  onChange={(e) =>
+                    setForm({ ...form, pincode: e.target.value.replace(/\D/g, "") })
+                  }
+                  placeholder="673001"
                 />
               </div>
             </div>
@@ -239,45 +320,19 @@ export default function CheckoutPage() {
           {/* Payment Method */}
           <div className="rounded-3xl border border-border bg-white p-6 sm:p-8 space-y-4">
             <h2 className="font-serif text-xl font-bold text-jaggery">2. Payment Method</h2>
-            <div className="grid gap-3 sm:grid-cols-2">
-              <button
-                type="button"
-                onClick={() => setForm({ ...form, payment_method: "RAZORPAY_DUMMY" })}
-                className={`rounded-2xl border p-4 text-left transition-all cursor-pointer ${
-                  form.payment_method === "RAZORPAY_DUMMY"
-                    ? "border-primary bg-primary/5 ring-2 ring-primary/20"
-                    : "border-border bg-ivory"
-                }`}
-              >
-                <div className="flex items-center justify-between">
-                  <CreditCard className="h-5 w-5 text-primary" />
-                  <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-800">
-                    DEMO MODE
-                  </span>
-                </div>
-                <p className="mt-2 font-semibold text-sm text-jaggery">
-                  Razorpay (UPI / Cards / Netbanking)
-                </p>
-                <p className="text-xs text-muted-foreground">
-                  Opens interactive dummy Razorpay checkout
-                </p>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setForm({ ...form, payment_method: "COD" })}
-                className={`rounded-2xl border p-4 text-left transition-all cursor-pointer ${
-                  form.payment_method === "COD"
-                    ? "border-primary bg-primary/5 ring-2 ring-primary/20"
-                    : "border-border bg-ivory"
-                }`}
-              >
-                <Truck className="h-5 w-5 text-primary" />
-                <p className="mt-2 font-semibold text-sm text-jaggery">Cash on Delivery</p>
-                <p className="text-xs text-muted-foreground">
-                  Pay via cash or UPI at your doorstep
-                </p>
-              </button>
+            <div className="rounded-2xl border border-primary bg-primary/5 ring-2 ring-primary/20 p-4 text-left">
+              <div className="flex items-center justify-between">
+                <CreditCard className="h-5 w-5 text-primary" />
+                <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-800">
+                  DEMO MODE
+                </span>
+              </div>
+              <p className="mt-2 font-semibold text-sm text-jaggery">
+                Razorpay (UPI / Cards / Netbanking)
+              </p>
+              <p className="text-xs text-muted-foreground">
+                Opens interactive dummy Razorpay online checkout
+              </p>
             </div>
           </div>
         </div>
@@ -369,9 +424,7 @@ export default function CheckoutPage() {
           <Button type="submit" size="lg" className="w-full" disabled={submitting}>
             {submitting
               ? "Creating Order..."
-              : form.payment_method === "RAZORPAY_DUMMY"
-              ? `Pay ${formatINR(grandTotal)} with Razorpay (Demo)`
-              : `Place COD Order (${formatINR(grandTotal)})`}
+              : `Pay ${formatINR(grandTotal)} with Razorpay (Demo)`}
           </Button>
 
           <p className="flex items-center justify-center gap-1.5 text-xs text-muted-foreground">

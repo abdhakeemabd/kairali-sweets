@@ -140,7 +140,7 @@ export interface Order {
   total_amount: string;
   coupon_code: string;
   status: "PENDING" | "CONFIRMED" | "PACKED" | "SHIPPED" | "DELIVERED" | "CANCELLED";
-  payment_method: "RAZORPAY_DUMMY" | "COD";
+  payment_method: "RAZORPAY_DUMMY";
   payment_status: "PENDING" | "PAID" | "FAILED" | "REFUNDED";
   razorpay_order_id: string;
   razorpay_payment_id: string;

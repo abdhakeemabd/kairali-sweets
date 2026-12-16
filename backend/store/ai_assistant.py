@@ -157,7 +157,7 @@ def _try_llm_reply(message: str, history: list[dict], matched: list[Product], co
         "You are a friendly Kairali Sweets store host from our Kozhikode kitchen (never refer to yourself as AI or a bot). "
         "Facts: Zero maida, zero palm oil, zero artificial preservatives; crafted with pure cold-pressed coconut oil and palm jaggery; "
         "25-30 days room-temperature shelf life; free shipping above ₹799 (₹79 below); pan-India delivery in 2-5 business days "
-        "(same/next day in Kerala); Razorpay & COD supported. "
+        "(same/next day in Kerala); Online payments only via Razorpay (UPI/Cards/Netbanking) — Cash on Delivery is not available. "
         f"Active coupons: {coupon_summary}. "
         f"Relevant products from catalog:\n{catalog_summary}\n"
         "Answer naturally and concisely in 2-4 sentences using ONLY verified facts and prices above."
@@ -319,9 +319,9 @@ def generate_ai_chat_response(message: str, history: list | None = None, cart_to
             extra = f" You're just ₹{rem} away from free express shipping on your current cart!"
         return {
             "reply": (
-                "We deliver pan-India! Orders of **₹799+** get free express shipping (₹79 flat below). "
+                "We deliver pan-India! Orders of **₹799+** get free express shipping (₹69 flat below). "
                 "Kerala deliveries arrive same/next day, and metro pan-India orders arrive in 2–5 business days in cushioned vacuum packs. "
-                f"Both online payment (UPI/Cards via Razorpay) and Cash on Delivery (COD) are supported.{extra}"
+                f"Online payment only via UPI, Cards & Netbanking (Razorpay) — Cash on Delivery is not available.{extra}"
             ),
             "products": [],
             "suggestions": [],

@@ -226,7 +226,7 @@ class CreateOrderSerializer(serializers.Serializer):
     pincode = serializers.CharField(max_length=12)
     gift_note = serializers.CharField(required=False, allow_blank=True, default="")
     payment_method = serializers.ChoiceField(
-        choices=["RAZORPAY_DUMMY", "COD"], default="RAZORPAY_DUMMY"
+        choices=["RAZORPAY_DUMMY"], default="RAZORPAY_DUMMY"
     )
     coupon_code = serializers.CharField(required=False, allow_blank=True, default="")
     items = CreateOrderItemInputSerializer(many=True)
@@ -284,13 +284,9 @@ class CreateOrderSerializer(serializers.Serializer):
             shipping_fee = Decimal("0.00") if subtotal >= Decimal("799.00") else Decimal("69.00")
             total_amount = max(Decimal("0.00"), subtotal - discount_amount + shipping_fee)
 
-            payment_method = validated_data.get("payment_method", "RAZORPAY_DUMMY")
-            razorpay_order_id = (
-                f"order_dummy_{uuid.uuid4().hex[:14]}"
-                if payment_method == "RAZORPAY_DUMMY"
-                else ""
-            )
-            initial_status = "CONFIRMED" if payment_method == "COD" else "PENDING"
+            validated_data["payment_method"] = "RAZORPAY_DUMMY"
+            razorpay_order_id = f"order_dummy_{uuid.uuid4().hex[:14]}"
+            initial_status = "PENDING"
 
             order = Order.objects.create(
                 user=user,

@@ -73,7 +73,7 @@ function buildOfflineReply(message: string): UiMessage {
       id: `reply-${Date.now()}`,
       role: "assistant",
       content:
-        "We offer free express shipping above ₹799, COD & online payment, and 100% pure coconut oil Kozhikoden halwas with zero preservatives. Feel free to ask about any specific flavour or gift box!",
+        "We offer free express shipping above ₹799, secure online payment via UPI, Cards & Netbanking (Razorpay), and 100% pure coconut oil Kozhikoden halwas with zero preservatives. Feel free to ask about any specific flavour or gift box!",
     };
   }
 

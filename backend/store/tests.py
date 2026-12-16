@@ -109,6 +109,23 @@ class StorefrontAndOrderTests(APITestCase):
         self.assertEqual(order.payment_status, "PAID")
         self.assertEqual(order.status, "CONFIRMED")
 
+        cod_res = self.client.post(
+            reverse("create-order"),
+            {
+                "customer_name": "Karthik Nair",
+                "customer_email": "karthik@example.com",
+                "customer_phone": "9895011223",
+                "shipping_address": "MG Road, Ernakulam",
+                "city": "Kochi",
+                "state": "Kerala",
+                "pincode": "682016",
+                "payment_method": "COD",
+                "items": [{"product_id": product.id, "variant_label": "24 Varieties Box", "quantity": 1}],
+            },
+            format="json",
+        )
+        self.assertEqual(cod_res.status_code, status.HTTP_400_BAD_REQUEST)
+
     def test_admin_stats_requires_staff(self):
         unauth = self.client.get(reverse("admin-stats"))
         self.assertEqual(unauth.status_code, status.HTTP_401_UNAUTHORIZED)
@@ -145,3 +162,15 @@ class StorefrontAndOrderTests(APITestCase):
         self.assertIn("KAIRALI10", coupon_res.data["reply"])
         self.assertEqual(len(coupon_res.data["products"]), 0)
         self.assertEqual(len(coupon_res.data["suggestions"]), 0)
+
+    def test_india_states_and_districts_endpoints(self):
+        states_res = self.client.get(reverse("india-states"))
+        self.assertEqual(states_res.status_code, status.HTTP_200_OK)
+        self.assertEqual(len(states_res.data), 36)
+        self.assertTrue(any(s["name"] == "Kerala" and s["iso_code"] == "KL" for s in states_res.data))
+
+        dist_res = self.client.get(reverse("india-districts"), {"state": "Kerala"})
+        self.assertEqual(dist_res.status_code, status.HTTP_200_OK)
+        names = [d["name"] for d in dist_res.data]
+        self.assertIn("Kozhikode", names)
+        self.assertIn("Ernakulam", names)

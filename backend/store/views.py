@@ -547,7 +547,7 @@ def my_orders(request):
 def admin_dashboard_stats(request):
     total_orders = Order.objects.count()
     paid_revenue = (
-        Order.objects.filter(Q(payment_status="PAID") | Q(payment_method="COD"))
+        Order.objects.filter(payment_status="PAID")
         .exclude(status="CANCELLED")
         .aggregate(total=Sum("total_amount"))["total"]
         or Decimal("0.00")
@@ -685,3 +685,47 @@ def ai_chat(request):
 
     payload = generate_ai_chat_response(message, history=history, cart_total=cart_total)
     return Response(payload, status=status.HTTP_200_OK)
+
+
+@api_view(["GET"])
+def india_states(request):
+    """Return all Indian states & union territories via country_state_city (India only)."""
+    from country_state_city import State
+
+    states = sorted(
+        State.get_states_of_country("IN"),
+        key=lambda s: s.name.lower(),
+    )
+    return Response(
+        [{"name": s.name, "iso_code": s.iso_code} for s in states],
+        status=status.HTTP_200_OK,
+    )
+
+
+@api_view(["GET"])
+def india_districts(request):
+    """Return districts/cities for a given Indian state code or state name."""
+    from country_state_city import City, State
+
+    state_param = str(request.query_params.get("state", "")).strip()
+    if not state_param:
+        return Response([], status=status.HTTP_200_OK)
+
+    states = State.get_states_of_country("IN")
+    state_code = None
+    lower_param = state_param.lower()
+    for s in states:
+        if s.iso_code.lower() == lower_param or s.name.lower() == lower_param:
+            state_code = s.iso_code
+            break
+
+    if not state_code:
+        return Response([], status=status.HTTP_200_OK)
+
+    seen = set()
+    districts = []
+    for c in sorted(City.get_cities_of_state("IN", state_code), key=lambda item: item.name.lower()):
+        if c.name not in seen:
+            seen.add(c.name)
+            districts.append({"name": c.name})
+    return Response(districts, status=status.HTTP_200_OK)

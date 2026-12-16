@@ -168,7 +168,7 @@ export interface CreateOrderPayload {
   state: string;
   pincode: string;
   gift_note: string;
-  payment_method: "RAZORPAY_DUMMY" | "COD";
+  payment_method: "RAZORPAY_DUMMY";
   coupon_code: string;
   items: { product_id: number; variant_label: string; quantity: number }[];
 }
@@ -465,4 +465,25 @@ export async function sendAiChatMessage(
     method: "POST",
     body: JSON.stringify({ message, history, cart_total: cartTotal }),
   });
+}
+
+export interface IndiaStateOption {
+  name: string;
+  iso_code: string;
+}
+
+export interface IndiaDistrictOption {
+  name: string;
+}
+
+export async function getIndiaStates(): Promise<IndiaStateOption[]> {
+  return apiFetch<IndiaStateOption[]>("/locations/states/");
+}
+
+export async function getIndiaDistricts(
+  state: string
+): Promise<IndiaDistrictOption[]> {
+  return apiFetch<IndiaDistrictOption[]>(
+    `/locations/districts/?state=${encodeURIComponent(state)}`
+  );
 }

@@ -164,7 +164,7 @@ class Coupon(models.Model):
 
 
 class Order(models.Model):
-    """Customer order with dummy Razorpay or COD checkout state."""
+    """Customer order with Razorpay online checkout state."""
 
     STATUS_CHOICES = [
         ("PENDING", "Pending"),
@@ -176,7 +176,6 @@ class Order(models.Model):
     ]
     PAYMENT_METHODS = [
         ("RAZORPAY_DUMMY", "Razorpay (Demo Mode)"),
-        ("COD", "Cash on Delivery"),
     ]
     PAYMENT_STATUS_CHOICES = [
         ("PENDING", "Pending"),
