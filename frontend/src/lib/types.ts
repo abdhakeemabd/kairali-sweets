@@ -166,6 +166,10 @@ export interface CorporateInquiry {
   phone: string;
   estimated_boxes: number;
   occasion: string;
+  address?: string;
+  city?: string;
+  state?: string;
+  pincode?: string;
   message: string;
   status: "NEW" | "CONTACTED" | "QUOTED" | "CLOSED";
   created_at: string;

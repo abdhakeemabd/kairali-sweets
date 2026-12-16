@@ -3,9 +3,10 @@
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
   ArrowRight,
-  MessageSquareText,
+  MessageCircle,
   Plus,
   RotateCcw,
   Send,
@@ -39,7 +40,7 @@ const INITIAL_MESSAGE: UiMessage = {
   id: "welcome",
   role: "assistant",
   content:
-    "Namaskaram! Welcome to **Kairali Sweets**. How can I help you today? Ask about Kozhikoden halwa flavours, gift boxes, offers, or your order.",
+    "Namaskaram! Welcome to **Kairali Sweets**. How can I help you today? Ask about Kozhikoden halwa flavours, gift boxes, offers, or delivery.",
   suggestions: STARTER_PROMPTS,
 };
 
@@ -50,7 +51,7 @@ function renderFormattedReply(text: string) {
       <p key={lineIdx} className={lineIdx > 0 ? "mt-1.5" : undefined}>
         {parts.map((part, partIdx) =>
           part.startsWith("**") && part.endsWith("**") ? (
-            <strong key={partIdx} className="font-semibold text-[#141414]">
+            <strong key={partIdx} className="font-semibold">
               {part.slice(2, -2)}
             </strong>
           ) : (
@@ -64,41 +65,75 @@ function renderFormattedReply(text: string) {
 
 function buildOfflineReply(message: string): UiMessage {
   const lower = message.toLowerCase();
-  const isProduct = /(halwa|kunafa|omani|box|snack|chip|sweet|under|price|gift)/.test(
-    lower
-  );
+
+  if (/(coupon|promo|code|discount|offer)/.test(lower)) {
+    return {
+      id: `reply-${Date.now()}`,
+      role: "assistant",
+      content:
+        "Active coupon codes:\n• **KAIRALI10** — 10% OFF above ₹499\n• **FESTIVE150** — Flat ₹150 OFF above ₹999\n• **FESTIVE15** — 15% OFF above ₹1,499\n• **AGAIN20** — 20% OFF repeat orders above ₹799",
+    };
+  }
+
+  if (/(deliver|shipping|pincode|india|kerala|time|days|shelf|ingredient|maida|oil)/.test(lower)) {
+    return {
+      id: `reply-${Date.now()}`,
+      role: "assistant",
+      content:
+        "We offer **same/next-day delivery in Kerala** and **2–5 business days across India** (free shipping ₹799+). All halwas are made with pure cold-pressed coconut oil & palm jaggery with **zero maida or preservatives**, lasting **30–45 days vacuum-sealed**.",
+    };
+  }
+
+  const budgetMatch = lower.match(/(?:under|below|within)\s*(?:rs\.?|inr|₹)?\s*(\d{2,5})/);
+  const maxBudget = budgetMatch ? Number(budgetMatch[1]) : null;
+
+  const isProduct =
+    maxBudget !== null ||
+    /(halwa|kunafa|omani|box|snack|chip|sweet|gift|dry fruit|assorted)/.test(lower);
 
   if (!isProduct) {
     return {
       id: `reply-${Date.now()}`,
       role: "assistant",
       content:
-        "We offer free express shipping above ₹799, secure online payment via UPI, Cards & Netbanking (Razorpay), and 100% pure coconut oil Kozhikoden halwas with zero preservatives. Feel free to ask about any specific flavour or gift box!",
+        "I can help you explore Kozhikoden halwas, assorted gift boxes, active coupon codes, or pan-India shipping details. What would you like to know?",
     };
   }
 
-  const terms = lower.split(/\s+/).filter((t) => t.length >= 3);
-  const matches = FALLBACK_PRODUCTS.filter((p) => {
-    const hay = `${p.title} ${p.category_name} ${p.subtitle}`.toLowerCase();
-    return terms.some((t) => hay.includes(t));
-  }).slice(0, 3);
+  let pool = FALLBACK_PRODUCTS;
+  if (maxBudget !== null) {
+    pool = pool.filter((p) => Number(p.price) <= maxBudget);
+  }
 
-  const picks =
-    matches.length > 0
-      ? matches
-      : FALLBACK_PRODUCTS.filter((p) => p.is_bestseller).slice(0, 3);
+  if (/(gift|box|assorted)/.test(lower)) {
+    pool = pool.filter((p) => p.category_slug === "assorted-boxes" || p.is_festive);
+  } else if (/(snack|chip|murukku|mixture)/.test(lower)) {
+    pool = pool.filter((p) => p.category_slug === "snacks-items");
+  } else {
+    const terms = lower.split(/\s+/).filter((t) => t.length >= 3 && !/^\d+$/.test(t));
+    const filtered = pool.filter((p) => {
+      const hay = `${p.title} ${p.category_name} ${p.subtitle}`.toLowerCase();
+      return terms.some((t) => hay.includes(t));
+    });
+    if (filtered.length > 0) pool = filtered;
+  }
 
+  const picks = pool.slice(0, 3);
   return {
     id: `reply-${Date.now()}`,
     role: "assistant",
-    content: "Here are our matching Kozhikoden halwa & snack picks:",
-    products: picks,
+    content:
+      maxBudget !== null
+        ? `Here are our handcrafted picks under ₹${maxBudget}:`
+        : "Here are our matching Kozhikoden halwa & snack picks:",
+    products: picks.length > 0 ? picks : FALLBACK_PRODUCTS.slice(0, 3),
     cta: { label: "Browse All Sweets", href: "/shop" },
   };
 }
 
 export function AiChatWidget() {
   const { addItem, subtotal, isCartOpen } = useStore();
+  const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
@@ -160,15 +195,21 @@ export function AiChatWidget() {
 
   if (isCartOpen) return null;
 
+  const isProductPage = pathname?.startsWith("/products/");
+
   return (
-    <div className="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-3">
+    <div
+      className={`fixed right-4 sm:right-5 z-40 flex flex-col items-end gap-3 ${
+        isProductPage ? "bottom-20 sm:bottom-20" : "bottom-5"
+      }`}
+    >
       {isOpen && (
         <section
           aria-label="Chat with Kairali Sweets"
-          className="flex h-[min(78vh,560px)] w-[min(92vw,390px)] flex-col overflow-hidden rounded-2xl border border-[#c8963e]/45 bg-white shadow-2xl"
+          className="flex h-[min(74vh,520px)] w-[min(92vw,375px)] flex-col overflow-hidden rounded-2xl border border-[#c8963e]/45 bg-white shadow-2xl"
         >
           {/* Obsidian & Gold Header */}
-          <div className="flex items-center justify-between border-b border-[#c8963e]/30 bg-[#141414] px-4 py-3 text-white">
+          <div className="flex items-center justify-between border-b border-[#c8963e]/35 bg-[#141414] px-4 py-3 text-white">
             <div className="flex items-center gap-2.5">
               <div className="flex h-9 w-9 items-center justify-center rounded-full bg-white p-1">
                 <KsLogo className="h-full w-full" />
@@ -177,12 +218,22 @@ export function AiChatWidget() {
                 <h2 className="text-sm font-bold tracking-tight">Kairali Sweets</h2>
                 <p className="flex items-center gap-1.5 text-[11px] text-white/75">
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                  Customer Care • Replies instantly
+                  Customer Care • Online
                 </p>
               </div>
             </div>
 
             <div className="flex items-center gap-1">
+              <a
+                href="https://wa.me/919847024800"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Message on WhatsApp"
+                aria-label="Open WhatsApp support"
+                className="flex h-8 w-8 items-center justify-center rounded-full text-white/75 hover:bg-white/10 hover:text-[#f5c542] transition-colors"
+              >
+                <MessageCircle className="h-4 w-4" />
+              </a>
               <button
                 type="button"
                 aria-label="Reset conversation"
@@ -219,13 +270,12 @@ export function AiChatWidget() {
                     className={`max-w-[86%] rounded-2xl px-3.5 py-2.5 leading-relaxed shadow-xs ${
                       isUser
                         ? "rounded-br-sm bg-[#141414] text-white"
-                        : "rounded-bl-sm border border-neutral-200 bg-white text-neutral-700"
+                        : "rounded-bl-sm border border-neutral-200 bg-white text-neutral-800"
                     }`}
                   >
                     <div>{renderFormattedReply(msg.content)}</div>
                   </div>
 
-                  {/* Product cards shown ONLY when response includes matching products */}
                   {msg.products && msg.products.length > 0 && (
                     <div className="w-full space-y-2">
                       {msg.products.map((prod) => (
@@ -236,13 +286,13 @@ export function AiChatWidget() {
                           <Link
                             href={`/products/${prod.slug}`}
                             onClick={() => setIsOpen(false)}
-                            className="relative h-14 w-14 shrink-0 overflow-hidden rounded-lg bg-[#f6f4ef]"
+                            className="relative h-12 w-12 shrink-0 overflow-hidden rounded-lg bg-[#f6f4ef]"
                           >
                             <Image
                               src={prod.image_url}
                               alt={prod.title}
                               fill
-                              sizes="56px"
+                              sizes="48px"
                               className="object-cover"
                             />
                           </Link>
@@ -280,7 +330,7 @@ export function AiChatWidget() {
                             className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-[#141414] px-2.5 py-1.5 text-[11px] font-semibold text-white hover:bg-[#c8963e] transition-colors cursor-pointer"
                           >
                             <Plus className="h-3 w-3" />
-                            Cart
+                            Add
                           </button>
                         </div>
                       ))}
@@ -291,14 +341,13 @@ export function AiChatWidget() {
                     <Link
                       href={msg.cta.href}
                       onClick={() => setIsOpen(false)}
-                      className="inline-flex items-center gap-1.5 rounded-lg bg-[#c8963e] px-3 py-1.5 text-[11px] font-bold text-white hover:bg-[#b58430] transition-colors"
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-[#c8963e] px-3 py-1.5 text-[11px] font-bold text-[#141414] hover:bg-[#f5c542] transition-colors"
                     >
                       {msg.cta.label}
                       <ArrowRight className="h-3 w-3" />
                     </Link>
                   )}
 
-                  {/* Initial starter pills shown ONLY on welcome before any user message */}
                   {msg.id === "welcome" &&
                     messages.length === 1 &&
                     msg.suggestions &&
@@ -309,7 +358,7 @@ export function AiChatWidget() {
                             key={chip}
                             type="button"
                             onClick={() => void sendMessage(chip)}
-                            className="rounded-full border border-[#c8963e]/40 bg-white px-2.5 py-1 text-[11px] font-medium text-[#141414] hover:border-[#c8963e] hover:bg-[#c8963e]/10 transition-colors cursor-pointer"
+                            className="rounded-full border border-[#c8963e]/40 bg-white px-2.5 py-1 text-[11px] font-medium text-[#141414] hover:border-[#c8963e] hover:bg-[#faf6ee] transition-colors cursor-pointer"
                           >
                             {chip}
                           </button>
@@ -334,13 +383,15 @@ export function AiChatWidget() {
           {/* Input Composer */}
           <form
             onSubmit={handleSubmit}
+            autoComplete="off"
             className="flex items-center gap-2 border-t border-neutral-200 bg-white p-3"
           >
             <input
               type="text"
+              autoComplete="off"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder="Write your message..."
+              placeholder="Enter your message"
               aria-label="Message Kairali Sweets"
               className="flex-1 rounded-xl border border-neutral-200 bg-[#faf8f4] px-3.5 py-2 text-xs sm:text-sm text-[#141414] placeholder:text-neutral-400 focus:border-[#c8963e] focus:bg-white focus:outline-none"
             />
@@ -356,21 +407,24 @@ export function AiChatWidget() {
         </section>
       )}
 
-      {/* Floating Launcher Pill */}
+      {/* Clean White & Gold Branded Launcher Pill */}
       <button
         type="button"
         aria-label={isOpen ? "Close chat with Kairali" : "Chat with Kairali"}
         onClick={() => setIsOpen((prev) => !prev)}
-        className="group flex items-center gap-2.5 rounded-full border border-[#c8963e]/60 bg-[#141414] px-4 py-3 text-white shadow-xl shadow-black/25 hover:bg-[#c8963e] transition-all duration-200 cursor-pointer"
+        className="group flex items-center gap-2.5 rounded-full border border-[#c8963e]/70 bg-white px-3.5 py-2.5 text-[#141414] shadow-[0_12px_32px_-8px_rgba(20,20,20,0.28)] hover:border-[#c8963e] hover:bg-[#faf6ee] active:scale-[0.98] transition-all duration-200 cursor-pointer"
       >
-        <span className="relative flex h-6 w-6 items-center justify-center rounded-full bg-[#c8963e] text-white group-hover:bg-[#141414] transition-colors">
+        <span className="relative flex h-7 w-7 items-center justify-center rounded-full border border-[#c8963e]/40 bg-white p-1">
           {isOpen ? (
-            <X className="h-3.5 w-3.5" />
+            <X className="h-4 w-4 text-[#141414]" />
           ) : (
-            <MessageSquareText className="h-3.5 w-3.5" />
+            <>
+              <KsLogo className="h-full w-full" />
+              <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border-2 border-white bg-emerald-500" />
+            </>
           )}
         </span>
-        <span className="text-xs font-bold tracking-wide">
+        <span className="pr-1 text-xs font-bold tracking-wide text-[#141414]">
           {isOpen ? "Close Chat" : "Chat with Kairali"}
         </span>
       </button>

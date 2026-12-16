@@ -61,12 +61,12 @@ export default async function ShopPage({
       </section>
 
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-        <div className="mb-6 flex flex-wrap items-center gap-2 border-b border-neutral-200 pb-5">
+        <div className="mb-5 flex flex-wrap items-center gap-2">
           <Link
             href="/shop"
-            className={`rounded-md px-3.5 py-1.5 text-xs font-semibold border transition-colors ${
+            className={`rounded-full px-3.5 py-1.5 text-xs font-semibold border transition-colors ${
               !sp.category && !sp.tag && !wishlistOnly
-                ? "bg-[#141414] text-white border-[#141414]"
+                ? "bg-[#141414] text-[#f5c542] border-[#141414]"
                 : "bg-white text-neutral-700 border-neutral-300 hover:border-[#c8963e]"
             }`}
           >
@@ -76,9 +76,9 @@ export default async function ShopPage({
             <Link
               key={cat.id}
               href={`/shop?category=${cat.slug}`}
-              className={`rounded-md px-3.5 py-1.5 text-xs font-semibold border transition-colors ${
+              className={`rounded-full px-3.5 py-1.5 text-xs font-semibold border transition-colors ${
                 sp.category === cat.slug
-                  ? "bg-[#141414] text-white border-[#141414]"
+                  ? "bg-[#141414] text-[#f5c542] border-[#141414]"
                   : "bg-white text-neutral-700 border-neutral-300 hover:border-[#c8963e]"
               }`}
             >
@@ -87,42 +87,7 @@ export default async function ShopPage({
           ))}
         </div>
 
-        <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
-          <p className="text-xs sm:text-sm text-neutral-600">
-            Showing <span className="font-bold text-neutral-950">{products.length}</span>{" "}
-            items
-          </p>
-          <div className="flex flex-wrap items-center gap-2 text-xs">
-            <span className="text-neutral-500">Sort by:</span>
-            {[
-              { label: "Featured", value: "" },
-              { label: "Price: Low to High", value: "price_asc" },
-              { label: "Price: High to Low", value: "price_desc" },
-              { label: "Top Rated", value: "rating" },
-            ].map((opt) => {
-              const params = new URLSearchParams();
-              if (sp.category) params.set("category", sp.category);
-              if (sp.tag) params.set("tag", sp.tag);
-              if (sp.search) params.set("search", sp.search);
-              if (opt.value) params.set("sort", opt.value);
-              return (
-                <Link
-                  key={opt.label}
-                  href={`/shop${params.toString() ? `?${params.toString()}` : ""}`}
-                  className={`rounded-md px-3 py-1 border ${
-                    (sp.sort || "") === opt.value
-                      ? "bg-neutral-900 text-white border-neutral-900 font-semibold"
-                      : "bg-white text-neutral-700 border-neutral-300 hover:bg-neutral-50"
-                  }`}
-                >
-                  {opt.label}
-                </Link>
-              );
-            })}
-          </div>
-        </div>
-
-        <ShopGrid products={products} wishlistOnly={wishlistOnly} />
+        <ShopGrid products={products} categories={categories} wishlistOnly={wishlistOnly} />
       </div>
     </div>
   );

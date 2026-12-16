@@ -3,9 +3,13 @@
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ChevronLeft, ChevronRight, Sparkles } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, ShoppingBag, Sparkles } from "lucide-react";
+
+import { useStore } from "@/context/store-context";
+import { FALLBACK_PRODUCTS } from "@/lib/fallback-data";
 
 interface HeroSlide {
+  productSlug: string;
   badge: string;
   headlineTop: string;
   headlineGold: string;
@@ -22,6 +26,7 @@ interface HeroSlide {
 
 const HERO_SLIDES: HeroSlide[] = [
   {
+    productSlug: "24-variety-premium-kozhikoden-halwa-box",
     badge: "Flagship Collector Box • 24 Flavors",
     headlineTop: "24 Varieties",
     headlineGold: "Kozhikoden Halwa",
@@ -37,6 +42,7 @@ const HERO_SLIDES: HeroSlide[] = [
     imagePosition: "object-center lg:object-[70%_center]",
   },
   {
+    productSlug: "12-premium-varieties-of-authentic-kozhikoden-halwa",
     badge: "Signature Gifting • 12 Authentic Flavours",
     headlineTop: "12 Varieties",
     headlineGold: "Calicut Tasting Box",
@@ -52,6 +58,7 @@ const HERO_SLIDES: HeroSlide[] = [
     imagePosition: "object-center lg:object-[78%_center]",
   },
   {
+    productSlug: "pistachio-kunafa-2",
     badge: "Trending Gourmet Creation",
     headlineTop: "Pistachio",
     headlineGold: "Kunafa Halwa",
@@ -69,8 +76,26 @@ const HERO_SLIDES: HeroSlide[] = [
 ];
 
 export function HeroBannerSlider() {
+  const { addItem } = useStore();
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
+
+  const handleHeroQuickAdd = (slug: string) => {
+    const product = FALLBACK_PRODUCTS.find((p) => p.slug === slug);
+    if (!product) return;
+    addItem({
+      productId: product.id,
+      slug: product.slug,
+      title: product.title,
+      image_url: product.image_url,
+      variantLabel: product.weight_label,
+      unitPrice: Number(product.price),
+      compareAtPrice: product.compare_at_price
+        ? Number(product.compare_at_price)
+        : undefined,
+      quantity: 1,
+    });
+  };
 
   useEffect(() => {
     if (paused) return;
@@ -136,16 +161,24 @@ export function HeroBannerSlider() {
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-1">
+            <button
+              type="button"
+              onClick={() => handleHeroQuickAdd(slide.productSlug)}
+              className="inline-flex items-center gap-2 rounded-xl bg-[#c8963e] px-6 py-3 text-sm font-bold text-[#141414] shadow-lg shadow-black/30 hover:bg-[#f5c542] transition-colors cursor-pointer"
+            >
+              <ShoppingBag className="h-4 w-4" />
+              Quick Add • {slide.priceTag}
+            </button>
             <Link
               href={slide.ctaHref}
-              className="inline-flex items-center gap-2 rounded-lg bg-[#c8963e] px-6 py-3 text-sm font-bold text-white shadow-lg shadow-black/30 hover:bg-[#b58430] transition-colors"
+              className="inline-flex items-center gap-2 rounded-xl border border-[#c8963e]/60 bg-black/45 px-5 py-3 text-sm font-semibold text-white backdrop-blur-sm hover:bg-[#c8963e] hover:text-[#141414] transition-colors"
             >
-              {slide.ctaLabel} • {slide.priceTag}
+              {slide.ctaLabel}
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               href={slide.secondaryHref}
-              className="inline-flex items-center gap-2 rounded-lg border border-white/35 bg-black/35 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm hover:border-[#c8963e] hover:bg-black/55 transition-colors"
+              className="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-white/5 px-5 py-3 text-sm font-semibold text-white/90 backdrop-blur-sm hover:border-white/60 transition-colors"
             >
               {slide.secondaryLabel}
             </Link>

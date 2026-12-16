@@ -32,29 +32,34 @@ const FALLBACK_STATES: IndiaStateOption[] = [
 ];
 
 export default function CheckoutPage() {
-  const { items, subtotal, freeShippingThreshold, clearCart, token, user, showToast } =
-    useStore();
+  const {
+    items,
+    subtotal,
+    freeShippingThreshold,
+    clearCart,
+    token,
+    user,
+    showToast,
+    appliedCouponCode,
+    cartGiftNote,
+    recordPurchasedOrder,
+  } = useStore();
   const router = useRouter();
 
   const [form, setForm] = useState({
-    customer_name: user ? `${user.first_name} ${user.last_name}`.trim() || user.username : "",
-    customer_email: user?.email || "",
+    customer_name: "",
+    customer_email: "",
     customer_phone: "",
     shipping_address: "",
-    city: "Kozhikode",
-    state: "Kerala",
+    city: "",
+    state: "",
     pincode: "",
     gift_note: "",
     payment_method: "RAZORPAY_DUMMY" as const,
   });
 
   const [states, setStates] = useState<IndiaStateOption[]>(FALLBACK_STATES);
-  const [districts, setDistricts] = useState<IndiaDistrictOption[]>([
-    { name: "Kozhikode" },
-    { name: "Ernakulam" },
-    { name: "Thiruvananthapuram" },
-    { name: "Thrissur" },
-  ]);
+  const [districts, setDistricts] = useState<IndiaDistrictOption[]>([]);
   const [loadingDistricts, setLoadingDistricts] = useState(false);
 
   useEffect(() => {
@@ -70,19 +75,18 @@ export default function CheckoutPage() {
   }, []);
 
   useEffect(() => {
-    if (!form.state) return;
+    if (!form.state) {
+      setDistricts([]);
+      return;
+    }
     let active = true;
     setLoadingDistricts(true);
     getIndiaDistricts(form.state)
       .then((list) => {
         if (!active) return;
         setDistricts(list);
-        if (list.length > 0 && !list.some((d) => d.name === form.city)) {
-          const preferred =
-            form.state === "Kerala" && list.some((d) => d.name === "Kozhikode")
-              ? "Kozhikode"
-              : list[0].name;
-          setForm((prev) => ({ ...prev, city: preferred }));
+        if (form.city && !list.some((d) => d.name === form.city)) {
+          setForm((prev) => ({ ...prev, city: "" }));
         }
       })
       .catch(() => {})
@@ -92,7 +96,7 @@ export default function CheckoutPage() {
     return () => {
       active = false;
     };
-  }, [form.state]);
+  }, [form.state, form.city]);
 
   const [couponInput, setCouponInput] = useState("");
   const [appliedCoupon, setAppliedCoupon] = useState<{
@@ -101,6 +105,27 @@ export default function CheckoutPage() {
     description: string;
   } | null>(null);
   const [couponError, setCouponError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!appliedCouponCode || subtotal <= 0) return;
+    let active = true;
+    validateCoupon(appliedCouponCode, subtotal)
+      .then((res) => {
+        if (!active) return;
+        setAppliedCoupon({
+          code: res.code,
+          discount: Number(res.discount_amount),
+          description: res.description,
+        });
+        setCouponError(null);
+      })
+      .catch(() => {
+        // Ignore if subtotal no longer satisfies threshold
+      });
+    return () => {
+      active = false;
+    };
+  }, [appliedCouponCode, subtotal]);
 
   const [submitting, setSubmitting] = useState(false);
   const [checkoutError, setCheckoutError] = useState<string | null>(null);
@@ -169,6 +194,7 @@ export default function CheckoutPage() {
 
   const handleRazorpaySuccess = (paidOrder: Order) => {
     setRazorpaySession(null);
+    recordPurchasedOrder(paidOrder);
     clearCart();
     router.push(`/order-success/${paidOrder.order_number}`);
   };
@@ -198,7 +224,7 @@ export default function CheckoutPage() {
         </h1>
       </div>
 
-      <form onSubmit={handlePlaceOrder} className="grid gap-10 lg:grid-cols-12 items-start">
+      <form onSubmit={handlePlaceOrder} autoComplete="off" className="grid gap-10 lg:grid-cols-12 items-start">
         {/* Left: Shipping & Payment */}
         <div className="lg:col-span-7 space-y-6">
           <div className="rounded-3xl border border-border bg-white p-6 sm:p-8 space-y-4">
@@ -211,7 +237,7 @@ export default function CheckoutPage() {
                   required
                   value={form.customer_name}
                   onChange={(e) => setForm({ ...form, customer_name: e.target.value })}
-                  placeholder="Arjun Menon"
+                  placeholder="Enter full name"
                 />
               </div>
               <div className="space-y-1.5">
@@ -221,7 +247,7 @@ export default function CheckoutPage() {
                   required
                   value={form.customer_phone}
                   onChange={(e) => setForm({ ...form, customer_phone: e.target.value })}
-                  placeholder="9847012345"
+                  placeholder="Enter 10-digit phone number"
                 />
               </div>
             </div>
@@ -234,7 +260,7 @@ export default function CheckoutPage() {
                 required
                 value={form.customer_email}
                 onChange={(e) => setForm({ ...form, customer_email: e.target.value })}
-                placeholder="arjun@example.com"
+                placeholder="Enter email address"
               />
             </div>
 
@@ -245,7 +271,7 @@ export default function CheckoutPage() {
                 required
                 value={form.shipping_address}
                 onChange={(e) => setForm({ ...form, shipping_address: e.target.value })}
-                placeholder="House/Flat No, Building, Street, Landmark"
+                placeholder="Enter full street address, building & landmark"
               />
             </div>
 
@@ -301,7 +327,7 @@ export default function CheckoutPage() {
                   onChange={(e) =>
                     setForm({ ...form, pincode: e.target.value.replace(/\D/g, "") })
                   }
-                  placeholder="673001"
+                  placeholder="Enter 6-digit pincode"
                 />
               </div>
             </div>
@@ -312,7 +338,7 @@ export default function CheckoutPage() {
                 id="chk-gift"
                 value={form.gift_note}
                 onChange={(e) => setForm({ ...form, gift_note: e.target.value })}
-                placeholder="Warm wishes from our family to yours!"
+                placeholder="Enter gift message (optional)"
               />
             </div>
           </div>
@@ -370,10 +396,12 @@ export default function CheckoutPage() {
 
           {/* Coupon Input */}
           <div className="border-t border-border pt-4 space-y-2">
-            <p className="text-xs font-semibold text-muted-foreground flex items-center gap-1.5">
+            <p className="text-xs font-semibold text-muted-foreground flex items-center gap-1.5 flex-wrap">
               <Tag className="h-3.5 w-3.5 text-gold" />
-              Try demo codes: <span className="font-bold text-primary">KAIRALI10</span> or{" "}
-              <span className="font-bold text-primary">FESTIVE150</span>
+              Active codes: <span className="font-bold text-primary">KAIRALI10</span> •{" "}
+              <span className="font-bold text-primary">FESTIVE150</span> •{" "}
+              <span className="font-bold text-primary">FESTIVE15</span> •{" "}
+              <span className="font-bold text-primary">AGAIN20</span>
             </p>
             <div className="flex gap-2">
               <Input

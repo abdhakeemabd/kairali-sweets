@@ -77,6 +77,7 @@ export default function TrackOrderPage() {
 
       <form
         onSubmit={handleTrack}
+        autoComplete="off"
         className="rounded-2xl border border-border bg-white p-6 shadow-xs grid gap-4 sm:grid-cols-12 items-end"
       >
         <div className="sm:col-span-5 space-y-1.5">
@@ -86,7 +87,7 @@ export default function TrackOrderPage() {
             required
             value={orderNumber}
             onChange={(e) => setOrderNumber(e.target.value)}
-            placeholder="e.g. KS-2026-DEMO01"
+            placeholder="Enter order number"
           />
         </div>
         <div className="sm:col-span-4 space-y-1.5">
@@ -95,7 +96,7 @@ export default function TrackOrderPage() {
             id="order-phone"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            placeholder="Last 6 or full digits"
+            placeholder="Enter phone number"
           />
         </div>
         <div className="sm:col-span-3">

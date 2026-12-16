@@ -185,13 +185,14 @@ export function Footer() {
               </p>
             </div>
 
-            <form onSubmit={handleSubscribe} className="flex gap-2 pt-1">
+            <form onSubmit={handleSubscribe} autoComplete="off" className="flex gap-2 pt-1">
               <input
                 type="email"
                 required
+                autoComplete="off"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="Email for 10% off (KAIRALI10)"
+                placeholder="Enter your email address"
                 className="flex-1 rounded-md border border-neutral-300 bg-white px-3 py-2 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-1 focus:ring-[#c8963e]"
               />
               <button

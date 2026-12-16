@@ -3,6 +3,7 @@ import { CheckCircle2, PackageCheck, ShoppingBag } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { RepeatCouponCard } from "@/components/repeat-coupon-card";
 import { trackOrder } from "@/lib/api";
 import { formatINR } from "@/lib/utils";
 
@@ -64,6 +65,8 @@ export default async function OrderSuccessPage({
             </div>
           </div>
         )}
+
+        <RepeatCouponCard />
 
         <div className="flex flex-wrap justify-center gap-3 pt-2">
           <Button asChild>

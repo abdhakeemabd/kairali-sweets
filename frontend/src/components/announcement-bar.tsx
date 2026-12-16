@@ -2,27 +2,20 @@
 
 import { ShieldCheck, Sparkles, Truck } from "lucide-react";
 
-const ITEMS = [
-  "Trusted by 1 Lakh+ Customers Across India",
-  "Same day or next day delivery in Kerala",
-  "All India delivery within 2 to 5 business days",
-  "Free delivery on orders above ₹799 • Use code KAIRALI10",
+const MARQUEE_ITEMS = [
+  { icon: Sparkles, text: "Trusted by 1.25 Lakh+ Customers Across India" },
+  { icon: Truck, text: "Free Express Shipping on orders ₹799+ • Code KAIRALI10" },
+  { icon: ShieldCheck, text: "100% Pure Coconut Oil • Zero Maida • Zero Palm Oil" },
 ];
 
 export function AnnouncementBar() {
   return (
-    <div className="bg-[#141414] text-white text-[11px] sm:text-xs py-2 overflow-hidden border-b border-[#c8963e]/30">
-      <div className="animate-marquee flex items-center gap-12 whitespace-nowrap">
-        {[...ITEMS, ...ITEMS].map((text, idx) => (
+    <div className="bg-[#141414] text-white text-[11px] py-1.5 overflow-hidden border-b border-[#c8963e]/30">
+      <div className="animate-marquee flex items-center gap-10 whitespace-nowrap">
+        {[...MARQUEE_ITEMS, ...MARQUEE_ITEMS].map((item, idx) => (
           <span key={idx} className="inline-flex items-center gap-2 tracking-wide font-medium">
-            {idx % 3 === 0 ? (
-              <Sparkles className="h-3.5 w-3.5 text-[#c8963e]" />
-            ) : idx % 3 === 1 ? (
-              <Truck className="h-3.5 w-3.5 text-[#c8963e]" />
-            ) : (
-              <ShieldCheck className="h-3.5 w-3.5 text-[#c8963e]" />
-            )}
-            {text}
+            <item.icon className="h-3 w-3 text-[#c8963e]" />
+            {item.text}
           </span>
         ))}
       </div>

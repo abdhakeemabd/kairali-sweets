@@ -156,6 +156,29 @@ class ProductDetailView(generics.RetrieveAPIView):
 @api_view(["POST"])
 def create_product_review(request, slug):
     product = get_object_or_404(Product, slug=slug, is_active=True)
+    order_number = str(request.data.get("order_number", "")).strip().upper()
+
+    is_verified_buyer = False
+    if request.user.is_authenticated and not request.user.is_staff:
+        is_verified_buyer = Order.objects.filter(
+            user=request.user,
+            payment_status="PAID",
+            items__product=product,
+        ).exists()
+
+    if not is_verified_buyer and order_number:
+        is_verified_buyer = Order.objects.filter(
+            order_number=order_number,
+            payment_status="PAID",
+            items__product=product,
+        ).exists()
+
+    if not is_verified_buyer:
+        return Response(
+            {"detail": "Only customers who have purchased this product can write a review."},
+            status=status.HTTP_403_FORBIDDEN,
+        )
+
     serializer = ReviewSerializer(data=request.data)
     serializer.is_valid(raise_exception=True)
     review = serializer.save(product=product)

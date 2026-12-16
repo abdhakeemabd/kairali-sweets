@@ -41,7 +41,7 @@ export function DummyRazorpayModal({
   onSuccess,
 }: DummyRazorpayModalProps) {
   const [method, setMethod] = useState("upi");
-  const [upiId, setUpiId] = useState("success@razorpay");
+  const [upiId, setUpiId] = useState("");
   const [processing, setProcessing] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
@@ -118,14 +118,19 @@ export function DummyRazorpayModal({
               <p className="text-xs text-muted-foreground">
                 Demo UPI ID (no real money is charged):
               </p>
-              <Input value={upiId} onChange={(e) => setUpiId(e.target.value)} />
+              <Input
+                value={upiId}
+                onChange={(e) => setUpiId(e.target.value)}
+                placeholder="Enter UPI ID"
+                aria-label="UPI ID"
+              />
             </TabsContent>
 
             <TabsContent value="card" className="space-y-2.5 pt-2">
-              <Input defaultValue="4111 1111 1111 1111" aria-label="Demo card number" />
+              <Input placeholder="Enter card number" aria-label="Card number" />
               <div className="grid grid-cols-2 gap-2">
-                <Input defaultValue="12/28" aria-label="Demo card expiry" />
-                <Input defaultValue="123" aria-label="Demo card cvv" />
+                <Input placeholder="Expiry (MM/YY)" aria-label="Card expiry" />
+                <Input placeholder="CVV" aria-label="Card CVV" />
               </div>
             </TabsContent>
 

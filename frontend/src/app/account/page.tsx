@@ -286,7 +286,7 @@ export default function AccountPage() {
               </div>
 
               {loginMode === "password" ? (
-                <form onSubmit={handlePasswordLogin} className="space-y-3">
+                <form onSubmit={handlePasswordLogin} autoComplete="off" className="space-y-3">
                   <div className="space-y-1">
                     <Label htmlFor="cust-ident">Email or Username</Label>
                     <Input
@@ -294,7 +294,7 @@ export default function AccountPage() {
                       required
                       value={loginIdentifier}
                       onChange={(e) => setLoginIdentifier(e.target.value)}
-                      placeholder="you@gmail.com"
+                      placeholder="Enter email or username"
                     />
                   </div>
                   <div className="space-y-1">
@@ -305,7 +305,7 @@ export default function AccountPage() {
                       required
                       value={loginPassword}
                       onChange={(e) => setLoginPassword(e.target.value)}
-                      placeholder="••••••••"
+                      placeholder="Enter password"
                     />
                   </div>
                   {error && <p className="text-xs text-destructive">{error}</p>}
@@ -314,7 +314,7 @@ export default function AccountPage() {
                   </Button>
                 </form>
               ) : !loginOtpSent ? (
-                <form onSubmit={handleSendLoginOtp} className="space-y-3">
+                <form onSubmit={handleSendLoginOtp} autoComplete="off" className="space-y-3">
                   <div className="space-y-1">
                     <Label htmlFor="cust-otp-email">Registered Email</Label>
                     <Input
@@ -323,7 +323,7 @@ export default function AccountPage() {
                       required
                       value={loginIdentifier}
                       onChange={(e) => setLoginIdentifier(e.target.value)}
-                      placeholder="you@gmail.com"
+                      placeholder="Enter registered email address"
                     />
                   </div>
                   {error && <p className="text-xs text-destructive">{error}</p>}
@@ -372,18 +372,18 @@ export default function AccountPage() {
 
             <TabsContent value="register" className="space-y-3 pt-3">
               {regStep === "details" ? (
-                <form onSubmit={handleSendRegisterOtp} className="space-y-3">
+                <form onSubmit={handleSendRegisterOtp} autoComplete="off" className="space-y-3">
                   <div className="grid grid-cols-2 gap-2">
                     <Input
                       required
-                      placeholder="First name"
+                      placeholder="Enter first name"
                       value={regForm.first_name}
                       onChange={(e) =>
                         setRegForm({ ...regForm, first_name: e.target.value })
                       }
                     />
                     <Input
-                      placeholder="Last name"
+                      placeholder="Enter last name"
                       value={regForm.last_name}
                       onChange={(e) =>
                         setRegForm({ ...regForm, last_name: e.target.value })
@@ -393,7 +393,7 @@ export default function AccountPage() {
                   <Input
                     type="email"
                     required
-                    placeholder="Gmail / Email address"
+                    placeholder="Enter email address"
                     value={regForm.email}
                     onChange={(e) => setRegForm({ ...regForm, email: e.target.value })}
                   />
@@ -401,7 +401,7 @@ export default function AccountPage() {
                     type="password"
                     required
                     minLength={6}
-                    placeholder="Create password (min 6 chars)"
+                    placeholder="Enter password (minimum 6 characters)"
                     value={regForm.password}
                     onChange={(e) => setRegForm({ ...regForm, password: e.target.value })}
                   />
@@ -436,7 +436,7 @@ export default function AccountPage() {
                       maxLength={6}
                       value={regOtp}
                       onChange={(e) => setRegOtp(e.target.value)}
-                      placeholder="Enter 6-digit code"
+                      placeholder="Enter 6-digit verification code"
                     />
                   </div>
 

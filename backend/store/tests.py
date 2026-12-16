@@ -174,3 +174,102 @@ class StorefrontAndOrderTests(APITestCase):
         names = [d["name"] for d in dist_res.data]
         self.assertIn("Kozhikode", names)
         self.assertIn("Ernakulam", names)
+
+    def test_corporate_inquiry_stores_address_fields(self):
+        res = self.client.post(
+            reverse("corporate-inquiry"),
+            {
+                "name": "Meera Varma",
+                "company_name": "Kochi Tech Park",
+                "email": "meera@techpark.in",
+                "phone": "9847011223",
+                "estimated_boxes": 75,
+                "occasion": "Annual Day",
+                "address": "Suite 402, Sapphire Tower, Kakkanad",
+                "city": "Ernakulam",
+                "state": "Kerala",
+                "pincode": "682030",
+                "message": "Need custom sleeve printing",
+            },
+            format="json",
+        )
+        self.assertEqual(res.status_code, status.HTTP_201_CREATED)
+        self.assertEqual(res.data["address"], "Suite 402, Sapphire Tower, Kakkanad")
+        self.assertEqual(res.data["city"], "Ernakulam")
+        self.assertEqual(res.data["state"], "Kerala")
+        self.assertEqual(res.data["pincode"], "682030")
+
+    def test_attract_and_repeat_purchase_coupons_validate(self):
+        festive = self.client.post(
+            reverse("validate-coupon"),
+            {"code": "FESTIVE15", "subtotal": "1600.00"},
+            format="json",
+        )
+        self.assertEqual(festive.status_code, status.HTTP_200_OK)
+        self.assertEqual(festive.data["discount_amount"], "240.00")
+
+        repeat = self.client.post(
+            reverse("validate-coupon"),
+            {"code": "AGAIN20", "subtotal": "1000.00"},
+            format="json",
+        )
+        self.assertEqual(repeat.status_code, status.HTTP_200_OK)
+        self.assertEqual(repeat.data["discount_amount"], "200.00")
+
+    def test_review_requires_verified_purchase(self):
+        product = Product.objects.get(slug="omani-black-halwa")
+
+        blocked = self.client.post(
+            reverse("product-review-create", kwargs={"slug": product.slug}),
+            {
+                "author_name": "Unverified Guest",
+                "city": "Kochi",
+                "rating": 5,
+                "title": "Test",
+                "comment": "Trying to review without buying",
+            },
+            format="json",
+        )
+        self.assertEqual(blocked.status_code, status.HTTP_403_FORBIDDEN)
+
+        order_res = self.client.post(
+            reverse("create-order"),
+            {
+                "customer_name": "Ananya Menon",
+                "customer_email": "ananya@example.com",
+                "customer_phone": "9847011111",
+                "shipping_address": "Link Road, Kozhikode",
+                "city": "Kozhikode",
+                "state": "Kerala",
+                "pincode": "673002",
+                "payment_method": "RAZORPAY_DUMMY",
+                "items": [
+                    {
+                        "product_id": product.id,
+                        "variant_label": product.weight_label,
+                        "quantity": 1,
+                    }
+                ],
+            },
+            format="json",
+        )
+        order_number = order_res.data["order"]["order_number"]
+        self.client.post(
+            reverse("verify-dummy-payment", kwargs={"order_number": order_number}),
+            {"outcome": "success", "method": "upi"},
+            format="json",
+        )
+
+        allowed = self.client.post(
+            reverse("product-review-create", kwargs={"slug": product.slug}),
+            {
+                "author_name": "Ananya Menon",
+                "city": "Kozhikode",
+                "rating": 5,
+                "title": "Fresh and rich",
+                "comment": "Arrived fresh and glossy!",
+                "order_number": order_number,
+            },
+            format="json",
+        )
+        self.assertEqual(allowed.status_code, status.HTTP_201_CREATED)

@@ -6,6 +6,7 @@ import { CartDrawer } from "@/components/cart-drawer";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { JsonLd } from "@/components/json-ld";
+import { QuickViewModal } from "@/components/quick-view-modal";
 import { StoreProvider } from "@/context/store-context";
 
 import "./globals.css";
@@ -37,8 +38,13 @@ export const metadata: Metadata = {
   publisher: "Kairali Sweets Heritage Foods Pvt. Ltd.",
   category: "Food & Artisanal Sweets",
   icons: {
-    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
-    shortcut: "/icon.svg",
+    icon: [
+      { url: "/favicon.ico?v=4", sizes: "any" },
+      { url: "/favicon-32x32.png?v=4", type: "image/png", sizes: "32x32" },
+      { url: "/icon.png?v=4", type: "image/png", sizes: "512x512" },
+    ],
+    shortcut: "/favicon.ico?v=4",
+    apple: [{ url: "/apple-touch-icon.png?v=4", sizes: "180x180", type: "image/png" }],
   },
   openGraph: {
     type: "website",
@@ -125,6 +131,7 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <Footer />
           <CartDrawer />
+          <QuickViewModal />
           <AiChatWidget />
         </StoreProvider>
       </body>

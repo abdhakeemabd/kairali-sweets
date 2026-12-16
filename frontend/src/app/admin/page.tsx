@@ -93,7 +93,7 @@ export default function AdminPanelPage() {
   const [videoForm, setVideoForm] = useState({
     title: "",
     customer_name: "",
-    city: "Kozhikode",
+    city: "",
     quote: "",
     thumbnail_url: IMAGE_PRESETS[0],
     video_url: "",
@@ -108,14 +108,14 @@ export default function AdminPanelPage() {
     title: "",
     subtitle: "",
     category: 1,
-    price: "499",
-    compare_at_price: "649",
-    weight_label: "500g",
-    badge: "New Launch",
+    price: "",
+    compare_at_price: "",
+    weight_label: "",
+    badge: "",
     image_url: IMAGE_PRESETS[0],
-    stock: 50,
+    stock: 0,
     description: "",
-    ingredients: "Cold-pressed Coconut Oil, Palm Jaggery, Roasted Cashews, Cardamom.",
+    ingredients: "",
     is_bestseller: false,
     is_trending: true,
     is_festive: false,
@@ -126,8 +126,8 @@ export default function AdminPanelPage() {
     code: "",
     description: "",
     discount_type: "PERCENT" as "PERCENT" | "FLAT",
-    discount_value: "15",
-    min_order_amount: "499",
+    discount_value: "",
+    min_order_amount: "",
   });
 
   const [catForm, setCatForm] = useState({
@@ -337,7 +337,7 @@ export default function AdminPanelPage() {
             </p>
           </CardHeader>
           <CardContent className="space-y-4">
-            <form onSubmit={handleAdminLogin} className="space-y-3">
+            <form onSubmit={handleAdminLogin} autoComplete="off" className="space-y-3">
               <div className="space-y-1">
                 <Label htmlFor="adm-user">Admin Username</Label>
                 <Input
@@ -345,7 +345,7 @@ export default function AdminPanelPage() {
                   required
                   value={loginUsername}
                   onChange={(e) => setLoginUsername(e.target.value)}
-                  placeholder="admin"
+                  placeholder="Enter admin username"
                 />
               </div>
               <div className="space-y-1">
@@ -356,7 +356,7 @@ export default function AdminPanelPage() {
                   required
                   value={loginPassword}
                   onChange={(e) => setLoginPassword(e.target.value)}
-                  placeholder="••••••••"
+                  placeholder="Enter password"
                 />
               </div>
               {loginError && <p className="text-xs text-destructive">{loginError}</p>}
@@ -602,6 +602,11 @@ export default function AdminPanelPage() {
                     <Badge variant="gold">{inq.estimated_boxes} Boxes</Badge>
                     <Badge variant="secondary">{inq.occasion}</Badge>
                   </div>
+                  {(inq.address || inq.city || inq.state || inq.pincode) && (
+                    <p className="text-xs text-neutral-600">
+                      {[inq.address, inq.city, inq.state, inq.pincode].filter(Boolean).join(", ")}
+                    </p>
+                  )}
                   <p className="text-sm text-muted-foreground">{inq.message}</p>
                 </CardContent>
               </Card>
@@ -616,10 +621,10 @@ export default function AdminPanelPage() {
               <CardTitle>Promo Coupons</CardTitle>
             </CardHeader>
             <CardContent className="space-y-5">
-              <form onSubmit={handleCreateCoupon} className="grid gap-3 sm:grid-cols-2">
+              <form onSubmit={handleCreateCoupon} autoComplete="off" className="grid gap-3 sm:grid-cols-2">
                 <Input
                   required
-                  placeholder="Code (e.g. ONAM20)"
+                  placeholder="Enter coupon code"
                   value={couponForm.code}
                   onChange={(e) => setCouponForm({ ...couponForm, code: e.target.value })}
                 />
@@ -639,7 +644,7 @@ export default function AdminPanelPage() {
                 <Input
                   required
                   type="number"
-                  placeholder="Discount Value"
+                  placeholder="Enter discount value"
                   value={couponForm.discount_value}
                   onChange={(e) =>
                     setCouponForm({ ...couponForm, discount_value: e.target.value })
@@ -648,7 +653,7 @@ export default function AdminPanelPage() {
                 <Input
                   required
                   type="number"
-                  placeholder="Min Order ₹"
+                  placeholder="Enter minimum order amount"
                   value={couponForm.min_order_amount}
                   onChange={(e) =>
                     setCouponForm({ ...couponForm, min_order_amount: e.target.value })
@@ -656,7 +661,7 @@ export default function AdminPanelPage() {
                 />
                 <Input
                   className="sm:col-span-2"
-                  placeholder="Description"
+                  placeholder="Enter coupon description"
                   value={couponForm.description}
                   onChange={(e) =>
                     setCouponForm({ ...couponForm, description: e.target.value })
@@ -699,15 +704,15 @@ export default function AdminPanelPage() {
               <CardTitle>Categories</CardTitle>
             </CardHeader>
             <CardContent className="space-y-5">
-              <form onSubmit={handleCreateCategory} className="space-y-3">
+              <form onSubmit={handleCreateCategory} autoComplete="off" className="space-y-3">
                 <Input
                   required
-                  placeholder="Category Name (e.g. Kerala Snacks)"
+                  placeholder="Enter category name"
                   value={catForm.name}
                   onChange={(e) => setCatForm({ ...catForm, name: e.target.value })}
                 />
                 <Input
-                  placeholder="Tagline"
+                  placeholder="Enter category tagline"
                   value={catForm.tagline}
                   onChange={(e) => setCatForm({ ...catForm, tagline: e.target.value })}
                 />
@@ -751,7 +756,7 @@ export default function AdminPanelPage() {
                     setVideoForm({
                       title: "",
                       customer_name: "",
-                      city: "Kozhikode",
+                      city: "",
                       quote: "",
                       thumbnail_url: IMAGE_PRESETS[0],
                       video_url: "",
@@ -767,25 +772,26 @@ export default function AdminPanelPage() {
                     );
                   }
                 }}
+                autoComplete="off"
                 className="space-y-3"
               >
                 <Input
                   required
-                  placeholder="Title (e.g. 24-Flavor Unboxing Reel)"
+                  placeholder="Enter video review title"
                   value={videoForm.title}
                   onChange={(e) => setVideoForm({ ...videoForm, title: e.target.value })}
                 />
                 <div className="grid grid-cols-2 gap-2">
                   <Input
                     required
-                    placeholder="Customer Name"
+                    placeholder="Enter customer name"
                     value={videoForm.customer_name}
                     onChange={(e) =>
                       setVideoForm({ ...videoForm, customer_name: e.target.value })
                     }
                   />
                   <Input
-                    placeholder="City"
+                    placeholder="Enter city name"
                     value={videoForm.city}
                     onChange={(e) => setVideoForm({ ...videoForm, city: e.target.value })}
                   />
@@ -814,7 +820,7 @@ export default function AdminPanelPage() {
                 </div>
                 <Input
                   required
-                  placeholder="Video URL (e.g. /videos/review-1.mp4 or uploaded URL)"
+                  placeholder="Enter video URL or upload a file above"
                   value={videoForm.video_url}
                   onChange={(e) =>
                     setVideoForm({ ...videoForm, video_url: e.target.value })
@@ -850,7 +856,7 @@ export default function AdminPanelPage() {
                   </select>
                 </div>
                 <Textarea
-                  placeholder="Customer quote..."
+                  placeholder="Enter customer quote"
                   value={videoForm.quote}
                   onChange={(e) => setVideoForm({ ...videoForm, quote: e.target.value })}
                 />
@@ -974,11 +980,12 @@ export default function AdminPanelPage() {
             </DialogTitle>
           </DialogHeader>
 
-          <form onSubmit={handleSaveProduct} className="space-y-3.5 pt-2">
+          <form onSubmit={handleSaveProduct} autoComplete="off" className="space-y-3.5 pt-2">
             <div className="space-y-1">
               <Label>Title *</Label>
               <Input
                 required
+                placeholder="Enter product title"
                 value={productForm.title}
                 onChange={(e) => setProductForm({ ...productForm, title: e.target.value })}
               />
@@ -1005,6 +1012,7 @@ export default function AdminPanelPage() {
                 <Label>Weight Label *</Label>
                 <Input
                   required
+                  placeholder="Enter pack weight"
                   value={productForm.weight_label}
                   onChange={(e) =>
                     setProductForm({ ...productForm, weight_label: e.target.value })
@@ -1019,6 +1027,7 @@ export default function AdminPanelPage() {
                 <Input
                   required
                   type="number"
+                  placeholder="Enter selling price"
                   value={productForm.price}
                   onChange={(e) => setProductForm({ ...productForm, price: e.target.value })}
                 />
@@ -1027,6 +1036,7 @@ export default function AdminPanelPage() {
                 <Label>MRP (₹)</Label>
                 <Input
                   type="number"
+                  placeholder="Enter MRP"
                   value={productForm.compare_at_price}
                   onChange={(e) =>
                     setProductForm({ ...productForm, compare_at_price: e.target.value })
@@ -1037,6 +1047,7 @@ export default function AdminPanelPage() {
                 <Label>Stock</Label>
                 <Input
                   type="number"
+                  placeholder="Enter stock quantity"
                   value={productForm.stock}
                   onChange={(e) =>
                     setProductForm({ ...productForm, stock: Number(e.target.value) })
@@ -1049,6 +1060,7 @@ export default function AdminPanelPage() {
               <div className="space-y-1">
                 <Label>Badge</Label>
                 <Input
+                  placeholder="Enter product badge"
                   value={productForm.badge}
                   onChange={(e) => setProductForm({ ...productForm, badge: e.target.value })}
                 />

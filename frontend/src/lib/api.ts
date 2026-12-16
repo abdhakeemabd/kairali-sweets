@@ -139,12 +139,24 @@ export async function getProductBySlug(slug: string): Promise<Product | null> {
 
 export async function submitProductReview(
   slug: string,
-  payload: { author_name: string; city: string; rating: number; title: string; comment: string }
+  payload: {
+    author_name: string;
+    city: string;
+    rating: number;
+    title: string;
+    comment: string;
+    order_number?: string;
+  },
+  token?: string
 ): Promise<Review> {
-  return apiFetch<Review>(`/products/${slug}/reviews/`, {
-    method: "POST",
-    body: JSON.stringify(payload),
-  });
+  return apiFetch<Review>(
+    `/products/${slug}/reviews/`,
+    {
+      method: "POST",
+      body: JSON.stringify(payload),
+    },
+    token
+  );
 }
 
 export async function validateCoupon(code: string, subtotal: number) {
@@ -227,6 +239,10 @@ export async function createCorporateInquiry(payload: {
   phone: string;
   estimated_boxes: number;
   occasion: string;
+  address?: string;
+  city?: string;
+  state?: string;
+  pincode?: string;
   message: string;
 }): Promise<CorporateInquiry> {
   return apiFetch<CorporateInquiry>("/corporate-inquiries/", {

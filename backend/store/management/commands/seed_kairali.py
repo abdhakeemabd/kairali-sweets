@@ -111,7 +111,7 @@ class Command(BaseCommand):
         coupons_data = [
             {
                 "code": "KAIRALI10",
-                "description": "10% off on your order above ₹499",
+                "description": "10% off welcome offer on orders above ₹499",
                 "discount_type": "PERCENT",
                 "discount_value": Decimal("10.00"),
                 "min_order_amount": Decimal("499.00"),
@@ -119,10 +119,26 @@ class Command(BaseCommand):
             },
             {
                 "code": "FESTIVE150",
-                "description": "Flat ₹150 off on luxury gifting orders above ₹999",
+                "description": "Flat ₹150 off on festive gifting orders above ₹999",
                 "discount_type": "FLAT",
                 "discount_value": Decimal("150.00"),
                 "min_order_amount": Decimal("999.00"),
+                "is_active": True,
+            },
+            {
+                "code": "FESTIVE15",
+                "description": "15% off on large celebration boxes above ₹1,499",
+                "discount_type": "PERCENT",
+                "discount_value": Decimal("15.00"),
+                "min_order_amount": Decimal("1499.00"),
+                "is_active": True,
+            },
+            {
+                "code": "AGAIN20",
+                "description": "20% off VIP repeat-customer reward on orders above ₹799",
+                "discount_type": "PERCENT",
+                "discount_value": Decimal("20.00"),
+                "min_order_amount": Decimal("799.00"),
                 "is_active": True,
             },
         ]

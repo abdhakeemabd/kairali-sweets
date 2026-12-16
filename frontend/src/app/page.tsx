@@ -3,15 +3,28 @@ import Link from "next/link";
 import {
   ArrowRight,
   MessageCircle,
+  ShieldCheck,
+  Sparkles,
   Star,
 } from "lucide-react";
 
+import { AvailableAcrossIndia } from "@/components/available-across-india";
+import { CouponRewardsSection } from "@/components/coupon-rewards-section";
+import { CraftSecretSection } from "@/components/craft-secret-section";
+import { CustomBoxBuilder } from "@/components/custom-box-builder";
 import { CustomerVideoReviews } from "@/components/customer-video-reviews";
 import { HeroBannerSlider } from "@/components/hero-banner-slider";
+import { HomeProductTabs } from "@/components/home-product-tabs";
 import { JsonLd } from "@/components/json-ld";
 import { ProductCard } from "@/components/product-card";
 import { TrackOrderCta } from "@/components/track-order-cta";
-import { getStorefrontHome } from "@/lib/api";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+import { getProducts, getStorefrontHome } from "@/lib/api";
 import { FALLBACK_VIDEO_REVIEWS } from "@/lib/fallback-data";
 
 const HALWA_STORIES = [
@@ -76,47 +89,65 @@ const SERVING_IDEAS = [
   },
 ];
 
+const TALKING_HIGHLIGHTS = [
+  "★ Food Critics • Authentic SM Street Gloss",
+  "★ Corporate Gift Teams • Custom Logo Gold Sleeves",
+  "★ 1.25L+ Families Across 28 Indian States",
+  "★ 100% Cold-Pressed Kerala Coconut Oil",
+  "★ Viral Pistachio Kunafa & 24-Box Favorite",
+  "★ Same-Day Kerala & 2–5 Day Pan-India Air Dispatch",
+];
+
+const HOME_FAQS = [
+  {
+    q: "Does Kairali Sweets use maida, palm oil, or artificial preservatives?",
+    a: "Never. Every batch of Kairali Sweets Kozhikoden halwa is slow-cooked with pure cold-pressed Kerala coconut oil or cow ghee, unrefined palm jaggery, real fruit pulp, and whole-wheat / tapioca extract.",
+  },
+  {
+    q: "How fast is delivery across Kerala and the rest of India?",
+    a: "Orders within Kerala qualify for same-day or next-day dispatch. Pan-India metro and tier-1/2 deliveries arrive within 2 to 5 business days in cushioned vacuum-sealed boxes.",
+  },
+  {
+    q: "What is the shelf life of your Kozhikoden halwa and Kerala snacks?",
+    a: "Unopened vacuum-sealed halwa boxes stay fresh for 30 to 45 days at room temperature away from direct sunlight. Once opened, enjoy within 10–14 days for peak glossy texture.",
+  },
+  {
+    q: "Can I customize assorted boxes or order corporate / wedding hampers?",
+    a: "Yes! Use the Custom Gift Box Builder on this page to mix and match individual packs with automatic coupon savings, or submit a bulk inquiry via our Corporate Gifting page for 25+ branded boxes.",
+  },
+];
+
 export default async function HomePage() {
-  const data = await getStorefrontHome();
+  const [data, allProducts] = await Promise.all([getStorefrontHome(), getProducts()]);
   const videoReviews =
     data.video_reviews && data.video_reviews.length > 0
       ? data.video_reviews
       : FALLBACK_VIDEO_REVIEWS;
-  const popularProducts = [...data.bestsellers, ...data.trending].filter(
-    (p, idx, arr) => arr.findIndex((x) => x.id === p.id) === idx
-  );
 
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Does Kairali Sweets use maida, palm oil, or preservatives?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. Every batch of Kairali Sweets Kozhikoden halwa is crafted with cold-pressed Kerala coconut oil or pure cow ghee, unrefined palm jaggery, real fruit pulp, and zero artificial preservatives.",
-        },
+    mainEntity: HOME_FAQS.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.a,
       },
-      {
-        "@type": "Question",
-        name: "How long does pan-India delivery take?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Orders inside Kerala enjoy same-day or next-day delivery. Metro & pan-India deliveries arrive within 2 to 5 business days in cushioned vacuum-sealed boxes.",
-        },
-      },
-    ],
+    })),
   };
 
   return (
     <div className="bg-white text-neutral-900">
       <JsonLd data={faqSchema} />
 
-      {/* 1. Full-Bleed Editorial Hero Banner Slider */}
+      {/* 1. Full-Bleed Obsidian & Gold Hero Slider */}
       <HeroBannerSlider />
 
-      {/* 2. Balanced Full-Width "Shop by Category" Grid */}
+      {/* 2. MAIN HIGHLIGHT: Available Across India */}
+      <AvailableAcrossIndia />
+
+      {/* 3. Shop by Category Grid with Item Counts */}
       <section className="border-b border-neutral-200 bg-white py-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex items-end justify-between gap-4 mb-6">
@@ -132,7 +163,7 @@ export default async function HomePage() {
               href="/shop"
               className="text-xs font-semibold text-[#141414] hover:text-[#c8963e] inline-flex items-center gap-1 shrink-0"
             >
-              View All Sweets <ArrowRight className="h-3.5 w-3.5" />
+              View All {allProducts.length} Sweets <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
 
@@ -155,13 +186,30 @@ export default async function HomePage() {
                 <span className="mt-2.5 px-1 text-xs font-semibold text-[#141414] group-hover:text-[#c8963e] leading-snug transition-colors">
                   {cat.name}
                 </span>
+                {typeof cat.product_count === "number" && cat.product_count > 0 && (
+                  <span className="text-[10px] font-medium text-neutral-500">
+                    {cat.product_count} varieties
+                  </span>
+                )}
               </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 3. KS Obsidian & Antique Gold "Festive & Celebration Treats" 3-Card Section */}
+      {/* 4. Exclusive Savings & Repeat Buyer Coupon Method */}
+      <CouponRewardsSection />
+
+      {/* 5. Interactive Collection Focus Tabs (Easy Quick-Buy Grid) */}
+      <HomeProductTabs
+        allProducts={allProducts}
+        bestsellers={data.bestsellers}
+        trending={data.trending}
+        festive={data.festive}
+        deals={data.deals}
+      />
+
+      {/* 6. Festive & Celebration Treats (Obsidian & Antique Gold Spotlight) */}
       <section className="bg-[radial-gradient(ellipse_at_top,#2a2113_0%,#181511_55%,#141414_100%)] border-y border-[#c8963e]/30 py-14 text-white">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="text-center space-y-2.5 mb-9">
@@ -170,50 +218,59 @@ export default async function HomePage() {
             </h2>
             <p className="text-xs sm:text-sm text-white/80 max-w-lg mx-auto">
               Curated luxury gift hampers and assorted Kozhikoden halwa boxes crafted for
-              Onam, Vishu, Diwali, weddings, and family celebrations.
+              Onam, Vishu, Diwali, weddings, and corporate gifting.
             </p>
             <div className="flex items-center justify-center gap-3 pt-2">
               <Link
                 href="/collections/festive-editions"
-                className="rounded-md bg-[#c8963e] px-5 py-2 text-xs font-bold text-white hover:bg-[#b58430] transition-colors"
+                className="rounded-lg bg-[#c8963e] px-5 py-2 text-xs font-bold text-[#141414] hover:bg-[#f5c542] transition-colors"
               >
-                Buy Now
+                Explore Gift Boxes
               </Link>
               <Link
-                href="/shop"
-                className="rounded-md bg-white px-5 py-2 text-xs font-bold text-neutral-900 hover:bg-neutral-100 transition-colors"
+                href="/corporate-gifting"
+                className="rounded-lg border border-white/30 bg-white/10 px-5 py-2 text-xs font-bold text-white hover:border-[#c8963e] transition-colors"
               >
-                View All
+                Corporate Bulk Orders
               </Link>
             </div>
           </div>
 
-          <div className="mx-auto grid max-w-4xl gap-5 sm:grid-cols-3 text-neutral-900">
+          <div className="mx-auto grid max-w-5xl gap-5 sm:grid-cols-3 text-neutral-900">
             {data.festive.slice(0, 3).map((product) => (
-              <ProductCard key={product.id} product={product} compact />
+              <ProductCard key={product.id} product={product} />
             ))}
           </div>
         </div>
       </section>
 
-      {/* 4. "Also Available On" Trust Strip */}
-      <section className="border-b border-neutral-200 bg-[#fafafa] py-5">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-6 px-4 text-xs sm:gap-10">
-          <span className="font-medium text-neutral-500">Also Available On:</span>
-          {["Amazon", "Flipkart", "Blinkit", "Swiggy Instamart", "BigBasket", "Meesho"].map(
-            (brand) => (
-              <span
-                key={brand}
-                className="font-serif text-sm sm:text-base font-bold tracking-tight text-neutral-700"
-              >
-                {brand}
-              </span>
-            )
-          )}
+      {/* 7. Interactive Custom Gift Box Builder */}
+      <CustomBoxBuilder products={allProducts} />
+
+      {/* 7. Warm Gold Tasting Box Callout Strip */}
+      <section className="bg-gradient-to-r from-[#f8d774] via-[#f5c542] to-[#f8d774] border-b border-[#e3b22b]">
+        <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-4 px-4 py-6 sm:flex-row sm:items-center sm:px-6 lg:px-8">
+          <div className="space-y-1">
+            <p className="text-base sm:text-lg font-bold text-neutral-950">
+              Still deciding? Start with our 6-Flavor Sample Box &amp; taste the Kozhikode craft.
+            </p>
+            <p className="text-xs text-neutral-800">
+              Includes Black Jaggery • Tender Coconut • Alphonso Mango • Cashew • Strawberry • Kiwi
+            </p>
+          </div>
+          <Link
+            href="/products/6-varieties-of-delicious-calicut-halwa"
+            className="shrink-0 rounded-xl bg-[#141414] px-5 py-2.5 text-xs font-bold text-white shadow-xs hover:bg-neutral-800 transition-colors"
+          >
+            Shop 6-Variety Box • ₹450
+          </Link>
         </div>
       </section>
 
-      {/* 5. "The Halwa Stories" Curated Flavor Cards */}
+      {/* 8. "The Secret Inside Every Slice" Interactive 6-Pillar Craft Section */}
+      <CraftSecretSection />
+
+      {/* 9. "The Halwa Stories" Curated Flavor Cards */}
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between mb-6">
           <h2 className="text-xl sm:text-2xl font-bold text-neutral-900">
@@ -256,73 +313,24 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 6. "Most Popular Products" 5-Column Grid */}
-      <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between mb-6">
-          <h2 className="text-xl sm:text-2xl font-bold text-neutral-900">
-            Most <span className="font-serif italic text-[#c8963e]">Popular</span> Products
-          </h2>
-          <Link
-            href="/shop"
-            className="text-xs font-semibold text-neutral-700 hover:text-[#c8963e] inline-flex items-center gap-1"
-          >
-            View All Products <ArrowRight className="h-3.5 w-3.5" />
-          </Link>
-        </div>
-
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-5">
-          {popularProducts.slice(0, 5).map((product) => (
-            <ProductCard key={product.id} product={product} compact />
+      {/* 10. Social Proof Marquee Strip ("They're Talking About Kairali") */}
+      <section className="bg-[#141414] py-3.5 text-white border-y border-[#c8963e]/30 overflow-hidden">
+        <div className="animate-marquee flex items-center gap-10 whitespace-nowrap text-xs font-semibold tracking-wider text-[#f5c542]">
+          {[...TALKING_HIGHLIGHTS, ...TALKING_HIGHLIGHTS].map((text, idx) => (
+            <span key={idx} className="inline-flex items-center gap-2">
+              <Sparkles className="h-3.5 w-3.5 text-[#c8963e]" />
+              {text}
+            </span>
           ))}
         </div>
       </section>
 
-      {/* 7. Warm Gold Sample Box Banner */}
-      <section className="bg-gradient-to-r from-[#f8d774] via-[#f5c542] to-[#f8d774] border-y border-[#e3b22b]">
-        <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-4 px-4 py-6 sm:flex-row sm:items-center sm:px-6 lg:px-8">
-          <div className="space-y-1">
-            <p className="text-base sm:text-lg font-bold text-neutral-950">
-              Still confused? Grab a 6-Flavor Sample Box &amp; taste the Kozhikode craft.
-            </p>
-            <p className="text-xs text-neutral-800">
-              Includes Black Jaggery • Tender Coconut • Alphonso Mango • Cashew • Strawberry • Kiwi
-            </p>
-          </div>
-          <Link
-            href="/products/6-signature-flavors-tasting-box"
-            className="shrink-0 rounded-md bg-white px-5 py-2.5 text-xs font-bold text-neutral-950 shadow-xs hover:bg-neutral-100 transition-colors"
-          >
-            Shop Sample Box • ₹499
-          </Link>
-        </div>
-      </section>
-
-      {/* 8. "In the Spotlight" Section */}
-      <section className="bg-[radial-gradient(circle_at_center,#fef3c7_0%,#ffffff_70%)] py-14">
-        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-8">
-            <h2 className="text-2xl sm:text-3xl font-bold text-neutral-900">
-              In the <span className="font-serif italic text-[#854d0e]">Spotlight</span>
-            </h2>
-            <p className="mt-1 text-xs sm:text-sm text-neutral-600">
-              Small-batch signatures crafted fresh every morning in our SM Street kitchen.
-            </p>
-          </div>
-
-          <div className="grid gap-5 sm:grid-cols-3">
-            {data.trending.slice(0, 3).map((product) => (
-              <ProductCard key={product.id} product={product} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 9. "What Our Customers Say" + Photo Strip */}
-      <section className="border-t border-neutral-200 bg-white py-14">
+      {/* 11. Customer Reviews & 1-Row Video Reviews Slider */}
+      <section className="border-b border-neutral-200 bg-white py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="text-center">
             <h2 className="text-2xl sm:text-3xl font-bold text-neutral-900">
-              What Our Customers Say
+              Real Customers, <span className="font-serif italic text-[#c8963e]">Real Reviews</span>
             </h2>
             <p className="mt-1 text-xs sm:text-sm text-neutral-500">
               4.9 / 5 average rating across 1,25,000+ boxes delivered pan-India
@@ -333,12 +341,12 @@ export default async function HomePage() {
             {data.featured_reviews.map((rev) => (
               <div
                 key={rev.id}
-                className="flex flex-col justify-between rounded-xl border border-neutral-200 bg-[#fafafa] p-5"
+                className="flex flex-col justify-between rounded-2xl border border-neutral-200 bg-[#faf8f4] p-5"
               >
                 <div>
                   <div className="flex items-center gap-0.5 mb-2.5">
                     {Array.from({ length: rev.rating }).map((_, idx) => (
-                      <Star key={idx} className="h-3.5 w-3.5 fill-[#f5c542] text-[#f5c542]" />
+                      <Star key={idx} className="h-3.5 w-3.5 fill-[#c8963e] text-[#c8963e]" />
                     ))}
                   </div>
                   <p className="text-xs font-bold text-neutral-900">{rev.title}</p>
@@ -346,9 +354,11 @@ export default async function HomePage() {
                     “{rev.comment}”
                   </p>
                 </div>
-                <p className="mt-4 pt-3 border-t border-neutral-200 text-xs font-semibold text-neutral-800">
-                  {rev.author_name}{" "}
-                  <span className="font-normal text-neutral-500">• {rev.city}</span>
+                <p className="mt-4 pt-3 border-t border-neutral-200 text-xs font-semibold text-neutral-800 flex items-center justify-between">
+                  <span>
+                    {rev.author_name} <span className="font-normal text-neutral-500">• {rev.city}</span>
+                  </span>
+                  <ShieldCheck className="h-3.5 w-3.5 text-[#c8963e]" />
                 </p>
               </div>
             ))}
@@ -358,8 +368,8 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 10. "Serve with Kairali" Obsidian & Antique Gold Section */}
-      <section className="bg-[#141414] py-14 text-white border-y border-[#c8963e]/30">
+      {/* 12. "Serve with Kairali" Obsidian & Antique Gold Pairings */}
+      <section className="bg-[#141414] py-14 text-white border-b border-[#c8963e]/30">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <div>
@@ -382,7 +392,7 @@ export default async function HomePage() {
             {SERVING_IDEAS.map((idea) => (
               <div
                 key={idea.title}
-                className="overflow-hidden rounded-xl bg-white text-neutral-900 shadow-md flex flex-col"
+                className="overflow-hidden rounded-2xl bg-white text-neutral-900 shadow-md flex flex-col"
               >
                 <div className="relative aspect-[4/3] bg-neutral-100">
                   <Image
@@ -403,11 +413,11 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* 11. "A Tradition Worth Protecting" Heritage Block */}
+      {/* 13. Heritage Story + Interactive FAQ Accordion */}
       <section className="bg-white py-14">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-          <div className="lg:col-span-6">
-            <div className="relative aspect-[16/10] overflow-hidden rounded-xl border border-neutral-200 shadow-sm">
+        <div className="mx-auto grid max-w-7xl items-start gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+          <div className="lg:col-span-6 space-y-5">
+            <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-neutral-200 shadow-sm">
               <Image
                 src="/images/kairali/brand/hero_banner.jpeg"
                 alt="Kairali Sweets Authentic Kozhikoden Halwa Platter"
@@ -415,48 +425,74 @@ export default async function HomePage() {
                 className="object-cover"
               />
             </div>
+            <div className="space-y-3">
+              <h2 className="text-2xl sm:text-3xl font-bold text-neutral-900">
+                A <span className="font-serif italic text-[#c8963e]">Tradition</span> Worth Protecting
+              </h2>
+              <p className="text-sm text-neutral-600 leading-relaxed">
+                For decades, Kozhikode’s famed Sweet Meat Street has been India’s capital of
+                slow-cooked halwa. At Kairali Sweets, every tray honors that heritage — crafted in
+                heavy brass urulis over steady flames without shortcuts, refined flour, or palm oil.
+              </p>
+              <Link
+                href="/our-story"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#141414] hover:text-[#c8963e]"
+              >
+                Read Our Heritage Story <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </div>
           </div>
 
           <div className="lg:col-span-6 space-y-4">
-            <h2 className="text-2xl sm:text-3xl font-bold text-neutral-900">
-              A <span className="font-serif italic text-[#c8963e]">Tradition</span> Worth Protecting
-            </h2>
-            <p className="text-sm text-neutral-600 leading-relaxed">
-              For centuries, Kozhikode’s famed Sweet Meat Street has been India’s capital of
-              slow-cooked halwa. At Kairali Sweets, every tray honors that heritage — crafted in
-              heavy brass urulis over steady flames without shortcuts, refined flour, or palm oil.
+            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#c8963e]">
+              Quick Answers Before You Order
             </p>
-            <div className="rounded-lg border border-neutral-200 bg-[#fafafa] p-4 text-xs text-neutral-700 leading-relaxed">
-              “Real Malabar palm jaggery, freshly pressed coconut oil, and 6 hours of patient
-              wooden-paddle stirring give Kairali Halwa its signature clean, non-greasy gloss.”
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#141414]">
+              Frequently Asked Questions
+            </h2>
+            <div className="rounded-2xl border border-neutral-200 bg-[#faf8f4] px-5 py-2">
+              <Accordion type="single" collapsible defaultValue="faq-0">
+                {HOME_FAQS.map((item, idx) => (
+                  <AccordionItem key={item.q} value={`faq-${idx}`}>
+                    <AccordionTrigger className="text-sm font-bold text-[#141414] hover:text-[#c8963e]">
+                      {item.q}
+                    </AccordionTrigger>
+                    <AccordionContent className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+                      {item.a}
+                    </AccordionContent>
+                  </AccordionItem>
+                ))}
+              </Accordion>
             </div>
-            <Link
-              href="/our-story"
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#141414] hover:text-[#c8963e]"
-            >
-              Read Our Heritage Story <ArrowRight className="h-3.5 w-3.5" />
-            </Link>
           </div>
         </div>
       </section>
 
-      {/* 12. Warm Gold "Prefer to Order on WhatsApp?" Strip */}
+      {/* 14. Warm Gold "Prefer to Order on WhatsApp?" Strip */}
       <section className="bg-[#f3e6c8] py-8 border-t border-[#c8963e]/40">
         <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 px-4 text-center sm:flex-row sm:text-left sm:px-6">
           <div>
             <h2 className="text-xl sm:text-2xl font-bold text-[#141414]">
-              Prefer to Order on WhatsApp or Bulk Gifting?
+              Prefer to Order on WhatsApp or Need Bulk Gifting?
             </h2>
             <p className="text-xs sm:text-sm text-neutral-700">
               Instant support for corporate boxes, wedding favors, and custom hampers.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-3">
+            <a
+              href="https://wa.me/919847024800?text=Hi%20Kairali%20Sweets!%20I%20would%20like%20to%20order%20Kozhikoden%20Halwa."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#141414] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#c8963e] transition-colors"
+            >
+              <MessageCircle className="h-4 w-4 text-[#f5c542]" />
+              Order on WhatsApp
+            </a>
             <Link
               href="/corporate-gifting"
-              className="inline-flex items-center gap-2 rounded-md bg-[#141414] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#c8963e] transition-colors"
+              className="inline-flex items-center gap-2 rounded-xl border border-[#141414] bg-white px-5 py-2.5 text-xs font-bold text-[#141414] hover:bg-[#141414] hover:text-white transition-colors"
             >
-              <MessageCircle className="h-4 w-4" />
               Bulk &amp; Corporate Inquiry
             </Link>
             <TrackOrderCta />
